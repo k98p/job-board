@@ -14,9 +14,9 @@ from datetime import datetime, timedelta, timezone
 COUNTRIES = ["India", "United Kingdom", "Netherlands", "Switzerland", "Ireland", "Germany", "Singapore", "Australia"]
 _CITY = re.compile(r"bengaluru|bangalore|hyderabad|\blondon|amsterdam|z[uü]rich|dublin|berlin|munich|singapore|melbourne|sydney", re.I)
 _LIMITS = defaultdict(lambda: threading.Semaphore(3))
-for _h, _n in {"boards-api.greenhouse.io": 10, "api.ashbyhq.com": 6, "apply.careers.microsoft.com": 1, "www.google.com": 2, "jpmc.fa.oraclecloud.com": 5, "jobs.apple.com": 4, "workday": 3}.items():
+for _h, _n in {"boards-api.greenhouse.io": 10, "api.ashbyhq.com": 6, "apply.careers.microsoft.com": 1, "www.google.com": 2, "jpmc.fa.oraclecloud.com": 5, "jobs.apple.com": 4, "workday": 1}.items():
     _LIMITS[_h] = threading.Semaphore(_n)
-_PAUSE = {"apply.careers.microsoft.com": 1.0, "www.google.com": 0.3, "workday": 0.4}
+_PAUSE = {"apply.careers.microsoft.com": 1.0, "www.google.com": 0.3, "workday": 1.0}
 
 
 class Partial(Exception):
@@ -153,12 +153,12 @@ def _location_facet(facets):
     return {best["param"]: best["ids"]} if best else {}
 
 
-def workday(b, cap=300):
+def workday(b, cap=160):
     host, tenant, site = b.split("/")
     base = f"https://{host}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
     q = {"limit": 20, "offset": 0, "searchText": "software engineer", "appliedFacets": {}}
-    first = fetch(api, q)
+    first = fetch(api, q, tries=1)
     q["appliedFacets"] = _location_facet(first.get("facets") or [])
     if not q["appliedFacets"]:
         if first["total"]:
@@ -167,7 +167,7 @@ def workday(b, cap=300):
     out, total = [], None
     while total is None or q["offset"] < min(total, cap):
         try:
-            d = fetch(api, q)
+            d = fetch(api, q, tries=1)
         except (OutOfTime, urllib.error.HTTPError):
             if out:
                 raise Partial(out)
@@ -188,7 +188,7 @@ def workday(b, cap=300):
 
 def workday_detail(b, j):
     host, tenant, site = b.split("/")
-    d = fetch(f"https://{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}{j['path']}")["jobPostingInfo"]
+    d = fetch(f"https://{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}{j['path']}", tries=1)["jobPostingInfo"]
     return d.get("jobDescription"), [d.get("location")] + (d.get("additionalLocations") or [])
 
 

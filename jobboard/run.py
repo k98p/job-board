@@ -26,14 +26,39 @@ def save(name, d):
     (DATA / name).write_text(json.dumps(d, indent=0, sort_keys=True, ensure_ascii=False) + "\n")
 
 
+BUSY = "busy"       # the site asked us to slow down; try again next hour
+STALE_HOURS = 8     # only report a busy site as a problem after this long
+
+
+def read_all(srcs, status):
+    """Every source at once, except Workday: its companies share one limit, so read
+    them one by one, longest-waiting first, and stop when it says to slow down."""
+    wd = sorted((s for s in srcs if s[0] == "workday"), key=lambda s: status.get(f"workday:{s[1]}", {}).get("last_ok") or "")
+
+    def workday():
+        out, stop = [], False
+        for s in wd:
+            r = (s, [], BUSY, False) if stop else read(s)
+            stop = stop or r[2] == BUSY
+            out.append(r)
+        return out
+
+    with ThreadPoolExecutor(32) as pool:
+        slow = pool.submit(workday)
+        yield from pool.map(read, [s for s in srcs if s[0] != "workday"])
+        yield from slow.result()
+
+
 def read(src):
     system, board, _, _ = src
     try:
         return src, sources.lister(system, board)(board), None, False
     except sources.Partial as e:
         return src, e.jobs, e.why, True
+    except sources.OutOfTime:
+        return src, [], BUSY, False
     except Exception as e:  # one broken site must never stop the others
-        return src, [], f"{type(e).__name__}: {e}"[:120], False
+        return src, [], BUSY if getattr(e, "code", 0) == 429 else f"{type(e).__name__}: {e}"[:120], False
 
 
 def main():
@@ -50,35 +75,38 @@ def main():
     todo_src = [(s, b, n, t) for s, bs in cfg.items() if isinstance(bs, dict) for b, (n, t) in bs.items()]
     sources.deadline = time.monotonic() + 45
     present, queue, ok, part = set(), [], set(), set()
-    with ThreadPoolExecutor(32) as pool:
-        for (system, board, name, tier), found, err, partial in pool.map(read, todo_src):
-            key = f"{system}:{board}"
-            old = status.get(key, {})
-            if not err and not found and not partial and old.get("count", 0) >= 10:
-                err = "returned no jobs, but had some before"
-            status[key] = {"name": name, "count": old.get("count", 0) if err else len(found), "error": err, "last_ok": old.get("last_ok") if err else stamp}
-            if err:
+    for (system, board, name, tier), found, err, partial in read_all(todo_src, status):
+        key = f"{system}:{board}"
+        old = status.get(key, {})
+        if not err and not found and not partial and old.get("count", 0) >= 10:
+            err = "returned no jobs, but had some before"
+        problem = err
+        if err == BUSY:
+            waited = match.age_days(old.get("last_ok"), now)
+            problem = None if waited is not None and waited * 24 < STALE_HOURS else "too busy to read, will keep trying"
+        status[key] = {"name": name, "count": old.get("count", 0) if err else len(found), "error": problem, "last_ok": old.get("last_ok") if err else stamp}
+        if err:
+            continue
+        ok.add(key)
+        if partial:
+            part.add(key)
+        for j in found:
+            k = f"{key}:{j['id']}"
+            if k in present or not match.role(j["title"]):
                 continue
-            ok.add(key)
-            if partial:
-                part.add(key)
-            for j in found:
-                k = f"{key}:{j['id']}"
-                if k in present or not match.role(j["title"]):
-                    continue
-                where = match.places(j["locations"], j["remote"])
-                if not where and not j.get("unknown_place"):
-                    continue
-                present.add(k)
-                if k in jobs and k not in recheck:
-                    jobs[k].update(misses=0, url=j["url"])
-                    jobs[k].pop("closed", None)
-                    if partial:
-                        jobs[k]["last_seen"] = stamp
-                elif k in seen:
-                    seen[k][1] = stamp[:10]
-                else:
-                    queue.append((where == ["US"], tier, k, system, board, name, j))
+            where = match.places(j["locations"], j["remote"])
+            if not where and not j.get("unknown_place"):
+                continue
+            present.add(k)
+            if k in jobs and k not in recheck:
+                jobs[k].update(misses=0, url=j["url"])
+                jobs[k].pop("closed", None)
+                if partial:
+                    jobs[k]["last_seen"] = stamp
+            elif k in seen:
+                seen[k][1] = stamp[:10]
+            else:
+                queue.append((where == ["US"], tier, k, system, board, name, j))
     status = {k: v for k, v in status.items() if k in {f"{s}:{b}" for s, b, _, _ in todo_src}}
 
     # Read descriptions for jobs we haven't judged. US jobs go last.
@@ -156,7 +184,7 @@ def main():
     print(f"sources {len(ok)}/{len(status)} ok, judged {len(queue) - waiting - failed}, new {len(fresh)}, waiting {waiting}, detail failures {failed}, "
           f"open {sum(not j.get('closed') for j in jobs.values())}")
     print("\n".join("FAILED " + b for b in bad))
-    return 1 if len(ok) < len(status) / 2 else 0
+    return 1 if len(bad) > len(status) / 2 else 0
 
 
 if __name__ == "__main__":
