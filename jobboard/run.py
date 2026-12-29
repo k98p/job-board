@@ -32,14 +32,14 @@ STALE_HOURS = 8     # only report a busy site as a problem after this long
 
 def read_all(srcs, status):
     """Every source at once, except Workday: its companies share one limit, so read
-    them one by one, longest-waiting first, and stop when it says to slow down."""
+    them one by one, longest-waiting first, and stop after three refusals."""
     wd = sorted((s for s in srcs if s[0] == "workday"), key=lambda s: status.get(f"workday:{s[1]}", {}).get("last_ok") or "")
 
     def workday():
-        out, stop = [], False
+        out, refused = [], 0
         for s in wd:
-            r = (s, [], BUSY, False) if stop else read(s)
-            stop = stop or r[2] == BUSY
+            r = (s, [], BUSY, False) if refused >= 3 else read(s)
+            refused += r[2] == BUSY
             out.append(r)
         return out
 
