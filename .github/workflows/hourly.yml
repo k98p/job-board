@@ -1,0 +1,51 @@
+name: Update job board
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour, away from the busy top of the hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["jobboard/**", "companies.json", ".github/workflows/hourly.yml"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: job-board
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test the filters
+        run: python3 -m unittest discover -s tests
+      - name: Read all sources
+        id: read
+        run: python3 -m jobboard.run
+        env:
+          DETAIL_SECONDS: "45"
+      - name: Save the board
+        if: always() && steps.read.outcome != 'skipped'
+        run: |
+          git config user.name "job-board"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "Update board"
+          git push || (git pull -q --rebase && git push)
+      - name: Alert on strong new matches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s alert.md ] || exit 0
+          title="Strong new matches, $(TZ=Asia/Kolkata date '+%d %b %Y')"
+          n=$(gh issue list --state all --search "in:title \"$title\"" --json number,title --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file alert.md
+          else
+            gh issue create --title "$title" --body-file alert.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi

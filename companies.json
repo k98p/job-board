@@ -1,0 +1,65 @@
+{
+  "_help": "Format: board name -> [display name, tier]. Tier 1 = top target, 2 = strong, 3 = worth a look. Find the board name in the company's careers link, e.g. boards.greenhouse.io/stripe -> stripe.",
+  "greenhouse": {
+    "anthropic": ["Anthropic", 1], "stripe": ["Stripe", 1], "databricks": ["Databricks", 1], "airbnb": ["Airbnb", 1],
+    "coinbase": ["Coinbase", 1], "figma": ["Figma", 1], "cloudflare": ["Cloudflare", 1], "datadog": ["Datadog", 1],
+    "mongodb": ["MongoDB", 1], "rubrik": ["Rubrik", 1], "scaleai": ["Scale AI", 1], "roblox": ["Roblox", 2],
+    "janestreet": ["Jane Street", 1], "point72": ["Point72", 1], "imc": ["IMC Trading", 1], "optiverus": ["Optiver", 1],
+    "drweng": ["DRW", 1], "jumptrading": ["Jump Trading", 1], "wehrtyou": ["Hudson River Trading", 1],
+    "towerresearchcapital": ["Tower Research", 1], "gravitonresearchcapital": ["Graviton", 1], "squarepointcapital": ["Squarepoint", 1],
+    "flowtraders": ["Flow Traders", 1], "akunacapital": ["Akuna Capital", 2], "aqr": ["AQR", 1], "mangroup": ["Man Group", 1],
+    "worldquant": ["WorldQuant", 1], "virtu": ["Virtu", 1], "schonfeld": ["Schonfeld", 2], "alphagrepsecurities": ["AlphaGrep", 2],
+    "razorpaysoftwareprivatelimited": ["Razorpay", 1], "groww": ["Groww", 2], "inmobi": ["InMobi", 2], "hackerrank": ["HackerRank", 2],
+    "observeai": ["Observe.AI", 3], "druva": ["Druva", 2], "harnessinc": ["Harness", 2], "gleanwork": ["Glean", 1],
+    "twilio": ["Twilio", 2], "okta": ["Okta", 2], "elastic": ["Elastic", 2], "hubspotjobs": ["HubSpot", 2], "dropbox": ["Dropbox", 2],
+    "reddit": ["Reddit", 1], "pinterest": ["Pinterest", 1], "lyft": ["Lyft", 2], "doordashusa": ["DoorDash", 1], "robinhood": ["Robinhood", 1],
+    "instacart": ["Instacart", 2], "brex": ["Brex", 2], "affirm": ["Affirm", 2], "block": ["Block", 1], "samsara": ["Samsara", 2],
+    "toast": ["Toast", 2], "zscaler": ["Zscaler", 2], "purestorage": ["Pure Storage", 2], "newrelic": ["New Relic", 2],
+    "gitlab": ["GitLab", 2], "asana": ["Asana", 2], "airtable": ["Airtable", 2], "vercel": ["Vercel", 1], "grafanalabs": ["Grafana Labs", 2],
+    "cockroachlabs": ["Cockroach Labs", 2], "wizinc": ["Wiz", 1], "squarespace": ["Squarespace", 3], "epicgames": ["Epic Games", 2],
+    "twitch": ["Twitch", 2], "discord": ["Discord", 2], "intercom": ["Intercom", 1], "tines": ["Tines", 2], "workato": ["Workato", 2],
+    "moloco": ["Moloco", 2], "applovin": ["AppLovin", 2], "coupang": ["Coupang", 2], "agoda": ["Agoda", 2],
+    "monzo": ["Monzo", 1], "gocardless": ["GoCardless", 2], "n26": ["N26", 2], "adyen": ["Adyen", 1], "celonis": ["Celonis", 2],
+    "sumup": ["SumUp", 2], "hellofresh": ["HelloFresh", 3], "trivago": ["trivago", 3], "form3": ["Form3", 2],
+    "togetherai": ["Together AI", 1], "nebius": ["Nebius", 2], "graphcore": ["Graphcore", 2], "isomorphiclabs": ["Isomorphic Labs", 1],
+    "assemblyai": ["AssemblyAI", 2], "stabilityai": ["Stability AI", 2],
+    "okx": ["OKX", 2], "binance": ["Binance", 2], "ripple": ["Ripple", 2], "fireblocks": ["Fireblocks", 2], "bitgo": ["BitGo", 3]
+  },
+  "ashby": {
+    "openai": ["OpenAI", 1], "cohere": ["Cohere", 1], "perplexity": ["Perplexity", 1], "elevenlabs": ["ElevenLabs", 1],
+    "notion": ["Notion", 1], "ramp": ["Ramp", 1], "sierra": ["Sierra", 1], "harvey": ["Harvey", 1], "langchain": ["LangChain", 1],
+    "snowflake": ["Snowflake", 1], "decagon": ["Decagon", 1], "baseten": ["Baseten", 1], "modal": ["Modal", 1], "fireworks": ["Fireworks AI", 1],
+    "anyscale": ["Anyscale", 1], "sarvam": ["Sarvam AI", 1], "airwallex": ["Airwallex", 1], "wayve": ["Wayve", 1], "helsing": ["Helsing", 2],
+    "lovable": ["Lovable", 1], "synthesia": ["Synthesia", 2], "poolside": ["Poolside", 1], "parloa": ["Parloa", 2], "n8n": ["n8n", 2],
+    "deepl": ["DeepL", 2], "dust": ["Dust", 2], "crusoe": ["Crusoe", 2], "lambda": ["Lambda", 2], "writer": ["Writer", 2], "runway": ["Runway", 2],
+    "cartesia": ["Cartesia", 2], "deepgram": ["Deepgram", 2], "speechmatics": ["Speechmatics", 2], "composio": ["Composio", 2],
+    "linear": ["Linear", 1], "supabase": ["Supabase", 2], "replit": ["Replit", 1], "temporal": ["Temporal", 1], "clickhouse": ["ClickHouse", 1],
+    "pinecone": ["Pinecone", 2], "weaviate": ["Weaviate", 3], "plaid": ["Plaid", 1], "vanta": ["Vanta", 2], "snyk": ["Snyk", 2],
+    "uipath": ["UiPath", 2], "sentry": ["Sentry", 2], "posthog": ["PostHog", 2], "render": ["Render", 2], "hex": ["Hex", 2],
+    "getyourguide": ["GetYourGuide", 2], "doctolib": ["Doctolib", 2], "truelayer": ["TrueLayer", 2], "circle": ["Circle", 2],
+    "quantcast": ["Quantcast", 3], "sardine": ["Sardine", 3], "atlan": ["Atlan", 2]
+  },
+  "lever": {
+    "palantir": ["Palantir", 1], "meesho": ["Meesho", 1], "cred": ["CRED", 1], "zeta": ["Zeta", 2]
+  },
+  "smartrecruiters": {
+    "wise": ["Wise", 1], "grab": ["Grab", 1], "canva": ["Canva", 1], "swiggy": ["Swiggy", 1], "freshworks": ["Freshworks", 2]
+  },
+  "workday": {
+    "nvidia.wd5/nvidia/NVIDIAExternalCareerSite": ["NVIDIA", 1],
+    "salesforce.wd12/salesforce/External_Career_Site": ["Salesforce", 1],
+    "adobe.wd5/adobe/external_experienced": ["Adobe", 1],
+    "ms.wd5/ms/External": ["Morgan Stanley", 1],
+    "wf.wd1/wf/WellsFargoJobs": ["Wells Fargo", 2],
+    "mastercard.wd1/mastercard/CorporateCareers": ["Mastercard", 1],
+    "paypal.wd1/paypal/jobs": ["PayPal", 1],
+    "intel.wd1/intel/External": ["Intel", 2],
+    "workday.wd5/workday/Workday": ["Workday", 2],
+    "target.wd5/target/targetcareers": ["Target", 2],
+    "broadcom.wd1/broadcom/External_Career": ["Broadcom", 2],
+    "lowes.wd5/lowes/LWS_External_CS": ["Lowe's", 3]
+  },
+  "direct": {
+    "amazon": ["Amazon", 1], "google": ["Google", 1], "microsoft": ["Microsoft", 1], "apple": ["Apple", 1], "jpmorgan": ["JPMorgan Chase", 1]
+  }
+}
