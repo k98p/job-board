@@ -1290,7 +1290,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "London"
 ],
@@ -1865,7 +1865,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Remote"
 ],
@@ -6137,7 +6137,7 @@
 "direct:amazon:10612719": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -8853,6 +8853,24 @@
 "years_min": 2,
 "years_text": "2 years of experience with software development in one or more programming languages, or 1 year of experience"
 },
+"direct:google:104717407221621446": {
+"company": "Google",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-12-29T13:08:17+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer III, gTech Sustainability, Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/104717407221621446",
+"visa": "unknown",
+"years": "2+",
+"years_min": 2,
+"years_text": "2 years of experience with software development in one or more programming languages (eg. Python, C++ or Java)"
+},
 "direct:google:105015843024184006": {
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
@@ -8926,6 +8944,24 @@
 "years_min": null,
 "years_text": null
 },
+"direct:google:110122606383768262": {
+"company": "Google",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-29T15:07:39+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer, Security and Privacy",
+"url": "https://www.google.com/about/careers/applications/jobs/results/110122606383768262",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "5 years of experience with software development in one or more programming languages."
+},
 "direct:google:110768487860708038": {
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
@@ -8961,6 +8997,24 @@
 "years": "5+",
 "years_min": 5,
 "years_text": "5 years of experience with software development in one or more programming languages."
+},
+"direct:google:112532942030283462": {
+"company": "Google",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Munich"
+],
+"posted": "2026-12-29T12:08:20+00:00",
+"role": "Full stack",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer II, Full Stack, Google Core",
+"url": "https://www.google.com/about/careers/applications/jobs/results/112532942030283462",
+"visa": "unknown",
+"years": "1+",
+"years_min": 1,
+"years_text": "1 year of experience with software development in one or more programming languages (e.g., Python, C, C++, Jav"
 },
 "direct:google:113520634184508102": {
 "company": "Google",
@@ -9142,6 +9196,24 @@
 "years": "5+",
 "years_min": 5,
 "years_text": "5 years of experience with software development in one or more programming languages."
+},
+"direct:google:124979413656707782": {
+"company": "Google",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-29T12:08:16+00:00",
+"role": "Forward deployed",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Forward Deployed Engineer III, Data Cloud, Google Cloud",
+"url": "https://www.google.com/about/careers/applications/jobs/results/124979413656707782",
+"visa": "unknown",
+"years": "2+",
+"years_min": 2,
+"years_text": "2 years of experience with software development in Python, or 1 year of experience with an advanced degree."
 },
 "direct:google:127964514711675590": {
 "company": "Google",
@@ -11073,6 +11145,44 @@
 "years_min": 5,
 "years_text": "on on software engineering concepts and 5+ years applied experience"
 },
+"direct:microsoft:1970393556919643": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-22T18:30:00+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer 2",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393556919643",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "puter Engineering, or related field AND 4+ years experience in software development, architecture/design, data modeling or data engineering work OR Ma"
+},
+"direct:microsoft:1970393557043583": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-22T05:41:01+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557043583",
+"visa": "not needed",
+"years": "5–8",
+"years_min": 5,
+"years_text": "At least 5 to 8 years of professional experience in software development."
+},
 "direct:microsoft:1970393557050071": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T07:40:20+00:00",
@@ -11093,6 +11203,86 @@
 "years": null,
 "years_min": null,
 "years_text": null
+},
+"direct:microsoft:1970393557050960": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-24T05:50:33+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557050960",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "4+ years of experience in technical roles, solid shipping experience"
+},
+"direct:microsoft:1970393557113347": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"India",
+"Bengaluru",
+"Hyderabad"
+],
+"posted": "2026-12-22T14:12:15+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineering",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557113347",
+"visa": "not needed",
+"years": "2+",
+"years_min": 2,
+"years_text": "2+ years of experience building production software using one or more modern programming languages such as C#,"
+},
+"direct:microsoft:1970393557138194": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad",
+"Bengaluru"
+],
+"posted": "2026-12-24T05:41:34+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineering IC4",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557138194",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "cience or a related technical field and 4+ years of technical engineering experience coding in one or more languages such as C, C++, C#, Java, JavaScr"
+},
+"direct:microsoft:1970393557139697": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad",
+"Bengaluru"
+],
+"posted": "2026-12-21T11:15:23+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer - Disrtibuted System",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557139697",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
 },
 "greenhouse:adyen:7369512": {
 "company": "Adyen",
@@ -11615,6 +11805,24 @@
 "years": "5+",
 "years_min": 5,
 "years_text": "5+ years of software engineering experience, with strong Go or Python (Rust or Java also welcome) and the abil"
+},
+"greenhouse:binance:5055550101": {
+"company": "Binance",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-12-29T06:58:53-05:00",
+"role": "Backend",
+"rules": "bc609ff2302e",
+"tier": 2,
+"title": "Senior Java Engineer",
+"url": "https://job-boards.eu.greenhouse.io/binance/jobs/5055550101",
+"visa": "unknown",
+"years": "4+",
+"years_min": 4,
+"years_text": "Minimum 4 years of professional experience in building high-throughput distributed applications."
 },
 "greenhouse:binance:5073128101": {
 "company": "Binance",
@@ -13036,6 +13244,24 @@
 "tier": 1,
 "title": "Senior Forward Deployed Data Scientist",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/8508889",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"greenhouse:intercom:8511181": {
+"company": "Intercom",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"Sydney"
+],
+"posted": "2026-12-29T09:07:07-05:00",
+"role": "Forward deployed",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Forward Deployed Engineer",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/8511181",
 "visa": "unknown",
 "years": null,
 "years_min": null,
@@ -15859,6 +16085,24 @@
 "years": "5+",
 "years_min": 5,
 "years_text": "5+ years of professional software development experience, with strong proficiency in at least one backend prog"
+},
+"greenhouse:togetherai:5217063007": {
+"company": "Together AI",
+"first_seen": "2026-12-29T16:34:39+00:00",
+"misses": 0,
+"places": [
+"India"
+],
+"posted": "2026-08-25T03:02:36-04:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer — Infra Agent Systems Remote India",
+"url": "https://job-boards.greenhouse.io/togetherai/jobs/5217063007",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years of experience building production backend systems, distributed systems, or infrastructure platforms."
 },
 "greenhouse:togetherai:5222270007": {
 "company": "Together AI",
