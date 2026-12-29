@@ -1290,7 +1290,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "London"
 ],
@@ -1865,7 +1865,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Remote"
 ],
@@ -4246,7 +4246,7 @@
 "direct:amazon:10557470": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -6137,7 +6137,7 @@
 "direct:amazon:10612719": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -11148,7 +11148,7 @@
 "direct:microsoft:1970393556919643": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -11164,10 +11164,67 @@
 "years_min": 4,
 "years_text": "puter Engineering, or related field AND 4+ years experience in software development, architecture/design, data modeling or data engineering work OR Ma"
 },
+"direct:microsoft:1970393556943574": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-11-01T18:30:00+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393556943574",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
+},
+"direct:microsoft:1970393556978214": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-10T08:50:19+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393556978214",
+"visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"direct:microsoft:1970393556994919": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-15T18:30:00+00:00",
+"role": "Backend",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer- Backend & Agentic AI",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393556994919",
+"visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
 "direct:microsoft:1970393557043583": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -11204,10 +11261,29 @@
 "years_min": null,
 "years_text": null
 },
+"direct:microsoft:1970393557050388": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"India"
+],
+"posted": "2026-10-29T07:07:31+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineering",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
+"visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
 "direct:microsoft:1970393557050960": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -11223,10 +11299,48 @@
 "years_min": 4,
 "years_text": "4+ years of experience in technical roles, solid shipping experience"
 },
+"direct:microsoft:1970393557078654": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-11-28T13:03:59+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer II",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557078654",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "n computer science or related areas and 5+ years of experience. Or a Master's degree with 3+ years of experience. Or a PhD in computer science or rela"
+},
+"direct:microsoft:1970393557079314": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-01T14:08:08+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer - Agentic AI",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557079314",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
+},
 "direct:microsoft:1970393557113347": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "India",
@@ -11244,10 +11358,86 @@
 "years_min": 2,
 "years_text": "2+ years of experience building production software using one or more modern programming languages such as C#,"
 },
+"direct:microsoft:1970393557114195": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-04T08:47:36+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557114195",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
+},
+"direct:microsoft:1970393557114738": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-04T12:08:12+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer II - AI/ML Infrastructure CoreAI",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557114738",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C#, Java, or"
+},
+"direct:microsoft:1970393557114797": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-07T16:54:12+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557114797",
+"visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"direct:microsoft:1970393557130950": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-15T11:00:01+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer 2",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557130950",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years of experience of software development experience"
+},
 "direct:microsoft:1970393557138194": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Hyderabad",
@@ -11264,10 +11454,29 @@
 "years_min": 4,
 "years_text": "cience or a related technical field and 4+ years of technical engineering experience coding in one or more languages such as C, C++, C#, Java, JavaScr"
 },
+"direct:microsoft:1970393557139576": {
+"company": "Microsoft",
+"first_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
+"misses": 0,
+"places": [
+"India"
+],
+"posted": "2026-12-18T05:22:47+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557139576",
+"visa": "not needed",
+"years": "4+",
+"years_min": 4,
+"years_text": "Bachelor's Degree AND 4+ years experience in low-code application development, engineering product/technical program management, dat"
+},
 "direct:microsoft:1970393557139697": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T16:34:39+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Hyderabad",
@@ -17388,7 +17597,7 @@
 "workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite:Senior-Software-Engineer---AV-Components_JR2026191": {
 "company": "NVIDIA",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T07:43:26+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Munich"
@@ -17407,7 +17616,7 @@
 "workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite:Senior-Software-Engineer---NVEX_JR2025965": {
 "company": "NVIDIA",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T07:43:26+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -17426,7 +17635,7 @@
 "workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite:Senior-System-Software-Engineer---AV-Functional-Safety_JR2030419": {
 "company": "NVIDIA",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T07:43:26+00:00",
+"last_seen": "2026-12-29T22:43:23+00:00",
 "misses": 0,
 "places": [
 "Bengaluru",
