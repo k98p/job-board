@@ -1,10 +1,8 @@
 # Job board
 
-**869 open matches**, 46 new in the last 24 hours. Last checked 29 Dec 2026, 13:15 IST.
+**867 open matches**, 46 new in the last 24 hours. Last checked 29 Dec 2026, 13:17 IST.
 
 Backend, software engineer and forward deployed roles that suit about 5.5 years' experience. Best matches first; a number after a title links to another posting of the same job.
-
-> **11 of 177 sources failed this run:** Adobe, Broadcom, Intel, Lowe's, Mastercard, Morgan Stanley, NVIDIA, PayPal, Target, Wells Fargo, Workday. Their earlier jobs are kept.
 
 ## New in the last 24 hours
 
@@ -374,7 +372,7 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 
 </details>
 
-## London, Amsterdam and Zurich (272)
+## London, Amsterdam and Zurich (271)
 
 | Score | Company | Job | Where | Experience | Visa | Posted |
 |--:|---|---|---|---|---|---|
@@ -394,7 +392,6 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 | 83 | Morgan Stanley | [AI Cloud Infrastructure Engineer](https://ms.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/AI-Cloud-Solution-Engineer_PT-JR045977) | London | 4+ | not stated | 7d |
 | 83 | Salesforce | [Forward Deployed Process Consultant - Regrello](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Consultant---Senior-Consultant--Value-Acceleration-_JR362407) | London | not stated | not stated | 11d |
 | 83 | Salesforce | [Software Engineering LMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR372557) | London | 3–5 | not stated | 12d |
-| 82 | Decagon | [Agent Deployment Engineer - German Speaking](https://jobs.ashbyhq.com/decagon/2059c9be-8da0-49a5-9849-e45f6f6a14d8) | London | 5+ | not stated | 30d+ |
 | 82 | Fireworks AI | [Member of Technical Staff, Backend Engineer](https://jobs.ashbyhq.com/fireworks/55f8e95c-f1ec-41b1-b387-1b98ff560f57) | London | 3–10 | not stated | 30d+ |
 | 82 | OpenAI | [Forward Deployed Engineer - Zurich](https://jobs.ashbyhq.com/openai/067788c8-505b-4296-bc05-d5699cb87a1f) | Zurich | 5+ | not stated | 30d+ |
 | 82 | OpenAI | [Forward Deployed Engineer (FDE), Cyber - London](https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4) | London | 5+ | not stated | 30d+ |
@@ -458,14 +455,14 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 | 79 | Figma | [Software Engineer - AI Product (London, United Kingdom)](https://boards.greenhouse.io/figma/jobs/5551697004?gh_jid=5551697004) | London | 3+ | not stated | 30d+ |
 | 79 | Flow Traders | [Infrastructure Platform Engineer](https://job-boards.greenhouse.io/flowtraders/jobs/8195974) | Amsterdam | 5+ | not stated | 30d+ |
 | 79 | Flow Traders | [Senior Software Engineer - Post-Trade Platform](https://job-boards.greenhouse.io/flowtraders/jobs/8327098) | Amsterdam | 5+ | not stated | 30d+ |
+| 79 | Intercom | [Staff Product Engineer, AI](https://job-boards.greenhouse.io/intercom/jobs/6276021) | Dublin, London | 5+ | not stated | 30d+ |
 
-<details><summary>192 more</summary>
+<details><summary>191 more</summary>
 
 | Score | Company | Job | Where | Experience | Visa | Posted |
 |--:|---|---|---|---|---|---|
 | 79 | Perplexity | [Member of Technical Staff (Backend/Infrastructure Engineer, Search)](https://jobs.ashbyhq.com/Perplexity/dd80ab52-34bd-42af-aa5e-6283b7e6c194) | London, Dublin | not stated | not stated | 30d+ |
 | 79 | Perplexity | [Member of Technical Staff (Web Access Engineer, Search Crawler)](https://jobs.ashbyhq.com/Perplexity/f32bb0d4-fb91-4fa6-8d7d-bd1a70ce2836) | London, Dublin | 5+ | not stated | 30d+ |
-| 79 | Intercom | [Staff Product Engineer, AI](https://job-boards.greenhouse.io/intercom/jobs/6276021) | Dublin, London | 5+ | not stated | 30d+ |
 | 79 | Intercom | [Staff Product Engineer](https://job-boards.greenhouse.io/intercom/jobs/6428372) [2](https://job-boards.greenhouse.io/intercom/jobs/6386428) [3](https://job-boards.greenhouse.io/intercom/jobs/7371932) | London, Dublin, Berlin | 5+ | not stated | 30d+ |
 | 79 | Intercom | [Senior Forward Deployed Engineer](https://job-boards.greenhouse.io/intercom/jobs/7556413) | Dublin, London | not stated | not stated | 30d+ |
 | 79 | Intercom | [Staff AI Infrastructure Engineer](https://job-boards.greenhouse.io/intercom/jobs/7824137) [2](https://job-boards.greenhouse.io/intercom/jobs/7820671) | London, Dublin | 5+ | not stated | 30d+ |
@@ -901,7 +898,7 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 
 </details>
 
-<details><summary><b>Remote elsewhere (60)</b></summary>
+<details><summary><b>Remote elsewhere (59)</b></summary>
 
 | Score | Company | Job | Where | Experience | Visa | Posted |
 |--:|---|---|---|---|---|---|
@@ -919,7 +916,6 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 | 75 | LangChain | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/langchain/e725293d-c27b-4a79-959d-19f5618f2f8e) | Remote | 3+ | not stated | 30d+ |
 | 75 | Linear | [Senior / Staff Product Engineer](https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076) | Remote | 5+ | not stated | 30d+ |
 | 74 | ClickHouse | [Senior Software Engineer - Cloud Operator](https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232) | Remote | not stated | not stated | 27d |
-| 74 | n8n | [FDE Trainer - EMEA](https://jobs.ashbyhq.com/n8n/663737d5-cd95-4608-b2ac-d83bbb8936f1) | Remote | not stated | sponsors | 14d |
 | 73 | ClickHouse | [Senior Software Engineer (Backend) - AI/ML](https://jobs.ashbyhq.com/clickhouse/84b6515f-6afb-4503-b73c-3dcc1bc17cb4) [2](https://jobs.ashbyhq.com/clickhouse/af27c13b-e61a-4c56-8c63-a12037c4465f) [3](https://jobs.ashbyhq.com/clickhouse/c4bb5a89-45de-4761-8d19-f8207faf49ea) | Remote | 5+ | not stated | 30d+ |
 | 72 | ClickHouse | [Langfuse - Senior Product Engineer](https://jobs.ashbyhq.com/clickhouse/0087feaa-a275-427d-bf4a-14a508708687) | Remote | not stated | not stated | 30d+ |
 | 72 | Cohere | [Member of Technical Staff, Agentic Environments](https://jobs.ashbyhq.com/cohere/8878b0d0-7d88-4ee9-bc17-b0dd237e39a0) | Remote | not stated | not stated | 30d+ |
@@ -955,8 +951,9 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 | 61 | Affirm | [Senior Software Engineer, Fullstack (International Accelerator)](https://job-boards.greenhouse.io/affirm/jobs/7827039003) | Remote | 4+ | not stated | 30d+ |
 | 58 | Sardine | [Forward Deployed Engineer, Integrations - EU/UK](https://jobs.ashbyhq.com/sardine/ae38f6b8-91c6-4914-9113-e146813e2b28) | Remote | 2+ | not stated | 30d+ |
 | 58 | Affirm | [Software Engineer II, Full stack (Open Banking)](https://job-boards.greenhouse.io/affirm/jobs/8197543003) | Remote | not stated | not stated | 30d+ |
+| 57 | Affirm | [Senior Software Engineer, Backend (International Payments)](https://job-boards.greenhouse.io/affirm/jobs/8201467003) | Remote | 4+ | **no sponsorship** | 24d |
 
-<details><summary>10 more</summary>
+<details><summary>9 more</summary>
 
 | Score | Company | Job | Where | Experience | Visa | Posted |
 |--:|---|---|---|---|---|---|
@@ -968,7 +965,6 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 | 65 | Supabase | [Data API Engineer](https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0) | Remote | 3+ | not stated | 30d+ |
 | 64 | Supabase | [AI Platform Engineer](https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541) | Remote | not stated | not stated | 30d+ |
 | 64 | Supabase | [Software Engineer - Turso](https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259) | Remote | not stated | not stated | 30d+ |
-| 57 | Affirm | [Senior Software Engineer, Backend (International Payments)](https://job-boards.greenhouse.io/affirm/jobs/8201467003) | Remote | 4+ | **no sponsorship** | 24d |
 | 57 | Affirm | [Senior Software Engineer, Backend (Identity International)](https://job-boards.greenhouse.io/affirm/jobs/8229177003) | Remote | 4+ | **no sponsorship** | 20d |
 
 </details>
@@ -1013,183 +1009,183 @@ Backend, software engineer and forward deployed roles that suit about 5.5 years'
 
 | Source | Jobs read | Last worked | Problem |
 |---|--:|---|---|
-| Adobe | 30 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Broadcom | 28 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Intel | 35 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Lowe's | 4 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Mastercard | 8 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Morgan Stanley | 21 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| NVIDIA | 180 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| PayPal | 48 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Target | 34 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Wells Fargo | 20 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| Workday | 23 | 29 Dec 13:13 | HTTPError: HTTP Error 429: Too Many Requests |
-| AQR | 42 | 29 Dec 13:15 |  |
-| Adyen | 196 | 29 Dec 13:15 |  |
-| Affirm | 197 | 29 Dec 13:15 |  |
-| Agoda | 295 | 29 Dec 13:15 |  |
-| Airbnb | 198 | 29 Dec 13:15 |  |
-| Airtable | 10 | 29 Dec 13:15 |  |
-| Airwallex | 519 | 29 Dec 13:15 |  |
-| Akuna Capital | 32 | 29 Dec 13:15 |  |
-| AlphaGrep | 14 | 29 Dec 13:15 |  |
-| Amazon | 340 | 29 Dec 13:15 |  |
-| Anthropic | 737 | 29 Dec 13:15 |  |
-| Anyscale | 21 | 29 Dec 13:15 |  |
-| AppLovin | 33 | 29 Dec 13:15 |  |
-| Apple | 400 | 29 Dec 13:15 |  |
-| Asana | 117 | 29 Dec 13:15 |  |
-| AssemblyAI | 22 | 29 Dec 13:15 |  |
-| Atlan | 6 | 29 Dec 13:15 |  |
-| Baseten | 118 | 29 Dec 13:15 |  |
-| Binance | 240 | 29 Dec 13:15 |  |
-| BitGo | 53 | 29 Dec 13:15 |  |
-| Block | 172 | 29 Dec 13:15 |  |
-| Brex | 283 | 29 Dec 13:15 |  |
-| CRED | 15 | 29 Dec 13:15 |  |
-| Canva | 30 | 29 Dec 13:15 |  |
-| Cartesia | 22 | 29 Dec 13:15 |  |
-| Celonis | 254 | 29 Dec 13:15 |  |
-| Circle | 4 | 29 Dec 13:15 |  |
-| ClickHouse | 230 | 29 Dec 13:15 |  |
-| Cloudflare | 536 | 29 Dec 13:15 |  |
-| Cockroach Labs | 7 | 29 Dec 13:15 |  |
-| Cohere | 141 | 29 Dec 13:15 |  |
-| Coinbase | 211 | 29 Dec 13:15 |  |
-| Composio | 18 | 29 Dec 13:15 |  |
-| Coupang | 668 | 29 Dec 13:15 |  |
-| Crusoe | 241 | 29 Dec 13:15 |  |
-| DRW | 137 | 29 Dec 13:15 |  |
-| Databricks | 699 | 29 Dec 13:15 |  |
-| Datadog | 375 | 29 Dec 13:15 |  |
-| Decagon | 86 | 29 Dec 13:15 |  |
-| DeepL | 6 | 29 Dec 13:15 |  |
-| Deepgram | 37 | 29 Dec 13:15 |  |
-| Discord | 26 | 29 Dec 13:15 |  |
-| Doctolib | 116 | 29 Dec 13:15 |  |
-| DoorDash | 395 | 29 Dec 13:15 |  |
-| Dropbox | 84 | 29 Dec 13:15 |  |
-| Druva | 19 | 29 Dec 13:15 |  |
-| Dust | 29 | 29 Dec 13:15 |  |
-| Elastic | 311 | 29 Dec 13:15 |  |
-| ElevenLabs | 65 | 29 Dec 13:15 |  |
-| Epic Games | 105 | 29 Dec 13:15 |  |
-| Figma | 152 | 29 Dec 13:15 |  |
-| Fireblocks | 36 | 29 Dec 13:15 |  |
-| Fireworks AI | 100 | 29 Dec 13:15 |  |
-| Flow Traders | 42 | 29 Dec 13:15 |  |
-| Form3 | 7 | 29 Dec 13:15 |  |
-| Freshworks | 116 | 29 Dec 13:15 |  |
-| GetYourGuide | 76 | 29 Dec 13:15 |  |
-| GitLab | 244 | 29 Dec 13:15 |  |
-| Glean | 111 | 29 Dec 13:15 |  |
-| GoCardless | 26 | 29 Dec 13:15 |  |
-| Google | 230 | 29 Dec 13:15 |  |
-| Grab | 405 | 29 Dec 13:15 |  |
-| Grafana Labs | 92 | 29 Dec 13:15 |  |
-| Graphcore | 135 | 29 Dec 13:15 |  |
-| Graviton | 16 | 29 Dec 13:15 |  |
-| Groww | 8 | 29 Dec 13:15 |  |
-| HackerRank | 30 | 29 Dec 13:15 |  |
-| Harness | 59 | 29 Dec 13:15 |  |
-| Harvey | 324 | 29 Dec 13:15 |  |
-| HelloFresh | 330 | 29 Dec 13:15 |  |
-| Helsing | 150 | 29 Dec 13:15 |  |
-| Hex | 40 | 29 Dec 13:15 |  |
-| HubSpot | 31 | 29 Dec 13:15 |  |
-| Hudson River Trading | 76 | 29 Dec 13:15 |  |
-| IMC Trading | 141 | 29 Dec 13:15 |  |
-| InMobi | 55 | 29 Dec 13:15 |  |
-| Instacart | 69 | 29 Dec 13:15 |  |
-| Intercom | 171 | 29 Dec 13:15 |  |
-| Isomorphic Labs | 41 | 29 Dec 13:15 |  |
-| JPMorgan Chase | 350 | 29 Dec 13:15 |  |
-| Jane Street | 212 | 29 Dec 13:15 |  |
-| Jump Trading | 56 | 29 Dec 13:15 |  |
-| Lambda | 117 | 29 Dec 13:15 |  |
-| LangChain | 100 | 29 Dec 13:15 |  |
-| Linear | 31 | 29 Dec 13:15 |  |
-| Lovable | 72 | 29 Dec 13:15 |  |
-| Lyft | 149 | 29 Dec 13:15 |  |
-| Man Group | 55 | 29 Dec 13:15 |  |
-| Meesho | 63 | 29 Dec 13:15 |  |
-| Microsoft | 4 | 29 Dec 13:15 |  |
-| Modal | 73 | 29 Dec 13:15 |  |
-| Moloco | 45 | 29 Dec 13:15 |  |
-| MongoDB | 435 | 29 Dec 13:15 |  |
-| Monzo | 62 | 29 Dec 13:15 |  |
-| N26 | 16 | 29 Dec 13:15 |  |
-| Nebius | 315 | 29 Dec 13:15 |  |
-| New Relic | 33 | 29 Dec 13:15 |  |
-| Notion | 174 | 29 Dec 13:15 |  |
-| OKX | 424 | 29 Dec 13:15 |  |
-| Observe.AI | 6 | 29 Dec 13:15 |  |
-| Okta | 308 | 29 Dec 13:15 |  |
-| OpenAI | 874 | 29 Dec 13:15 |  |
-| Optiver | 130 | 29 Dec 13:15 |  |
-| Palantir | 315 | 29 Dec 13:15 |  |
-| Parloa | 25 | 29 Dec 13:15 |  |
-| Perplexity | 153 | 29 Dec 13:15 |  |
-| Pinecone | 10 | 29 Dec 13:15 |  |
-| Pinterest | 135 | 29 Dec 13:15 |  |
-| Plaid | 126 | 29 Dec 13:15 |  |
-| Point72 | 202 | 29 Dec 13:15 |  |
-| Poolside | 3 | 29 Dec 13:15 |  |
-| PostHog | 6 | 29 Dec 13:15 |  |
-| Pure Storage | 455 | 29 Dec 13:15 |  |
-| Quantcast | 17 | 29 Dec 13:15 |  |
-| Ramp | 178 | 29 Dec 13:15 |  |
-| Razorpay | 26 | 29 Dec 13:15 |  |
-| Reddit | 167 | 29 Dec 13:15 |  |
-| Render | 48 | 29 Dec 13:15 |  |
-| Replit | 31 | 29 Dec 13:15 |  |
-| Ripple | 101 | 29 Dec 13:15 |  |
-| Robinhood | 214 | 29 Dec 13:15 |  |
-| Roblox | 252 | 29 Dec 13:15 |  |
-| Rubrik | 233 | 29 Dec 13:15 |  |
-| Runway | 3 | 29 Dec 13:15 |  |
+| AQR | 42 | 29 Dec 13:17 |  |
+| Adobe | 30 | 29 Dec 13:13 |  |
+| Adyen | 196 | 29 Dec 13:17 |  |
+| Affirm | 197 | 29 Dec 13:17 |  |
+| Agoda | 295 | 29 Dec 13:17 |  |
+| Airbnb | 198 | 29 Dec 13:17 |  |
+| Airtable | 10 | 29 Dec 13:17 |  |
+| Airwallex | 519 | 29 Dec 13:17 |  |
+| Akuna Capital | 32 | 29 Dec 13:17 |  |
+| AlphaGrep | 14 | 29 Dec 13:17 |  |
+| Amazon | 340 | 29 Dec 13:17 |  |
+| Anthropic | 737 | 29 Dec 13:17 |  |
+| Anyscale | 21 | 29 Dec 13:17 |  |
+| AppLovin | 33 | 29 Dec 13:17 |  |
+| Apple | 400 | 29 Dec 13:17 |  |
+| Asana | 117 | 29 Dec 13:17 |  |
+| AssemblyAI | 22 | 29 Dec 13:17 |  |
+| Atlan | 6 | 29 Dec 13:17 |  |
+| Baseten | 118 | 29 Dec 13:17 |  |
+| Binance | 240 | 29 Dec 13:17 |  |
+| BitGo | 53 | 29 Dec 13:17 |  |
+| Block | 172 | 29 Dec 13:17 |  |
+| Brex | 283 | 29 Dec 13:17 |  |
+| Broadcom | 28 | 29 Dec 13:13 |  |
+| CRED | 15 | 29 Dec 13:17 |  |
+| Canva | 30 | 29 Dec 13:17 |  |
+| Cartesia | 22 | 29 Dec 13:17 |  |
+| Celonis | 254 | 29 Dec 13:17 |  |
+| Circle | 4 | 29 Dec 13:17 |  |
+| ClickHouse | 230 | 29 Dec 13:17 |  |
+| Cloudflare | 536 | 29 Dec 13:17 |  |
+| Cockroach Labs | 7 | 29 Dec 13:17 |  |
+| Cohere | 141 | 29 Dec 13:17 |  |
+| Coinbase | 211 | 29 Dec 13:17 |  |
+| Composio | 18 | 29 Dec 13:17 |  |
+| Coupang | 668 | 29 Dec 13:17 |  |
+| Crusoe | 241 | 29 Dec 13:17 |  |
+| DRW | 137 | 29 Dec 13:17 |  |
+| Databricks | 699 | 29 Dec 13:17 |  |
+| Datadog | 375 | 29 Dec 13:17 |  |
+| Decagon | 86 | 29 Dec 13:17 |  |
+| DeepL | 6 | 29 Dec 13:17 |  |
+| Deepgram | 37 | 29 Dec 13:17 |  |
+| Discord | 26 | 29 Dec 13:17 |  |
+| Doctolib | 116 | 29 Dec 13:17 |  |
+| DoorDash | 395 | 29 Dec 13:17 |  |
+| Dropbox | 84 | 29 Dec 13:17 |  |
+| Druva | 19 | 29 Dec 13:17 |  |
+| Dust | 29 | 29 Dec 13:17 |  |
+| Elastic | 311 | 29 Dec 13:17 |  |
+| ElevenLabs | 65 | 29 Dec 13:17 |  |
+| Epic Games | 105 | 29 Dec 13:17 |  |
+| Figma | 152 | 29 Dec 13:17 |  |
+| Fireblocks | 36 | 29 Dec 13:17 |  |
+| Fireworks AI | 100 | 29 Dec 13:17 |  |
+| Flow Traders | 42 | 29 Dec 13:17 |  |
+| Form3 | 7 | 29 Dec 13:17 |  |
+| Freshworks | 116 | 29 Dec 13:17 |  |
+| GetYourGuide | 76 | 29 Dec 13:17 |  |
+| GitLab | 244 | 29 Dec 13:17 |  |
+| Glean | 111 | 29 Dec 13:17 |  |
+| GoCardless | 26 | 29 Dec 13:17 |  |
+| Google | 230 | 29 Dec 13:17 |  |
+| Grab | 405 | 29 Dec 13:17 |  |
+| Grafana Labs | 92 | 29 Dec 13:17 |  |
+| Graphcore | 135 | 29 Dec 13:17 |  |
+| Graviton | 16 | 29 Dec 13:17 |  |
+| Groww | 8 | 29 Dec 13:17 |  |
+| HackerRank | 30 | 29 Dec 13:17 |  |
+| Harness | 59 | 29 Dec 13:17 |  |
+| Harvey | 324 | 29 Dec 13:17 |  |
+| HelloFresh | 330 | 29 Dec 13:17 |  |
+| Helsing | 150 | 29 Dec 13:17 |  |
+| Hex | 40 | 29 Dec 13:17 |  |
+| HubSpot | 31 | 29 Dec 13:17 |  |
+| Hudson River Trading | 76 | 29 Dec 13:17 |  |
+| IMC Trading | 141 | 29 Dec 13:17 |  |
+| InMobi | 55 | 29 Dec 13:17 |  |
+| Instacart | 69 | 29 Dec 13:17 |  |
+| Intel | 35 | 29 Dec 13:13 |  |
+| Intercom | 171 | 29 Dec 13:17 |  |
+| Isomorphic Labs | 41 | 29 Dec 13:17 |  |
+| JPMorgan Chase | 350 | 29 Dec 13:17 |  |
+| Jane Street | 212 | 29 Dec 13:17 |  |
+| Jump Trading | 56 | 29 Dec 13:17 |  |
+| Lambda | 117 | 29 Dec 13:17 |  |
+| LangChain | 100 | 29 Dec 13:17 |  |
+| Linear | 31 | 29 Dec 13:17 |  |
+| Lovable | 72 | 29 Dec 13:17 |  |
+| Lowe's | 4 | 29 Dec 13:13 |  |
+| Lyft | 149 | 29 Dec 13:17 |  |
+| Man Group | 55 | 29 Dec 13:17 |  |
+| Mastercard | 8 | 29 Dec 13:13 |  |
+| Meesho | 63 | 29 Dec 13:17 |  |
+| Microsoft | 4 | 29 Dec 13:17 |  |
+| Modal | 73 | 29 Dec 13:17 |  |
+| Moloco | 45 | 29 Dec 13:17 |  |
+| MongoDB | 434 | 29 Dec 13:17 |  |
+| Monzo | 62 | 29 Dec 13:17 |  |
+| Morgan Stanley | 21 | 29 Dec 13:13 |  |
+| N26 | 16 | 29 Dec 13:17 |  |
+| NVIDIA | 180 | 29 Dec 13:13 |  |
+| Nebius | 315 | 29 Dec 13:17 |  |
+| New Relic | 33 | 29 Dec 13:17 |  |
+| Notion | 174 | 29 Dec 13:17 |  |
+| OKX | 424 | 29 Dec 13:17 |  |
+| Observe.AI | 6 | 29 Dec 13:17 |  |
+| Okta | 308 | 29 Dec 13:17 |  |
+| OpenAI | 874 | 29 Dec 13:17 |  |
+| Optiver | 130 | 29 Dec 13:17 |  |
+| Palantir | 315 | 29 Dec 13:17 |  |
+| Parloa | 25 | 29 Dec 13:17 |  |
+| PayPal | 48 | 29 Dec 13:13 |  |
+| Perplexity | 153 | 29 Dec 13:17 |  |
+| Pinecone | 10 | 29 Dec 13:17 |  |
+| Pinterest | 135 | 29 Dec 13:17 |  |
+| Plaid | 126 | 29 Dec 13:17 |  |
+| Point72 | 202 | 29 Dec 13:17 |  |
+| Poolside | 3 | 29 Dec 13:17 |  |
+| PostHog | 6 | 29 Dec 13:17 |  |
+| Pure Storage | 455 | 29 Dec 13:17 |  |
+| Quantcast | 17 | 29 Dec 13:17 |  |
+| Ramp | 178 | 29 Dec 13:17 |  |
+| Razorpay | 26 | 29 Dec 13:17 |  |
+| Reddit | 167 | 29 Dec 13:17 |  |
+| Render | 48 | 29 Dec 13:17 |  |
+| Replit | 31 | 29 Dec 13:17 |  |
+| Ripple | 101 | 29 Dec 13:17 |  |
+| Robinhood | 214 | 29 Dec 13:17 |  |
+| Roblox | 252 | 29 Dec 13:17 |  |
+| Rubrik | 233 | 29 Dec 13:17 |  |
+| Runway | 3 | 29 Dec 13:17 |  |
 | Salesforce | 99 | 29 Dec 13:15 |  |
-| Samsara | 317 | 29 Dec 13:15 |  |
-| Sardine | 34 | 29 Dec 13:15 |  |
-| Sarvam AI | 47 | 29 Dec 13:15 |  |
-| Scale AI | 151 | 29 Dec 13:15 |  |
-| Schonfeld | 60 | 29 Dec 13:15 |  |
-| Sentry | 32 | 29 Dec 13:15 |  |
-| Sierra | 195 | 29 Dec 13:15 |  |
-| Snowflake | 392 | 29 Dec 13:15 |  |
-| Snyk | 38 | 29 Dec 13:15 |  |
-| Speechmatics | 8 | 29 Dec 13:15 |  |
-| Squarepoint | 84 | 29 Dec 13:15 |  |
-| Squarespace | 28 | 29 Dec 13:15 |  |
-| Stability AI | 5 | 29 Dec 13:15 |  |
-| Stripe | 720 | 29 Dec 13:15 |  |
-| SumUp | 311 | 29 Dec 13:15 |  |
-| Supabase | 76 | 29 Dec 13:15 |  |
-| Swiggy | 119 | 29 Dec 13:15 |  |
-| Synthesia | 14 | 29 Dec 13:15 |  |
-| Temporal | 97 | 29 Dec 13:15 |  |
-| Tines | 28 | 29 Dec 13:15 |  |
-| Toast | 299 | 29 Dec 13:15 |  |
-| Together AI | 82 | 29 Dec 13:15 |  |
-| Tower Research | 89 | 29 Dec 13:15 |  |
-| TrueLayer | 5 | 29 Dec 13:15 |  |
-| Twilio | 111 | 29 Dec 13:15 |  |
-| Twitch | 46 | 29 Dec 13:15 |  |
-| UiPath | 105 | 29 Dec 13:15 |  |
-| Vanta | 37 | 29 Dec 13:15 |  |
-| Vercel | 81 | 29 Dec 13:15 |  |
-| Virtu | 39 | 29 Dec 13:15 |  |
-| Wayve | 136 | 29 Dec 13:15 |  |
-| Weaviate | 1 | 29 Dec 13:15 |  |
-| Wise | 262 | 29 Dec 13:15 |  |
-| Wiz | 78 | 29 Dec 13:15 |  |
-| Workato | 37 | 29 Dec 13:15 |  |
-| WorldQuant | 79 | 29 Dec 13:15 |  |
-| Writer | 46 | 29 Dec 13:15 |  |
-| Zeta | 31 | 29 Dec 13:15 |  |
-| Zscaler | 309 | 29 Dec 13:15 |  |
-| n8n | 78 | 29 Dec 13:15 |  |
-| trivago | 14 | 29 Dec 13:15 |  |
+| Samsara | 317 | 29 Dec 13:17 |  |
+| Sardine | 34 | 29 Dec 13:17 |  |
+| Sarvam AI | 47 | 29 Dec 13:17 |  |
+| Scale AI | 151 | 29 Dec 13:17 |  |
+| Schonfeld | 60 | 29 Dec 13:17 |  |
+| Sentry | 32 | 29 Dec 13:17 |  |
+| Sierra | 195 | 29 Dec 13:17 |  |
+| Snowflake | 392 | 29 Dec 13:17 |  |
+| Snyk | 38 | 29 Dec 13:17 |  |
+| Speechmatics | 8 | 29 Dec 13:17 |  |
+| Squarepoint | 84 | 29 Dec 13:17 |  |
+| Squarespace | 28 | 29 Dec 13:17 |  |
+| Stability AI | 5 | 29 Dec 13:17 |  |
+| Stripe | 720 | 29 Dec 13:17 |  |
+| SumUp | 311 | 29 Dec 13:17 |  |
+| Supabase | 76 | 29 Dec 13:17 |  |
+| Swiggy | 119 | 29 Dec 13:17 |  |
+| Synthesia | 14 | 29 Dec 13:17 |  |
+| Target | 34 | 29 Dec 13:13 |  |
+| Temporal | 97 | 29 Dec 13:17 |  |
+| Tines | 28 | 29 Dec 13:17 |  |
+| Toast | 299 | 29 Dec 13:17 |  |
+| Together AI | 82 | 29 Dec 13:17 |  |
+| Tower Research | 89 | 29 Dec 13:17 |  |
+| TrueLayer | 5 | 29 Dec 13:17 |  |
+| Twilio | 111 | 29 Dec 13:17 |  |
+| Twitch | 46 | 29 Dec 13:17 |  |
+| UiPath | 105 | 29 Dec 13:17 |  |
+| Vanta | 37 | 29 Dec 13:17 |  |
+| Vercel | 81 | 29 Dec 13:17 |  |
+| Virtu | 39 | 29 Dec 13:17 |  |
+| Wayve | 136 | 29 Dec 13:17 |  |
+| Weaviate | 1 | 29 Dec 13:17 |  |
+| Wells Fargo | 20 | 29 Dec 13:13 |  |
+| Wise | 262 | 29 Dec 13:17 |  |
+| Wiz | 78 | 29 Dec 13:17 |  |
+| Workato | 37 | 29 Dec 13:17 |  |
+| Workday | 23 | 29 Dec 13:13 |  |
+| WorldQuant | 79 | 29 Dec 13:17 |  |
+| Writer | 46 | 29 Dec 13:17 |  |
+| Zeta | 31 | 29 Dec 13:17 |  |
+| Zscaler | 309 | 29 Dec 13:17 |  |
+| n8n | 78 | 29 Dec 13:17 |  |
+| trivago | 14 | 29 Dec 13:17 |  |
 
 </details>
 

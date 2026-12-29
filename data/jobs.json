@@ -1287,9 +1287,10 @@
 "years_text": "oduction Systems Experience: Minimum of 2+ years of experience building, shipping, and operating backend or infrastructure systems in production (e.g."
 },
 "ashby:decagon:2059c9be-8da0-49a5-9849-e45f6f6a14d8": {
+"closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "London"
 ],
@@ -1861,9 +1862,10 @@
 "years_text": "You have 2+ years of professional ML engineering experience, ideally with hands-on work in inference optimization, mode"
 },
 "ashby:n8n:663737d5-cd95-4608-b2ac-d83bbb8936f1": {
+"closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Remote"
 ],
@@ -11074,7 +11076,7 @@
 "direct:microsoft:1970393557050071": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"last_seen": "2026-12-29T07:45:08+00:00",
+"last_seen": "2026-12-29T07:47:25+00:00",
 "misses": 0,
 "places": [
 "Berlin",
