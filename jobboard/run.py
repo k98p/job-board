@@ -8,7 +8,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import match, render, sources
+from . import match, render, sheet, sources
+from .score import age_days
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -82,7 +83,7 @@ def main():
             err = "returned no jobs, but had some before"
         problem = err
         if err == BUSY:
-            waited = match.age_days(old.get("last_ok"), now)
+            waited = age_days(old.get("last_ok"), now)
             problem = None if waited is not None and waited * 24 < STALE_HOURS else "too busy to read, will keep trying"
         status[key] = {"name": name, "count": old.get("count", 0) if err else len(found), "error": problem, "last_ok": old.get("last_ok") if err else stamp}
         if err:
@@ -166,20 +167,21 @@ def main():
             if key in part and key != "direct:microsoft":
                 continue                      # cut off midway, so missing proves nothing
             if key in part:
-                gone = match.age_days(j.get("last_seen", j["first_seen"]), now) > UNSEEN_DAYS
+                gone = age_days(j.get("last_seen", j["first_seen"]), now) > UNSEEN_DAYS
             else:
                 j["misses"] = j.get("misses", 0) + 1
                 gone = j["misses"] >= MISSES
             if gone:
                 j.setdefault("closed", stamp)
-        if k in jobs and j.get("closed") and match.age_days(j["closed"], now) > KEEP_CLOSED:
+        if k in jobs and j.get("closed") and age_days(j["closed"], now) > KEEP_CLOSED:
             del jobs[k]
-    seen = {k: v for k, v in seen.items() if k == "_rules" or match.age_days(v[1], now) <= KEEP_CLOSED}
+    seen = {k: v for k, v in seen.items() if k == "_rules" or age_days(v[1], now) <= KEEP_CLOSED}
 
     DATA.mkdir(exist_ok=True)
     save("jobs.json", jobs), save("seen.json", seen), save("status.json", status)
-    (ROOT / "README.md").write_text(render.board(jobs, status, now, waiting))
+    (ROOT / "README.md").write_text(render.summary(jobs, status, now, waiting))
     (ROOT / "alert.md").write_text(render.alert(fresh, now))
+    (ROOT / "sheet.json").write_text(json.dumps(sheet.rows(jobs, now), ensure_ascii=False))
     bad = [v["name"] + ": " + v["error"] for v in status.values() if v["error"]]
     print(f"sources {len(ok)}/{len(status)} ok, judged {len(queue) - waiting - failed}, new {len(fresh)}, waiting {waiting}, detail failures {failed}, "
           f"open {sum(not j.get('closed') for j in jobs.values())}")

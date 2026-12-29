@@ -1,11 +1,9 @@
-"""Decides whether a job fits: role, place, experience, visa, and a score."""
+"""Decides whether a job fits: role, place, experience and visa. Changing this file makes the next run re-check every job."""
 import html
 import re
-from datetime import datetime, timezone
 
 YEARS = 5.5          # your experience
 HOME = {"Bengaluru", "Hyderabad", "India", "Remote (India)"}  # no visa needed
-STRONG = 85          # score that triggers an alert
 
 I = re.I
 FDE = re.compile(r"forward[\s-]+deployed|\bfde\b|deployment engineer", I)
@@ -162,29 +160,3 @@ def judge(job, desc):
     return {"places": where, "visa": visa, "role": role(job["title"]),
             "years": None if y is None else (f"{y[0]}–{y[1]}" if y[1] else f"{y[0]}+"),
             "years_min": None if y is None else y[0], "years_text": None if y is None else y[2]}, None
-
-
-_ROLE_PTS = {"Backend": 25, "Forward deployed": 25, "Software engineer": 22, "Full stack": 16}
-_PLACE_PTS = {"Bengaluru": 20, "Hyderabad": 20, "India": 17, "Remote (India)": 19, "London": 17, "Amsterdam": 17, "Zurich": 17,
-              "Singapore": 16, "Melbourne": 15, "Sydney": 14, "Dublin": 15, "Berlin": 14, "Munich": 14, "Remote": 13,
-              "Remote (country not stated)": 7, "US": 3}
-
-
-def age_days(iso, now=None):
-    if not iso:
-        return None
-    d = datetime.fromisoformat(iso.replace("Z", "+00:00"))
-    d = d if d.tzinfo else d.replace(tzinfo=timezone.utc)
-    return max(0.0, ((now or datetime.now(timezone.utc)) - d).total_seconds() / 86400)
-
-
-def score(j, now=None):
-    s = {1: 30, 2: 22, 3: 14}[j["tier"]] + _ROLE_PTS[j["role"]] + max(_PLACE_PTS[p] for p in j["places"])
-    s += {"not needed": 10, "yes": 10, "unknown": 5, "no": -10}[j["visa"]]
-    age = age_days(j.get("posted") or j["first_seen"], now)
-    s += next((p for d, p in ((1.5, 10), (3, 8), (7, 6), (14, 4), (30, 2)) if age <= d), 0)
-    y = j["years_min"]
-    s += 2 if y is None else 5 if 3 <= y else 1
-    if re.search(r"machine learning|\bml\b|\bdata\b|security", j["title"], I):
-        s -= 5
-    return s

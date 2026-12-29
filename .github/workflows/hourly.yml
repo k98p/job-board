@@ -37,7 +37,13 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Update board"
           git push || (git pull -q --rebase && git push)
+      - name: Update the Google Sheet
+        run: python3 -m jobboard.sheet
+        env:
+          SHEET_URL: ${{ secrets.SHEET_URL }}
+          SHEET_KEY: ${{ secrets.SHEET_KEY }}
       - name: Alert on strong new matches
+        if: always() && steps.read.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
