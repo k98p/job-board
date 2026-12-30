@@ -1308,7 +1308,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 9,
+"misses": 10,
 "places": [
 "London"
 ],
@@ -1919,7 +1919,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 9,
+"misses": 10,
 "places": [
 "Remote"
 ],
@@ -3629,9 +3629,10 @@
 "years_text": "3+ years of non-internship professional software development experience"
 },
 "direct:amazon:10386857": {
+"closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Sydney"
 ],
@@ -4319,7 +4320,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Hyderabad"
 ],
@@ -5418,7 +5419,7 @@
 "direct:amazon:10593974": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -6211,7 +6212,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -7093,7 +7094,7 @@
 "direct:amazon:10626056": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -10031,7 +10032,7 @@
 "direct:jpmorgan:210782490": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
@@ -10427,7 +10428,7 @@
 "direct:jpmorgan:210803289": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -10571,7 +10572,7 @@
 "direct:jpmorgan:210808210": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
@@ -10589,7 +10590,7 @@
 "direct:jpmorgan:210808215": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
@@ -12166,7 +12167,7 @@
 "greenhouse:binance:5073128101": {
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Singapore"
 ],
@@ -12364,7 +12365,7 @@
 "greenhouse:celonis:8037503003": {
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "London"
 ],
@@ -14833,7 +14834,7 @@
 "greenhouse:okta:8505863": {
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -15445,7 +15446,7 @@
 "greenhouse:razorpaysoftwareprivatelimited:4767141005": {
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -17313,7 +17314,7 @@
 "smartrecruiters:grab:744000157760999": {
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Singapore"
 ],
@@ -17745,7 +17746,7 @@
 "workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite:Senior-Software-Engineer---AV-Components_JR2026191": {
 "company": "NVIDIA",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Munich"
@@ -17764,7 +17765,7 @@
 "workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite:Senior-Software-Engineer---NVEX_JR2025965": {
 "company": "NVIDIA",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -17877,13 +17878,14 @@
 "workday:paypal.wd1/paypal/jobs:Senior-Software-Engineer-FullStack_R0137267": {
 "company": "PayPal",
 "first_seen": "2026-12-29T07:40:20+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
 ],
-"posted": "2026-12-22",
+"posted": "2026-12-30",
 "role": "Full stack",
-"rules": "97d43112a80a",
+"rules": "bc609ff2302e",
 "tier": 1,
 "title": "Senior Software Engineer-FullStack",
 "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267",
@@ -17895,7 +17897,7 @@
 "workday:paypal.wd1/paypal/jobs:Senior-Software-Engineer_R0138510-1": {
 "company": "PayPal",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T07:58:10+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -17911,10 +17913,48 @@
 "years_min": 3,
 "years_text": "3+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
 },
+"workday:paypal.wd1/paypal/jobs:Software-Engineer_R0137876": {
+"company": "PayPal",
+"first_seen": "2026-12-30T19:36:50+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-11-29",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer",
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer_R0137876",
+"visa": "unknown",
+"years": "1+",
+"years_min": 1,
+"years_text": "1+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
+},
+"workday:paypal.wd1/paypal/jobs:Software-Engineer_R0138466": {
+"company": "PayPal",
+"first_seen": "2026-12-30T19:36:50+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-30",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer",
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
+"visa": "not needed",
+"years": "1+",
+"years_min": 1,
+"years_text": "1+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
+},
 "workday:paypal.wd1/paypal/jobs:Software-Engineer_R0138956-1": {
 "company": "PayPal",
 "first_seen": "2026-12-29T07:43:26+00:00",
-"last_seen": "2026-12-29T07:58:10+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Singapore"
@@ -17967,6 +18007,25 @@
 "years_min": 3,
 "years_text": "3+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
 },
+"workday:paypal.wd1/paypal/jobs:Sr-Software-Engineer_R0139719": {
+"company": "PayPal",
+"first_seen": "2026-12-30T19:36:50+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-21",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Sr Software Engineer",
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139719",
+"visa": "not needed",
+"years": "3+",
+"years_min": 3,
+"years_text": "3+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
+},
 "workday:paypal.wd1/paypal/jobs:Staff-Software-Engineer--Back-End_R0138962": {
 "company": "PayPal",
 "first_seen": "2026-12-29T07:41:51+00:00",
@@ -17986,10 +18045,29 @@
 "years_min": 5,
 "years_text": "5+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
 },
+"workday:paypal.wd1/paypal/jobs:Staff-Software-Engineer_R0138443": {
+"company": "PayPal",
+"first_seen": "2026-12-30T19:36:50+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-11-29",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Staff Software Engineer",
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138443",
+"visa": "unknown",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience"
+},
 "workday:paypal.wd1/paypal/jobs:Staff-Software-Engineer_R0138606": {
 "company": "PayPal",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"last_seen": "2026-12-29T07:58:10+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Singapore"
@@ -18008,13 +18086,14 @@
 "workday:paypal.wd1/paypal/jobs:Staff-Software-Engineer_R0138949-1": {
 "company": "PayPal",
 "first_seen": "2026-12-29T07:41:51+00:00",
+"last_seen": "2026-12-30T19:36:50+00:00",
 "misses": 0,
 "places": [
 "Singapore"
 ],
-"posted": "2026-12-20",
+"posted": "2026-12-19",
 "role": "Software engineer",
-"rules": "97d43112a80a",
+"rules": "bc609ff2302e",
 "tier": 1,
 "title": "Staff Software Engineer",
 "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138949-1",
@@ -18082,7 +18161,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "London"
 ],
@@ -18118,7 +18197,7 @@
 "workday:salesforce.wd12/salesforce/External_Career_Site:Forward-Deployed-Engineer_JR349216-1": {
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Zurich"
 ],
@@ -18190,7 +18269,7 @@
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering--MTS--Backend---Infra-_JR350272": {
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
