@@ -1290,7 +1290,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "London"
 ],
@@ -1586,6 +1586,42 @@
 "years_min": 3,
 "years_text": "3+ years experience working in ML infra (PyTorch, Vertex AI, Sagemaker, etc.)"
 },
+"ashby:fireworks:d841beed-4bd6-4109-957e-4443b2a4af81": {
+"company": "Fireworks AI",
+"first_seen": "2026-12-30T03:32:49+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-30T00:57:10.261+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Member of Technical Staff, Infra Bets, EMEA",
+"url": "https://jobs.ashbyhq.com/fireworks/d841beed-4bd6-4109-957e-4443b2a4af81",
+"visa": "unknown",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years of experience in infrastructure roles, operating large-scale distributed systems."
+},
+"ashby:fireworks:e5a9746e-49ac-407f-b953-5cf3c08a7802": {
+"company": "Fireworks AI",
+"first_seen": "2026-12-30T03:32:49+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-09-02T17:36:44.867+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Member of Technical Staff,Applied Machine Learning Engineer,EMEA",
+"url": "https://jobs.ashbyhq.com/fireworks/e5a9746e-49ac-407f-b953-5cf3c08a7802",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
 "ashby:getyourguide:98601850-6d61-4046-9e4d-6ba4a7678b88": {
 "company": "GetYourGuide",
 "first_seen": "2026-12-29T07:33:38+00:00",
@@ -1865,7 +1901,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Remote"
 ],
@@ -3559,7 +3595,7 @@
 "direct:amazon:10386857": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Sydney"
 ],
@@ -4246,7 +4282,7 @@
 "direct:amazon:10557470": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
@@ -6135,9 +6171,10 @@
 "years_text": "3+ years of non-internship professional software development experience"
 },
 "direct:amazon:10612719": {
+"closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Bengaluru"
 ],
@@ -11243,7 +11280,7 @@
 "direct:microsoft:1970393557050071": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"last_seen": "2026-12-29T07:58:10+00:00",
+"last_seen": "2026-12-30T03:32:49+00:00",
 "misses": 0,
 "places": [
 "Berlin",
@@ -11433,6 +11470,44 @@
 "years": "5+",
 "years_min": 5,
 "years_text": "5+ years of experience of software development experience"
+},
+"direct:microsoft:1970393557132234": {
+"company": "Microsoft",
+"first_seen": "2026-12-30T03:32:49+00:00",
+"last_seen": "2026-12-30T03:32:49+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-17T15:37:36+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineering - Windows and Devices",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557132234",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"direct:microsoft:1970393557138190": {
+"company": "Microsoft",
+"first_seen": "2026-12-30T03:32:49+00:00",
+"last_seen": "2026-12-30T03:32:49+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-17T17:23:42+00:00",
+"role": "Forward deployed",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer - FDE Security",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557138190",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
 },
 "direct:microsoft:1970393557138194": {
 "company": "Microsoft",
