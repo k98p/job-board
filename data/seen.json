@@ -2804,6 +2804,10 @@
 "experience",
 "2026-12-30"
 ],
+"direct:google:114865693387563718": [
+"experience",
+"2026-12-30"
+],
 "direct:google:117710134263587526": [
 "experience",
 "2026-12-30"
@@ -3068,6 +3072,10 @@
 "staff or lead with no experience stated",
 "2026-12-30"
 ],
+"direct:jpmorgan:210798366": [
+"staff or lead with no experience stated",
+"2026-12-30"
+],
 "direct:jpmorgan:210798933": [
 "staff or lead with no experience stated",
 "2026-12-30"
@@ -3109,6 +3117,10 @@
 "2026-12-30"
 ],
 "direct:jpmorgan:210808319": [
+"experience",
+"2026-12-30"
+],
+"direct:jpmorgan:210808761": [
 "experience",
 "2026-12-30"
 ],
@@ -6280,6 +6292,10 @@
 "US without sponsorship",
 "2026-12-30"
 ],
+"greenhouse:robinhood:8486080": [
+"US without sponsorship",
+"2026-12-30"
+],
 "greenhouse:robinhood:8488643": [
 "US without sponsorship",
 "2026-12-30"
@@ -7704,6 +7720,10 @@
 "staff or lead with no experience stated",
 "2026-12-30"
 ],
+"workday:broadcom.wd1/broadcom/External_Career:Staff-Software-Engineer_R028283-6": [
+"experience",
+"2026-12-30"
+],
 "workday:intel.wd1/intel/External:Infrastructure-Devops-Platform-Engineer_JR0290379": [
 "experience",
 "2026-12-29"
@@ -7726,18 +7746,30 @@
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:Lead-Software-Engineer---Database-Systems--Databasecom-Hyper_JR368927": [
 "experience",
-"2026-12-29"
+"2026-12-30"
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:MTS-SMTS-LMTS--Software-Engineer_JR345413": [
 "experience",
 "2026-12-29"
 ],
+"workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-LMTS_JR338174": [
+"experience",
+"2026-12-30"
+],
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-SMTS_JR365866": [
 "experience",
-"2026-12-29"
+"2026-12-30"
+],
+"workday:wf.wd1/wf/WellsFargoJobs:Lead-Specialty-Software-Engineer--CDS-Trading---Data-Analytics_R-592486": [
+"staff or lead with no experience stated",
+"2026-12-30"
+],
+"workday:wf.wd1/wf/WellsFargoJobs:Lead-Specialty-Software-Engineer_R-592315": [
+"staff or lead with no experience stated",
+"2026-12-30"
 ],
 "workday:workday.wd5/workday/Workday:Sr-AI-Deployment-Engineer_JR-0109911": [
 "experience",
-"2026-12-29"
+"2026-12-30"
 ]
 }
