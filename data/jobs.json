@@ -1308,7 +1308,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "London"
 ],
@@ -1919,7 +1919,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Remote"
 ],
@@ -3632,7 +3632,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Sydney"
 ],
@@ -4320,7 +4320,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -5417,9 +5417,10 @@
 "years_text": "5+ years of non-internship professional software development experience"
 },
 "direct:amazon:10593974": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Bengaluru"
 ],
@@ -6212,7 +6213,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -7092,9 +7093,10 @@
 "years_text": "3+ years of non-internship professional software development experience"
 },
 "direct:amazon:10626056": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Bengaluru"
 ],
@@ -10030,9 +10032,10 @@
 "years_text": "on on software engineering concepts and 3+ years applied experience"
 },
 "direct:jpmorgan:210782490": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Hyderabad"
 ],
@@ -10426,9 +10429,10 @@
 "years_text": "on on software engineering concepts and 5+ years applied experience"
 },
 "direct:jpmorgan:210803289": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Bengaluru"
 ],
@@ -10570,9 +10574,10 @@
 "years_text": null
 },
 "direct:jpmorgan:210808210": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Hyderabad"
 ],
@@ -10588,9 +10593,10 @@
 "years_text": "on on software engineering concepts and 3+ years applied experience"
 },
 "direct:jpmorgan:210808215": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Hyderabad"
 ],
@@ -12167,7 +12173,7 @@
 "greenhouse:binance:5073128101": {
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Singapore"
 ],
@@ -12365,7 +12371,7 @@
 "greenhouse:celonis:8037503003": {
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "London"
 ],
@@ -14834,7 +14840,7 @@
 "greenhouse:okta:8505863": {
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -15444,9 +15450,10 @@
 "years_text": "3+ Years of experience in Developer level Linux platform experience;"
 },
 "greenhouse:razorpaysoftwareprivatelimited:4767141005": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Bengaluru"
 ],
@@ -17312,9 +17319,10 @@
 "years_text": "5+ years of hands-on experience in platform engineering, infrastructure, or DevOps, with a track record of ind"
 },
 "smartrecruiters:grab:744000157760999": {
+"closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Singapore"
 ],
@@ -17674,7 +17682,7 @@
 "workday:intel.wd1/intel/External:Senior-Low-Level-Software-Engineer_JR0288297": {
 "company": "Intel",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -17720,6 +17728,24 @@
 "tier": 1,
 "title": "Senior Software Engineer",
 "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Senior-Software-Engineer_R-292850",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:mastercard.wd1/mastercard/CorporateCareers:Senior-Software-Engineer_R-293208": {
+"company": "Mastercard",
+"first_seen": "2026-12-31T01:04:55+00:00",
+"misses": 0,
+"places": [
+"Dublin"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Dublin-Ireland/Senior-Software-Engineer_R-293208",
 "visa": "unknown",
 "years": null,
 "years_min": null,
@@ -18323,7 +18349,7 @@
 "workday:wf.wd1/wf/WellsFargoJobs:Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633": {
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
@@ -18415,7 +18441,7 @@
 "workday:wf.wd1/wf/WellsFargoJobs:Lead-Software-Engineer_R-593704": {
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -18451,7 +18477,7 @@
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Infrastructure-Engineer_R-564802-1": {
 "company": "Wells Fargo",
 "first_seen": "2026-12-30T11:56:05+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru",
 "Hyderabad"
@@ -18506,7 +18532,7 @@
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Software-Engineer_R-593707": {
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -18524,7 +18550,7 @@
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Software-Engineer_R-593714": {
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -18556,5 +18582,23 @@
 "years": "4+",
 "years_min": 4,
 "years_text": "4+ years of Specialty Software Engineering experience, or equivalent demonstrated through one or a combination"
+},
+"workday:workday.wd5/workday/Workday:Fullstack-Software-Engineer---Workday-Orchestrate_JR-0112032": {
+"company": "Workday",
+"first_seen": "2026-12-31T01:04:55+00:00",
+"misses": 0,
+"places": [
+"Dublin"
+],
+"posted": "2026-12-15",
+"role": "Full stack",
+"rules": "bc609ff2302e",
+"tier": 2,
+"title": "Fullstack Software Engineer - Workday Orchestrate",
+"url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Fullstack-Software-Engineer---Workday-Orchestrate_JR-0112032",
+"visa": "unknown",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years of experience in software development engineering, including designing, developing, and deploying sof"
 }
 }
