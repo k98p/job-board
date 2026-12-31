@@ -7240,7 +7240,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Sydney"
 ],
@@ -7928,7 +7928,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 15,
+"misses": 16,
 "places": [
 "Hyderabad"
 ],
@@ -8739,7 +8739,7 @@
 "closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Bengaluru"
 ],
@@ -9051,7 +9051,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Bengaluru"
 ],
@@ -9881,7 +9881,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -10800,7 +10800,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Bengaluru"
 ],
@@ -12098,7 +12098,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Munich"
 ],
@@ -13975,7 +13975,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "London"
 ],
@@ -14336,7 +14336,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Hyderabad"
 ],
@@ -14535,7 +14535,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -14860,7 +14860,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Bengaluru"
 ],
@@ -14951,7 +14951,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -15024,7 +15024,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -15061,7 +15061,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Hyderabad"
 ],
@@ -15080,7 +15080,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Hyderabad"
 ],
@@ -15189,7 +15189,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -15262,7 +15262,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -15407,7 +15407,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -15426,7 +15426,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -15445,7 +15445,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -15464,7 +15464,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -15717,7 +15717,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -15773,7 +15773,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -15829,7 +15829,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -15848,7 +15848,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -16038,7 +16038,7 @@
 "direct:microsoft:1970393557050071": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"last_seen": "2026-12-31T15:05:01+00:00",
+"last_seen": "2026-12-31T17:04:50+00:00",
 "misses": 0,
 "places": [
 "UK",
@@ -16172,6 +16172,25 @@
 "years": "4+",
 "years_min": 4,
 "years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
+},
+"direct:microsoft:1970393557114415": {
+"company": "Microsoft",
+"first_seen": "2026-12-31T17:04:50+00:00",
+"last_seen": "2026-12-31T17:04:50+00:00",
+"misses": 0,
+"places": [
+"Dublin"
+],
+"posted": "2026-12-03T14:56:48+00:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer - Observability",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557114415",
+"visa": "unknown",
+"years": "3+",
+"years_min": 3,
+"years_text": "3+ years of software development with demonstrated experience shipping products or services"
 },
 "direct:microsoft:1970393557114738": {
 "company": "Microsoft",
@@ -17382,7 +17401,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 12,
+"misses": 13,
 "places": [
 "Singapore"
 ],
@@ -18411,7 +18430,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 12,
+"misses": 13,
 "places": [
 "London"
 ],
@@ -23734,7 +23753,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 12,
+"misses": 13,
 "places": [
 "Bengaluru"
 ],
@@ -24996,7 +25015,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Bengaluru"
 ],
@@ -28665,7 +28684,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Sydney"
 ],
@@ -28684,7 +28703,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Sydney"
 ],
@@ -29279,7 +29298,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Singapore"
 ],
@@ -30090,7 +30109,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Singapore"
 ],
@@ -30209,6 +30228,24 @@
 "title": "Senior Software Engineer - Machine Learning Platform",
 "url": "https://jobs.smartrecruiters.com/Wise/744000168768299",
 "visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:barclays.wd3/barclays/External_Career_Site_Barclays:Customer-Journey-Labs-Software-Engineer---AVP_JR-0000136177": {
+"company": "Barclays",
+"first_seen": "2026-12-31T17:04:50+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-07",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 2,
+"title": "Customer Journey Labs Software Engineer - AVP",
+"url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Customer-Journey-Labs-Software-Engineer---AVP_JR-0000136177",
+"visa": "not needed",
 "years": null,
 "years_min": null,
 "years_text": null
@@ -30397,6 +30434,25 @@
 "years": "5–12",
 "years_min": 5,
 "years_text": "At least 5 to 12 years of proven experience in software development, with strong expertise in C++ programming and objec"
+},
+"workday:lseg.wd3/lseg/Careers:Software-Engineer_R0126100": {
+"company": "LSEG",
+"first_seen": "2026-12-31T17:04:50+00:00",
+"last_seen": "2026-12-31T17:04:50+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-29",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 2,
+"title": "Software Engineer",
+"url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-A-RMZ-Infinity/Software-Engineer_R0126100",
+"visa": "not needed",
+"years": "1+",
+"years_min": 1,
+"years_text": "At least 1 year of software development experience using STL and medium to complex business logic using C++ and basic t"
 },
 "workday:mastercard.wd1/mastercard/CorporateCareers:Senior-Software-Engineer_R-292850": {
 "company": "Mastercard",
