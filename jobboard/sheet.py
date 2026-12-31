@@ -26,7 +26,7 @@ NOTES = ["Pay: Levels.fyi, median total yearly pay for software engineers, read 
 def when(iso):
     """IST time, or just the date for sites that don't publish a time."""
     if not iso:
-        return "Not published"
+        return ""  # sorts last, unlike a word
     if len(iso) == 10:
         return iso
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(IST).strftime("%Y-%m-%d %H:%M")
