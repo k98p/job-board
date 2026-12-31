@@ -34,6 +34,8 @@ class Score(unittest.TestCase):
 
     def test_tabs(self):
         t = sheet.tabs({"a": JOB, "b": {**JOB, "closed": "x"}}, {}, NOW)
+        u = sheet.tabs({"a": {**JOB, "posted": None}}, {}, NOW)["India"][1]
+        self.assertEqual(u[8], "2027-01-01 (found)")
         self.assertEqual([len(t["India"]), len(t["Europe"]), len(t["US"])], [2, 2, 1])
 
 

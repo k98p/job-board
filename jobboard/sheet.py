@@ -26,7 +26,7 @@ NOTES = ["Pay: Levels.fyi, median total yearly pay for software engineers, read 
 def when(iso):
     """IST time, or just the date for sites that don't publish a time."""
     if not iso:
-        return ""  # sorts last, unlike a word
+        return ""
     if len(iso) == 10:
         return iso
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(IST).strftime("%Y-%m-%d %H:%M")
@@ -73,7 +73,7 @@ def tabs(jobs, status, now):
         if j.get("closed"):
             continue
         row = [score(j, now), j["company"], j["title"], j["url"], j["role"], ", ".join(j["places"]), j["years"] or "Not stated", VISA[j["visa"]],
-               when(j["posted"]), when(j["first_seen"]), reason(j, now), "", "", k]
+               when(j["posted"]) or when(j["first_seen"])[:10] + " (found)", when(j["first_seen"]), reason(j, now), "", "", k]
         for r in regions(j["places"]):
             by[r].append(row)
     return {**{r: [HEAD] + spread(rows) for r, rows in by.items()}, **{t: [CO_HEAD] + companies(jobs, status, r) for r, t in COMPANY_TABS.items()}}
