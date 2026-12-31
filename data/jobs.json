@@ -7221,7 +7221,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Sydney"
 ],
@@ -7909,7 +7909,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 9,
+"misses": 10,
 "places": [
 "Hyderabad"
 ],
@@ -8719,7 +8719,7 @@
 "direct:amazon:10588284": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -9031,7 +9031,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -9861,7 +9861,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Bengaluru"
 ],
@@ -10326,6 +10326,24 @@
 "years_min": null,
 "years_text": null
 },
+"direct:amazon:10619095": {
+"company": "Amazon",
+"first_seen": "2026-12-31T09:05:08+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Development Engineer, RBS Tech",
+"url": "https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech",
+"visa": "not needed",
+"years": "3+",
+"years_min": 3,
+"years_text": "3+ years of non-internship professional software development experience"
+},
 "direct:amazon:10619831": {
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
@@ -10762,7 +10780,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -12060,7 +12078,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Munich"
 ],
@@ -13937,7 +13955,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "London"
 ],
@@ -14298,7 +14316,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Hyderabad"
 ],
@@ -14497,7 +14515,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -14822,7 +14840,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -14913,7 +14931,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -14968,7 +14986,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -15005,7 +15023,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Hyderabad"
 ],
@@ -15024,7 +15042,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Hyderabad"
 ],
@@ -15133,7 +15151,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -15188,7 +15206,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -15333,7 +15351,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -15352,7 +15370,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -15371,7 +15389,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -15390,7 +15408,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -15643,7 +15661,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Hyderabad"
 ],
@@ -15699,7 +15717,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -15755,7 +15773,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -15774,7 +15792,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -17269,7 +17287,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Singapore"
 ],
@@ -18298,7 +18316,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "London"
 ],
@@ -23621,7 +23639,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Bengaluru"
 ],
@@ -24883,7 +24901,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -25347,6 +25365,24 @@
 "years": null,
 "years_min": null,
 "years_text": null
+},
+"greenhouse:roku:8484520": {
+"company": "Roku",
+"first_seen": "2026-12-31T09:05:08+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-31T03:13:54-05:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Senior Software Engineer - DevOps Big Data",
+"url": "https://www.weareroku.com/jobs/8484520?gh_jid=8484520",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "p]:inline\" data-streamdown=\"list-item\">5+ years of experience in DevOps or Site Reliability Engineering (SRE)"
 },
 "greenhouse:rubrik:8349847": {
 "company": "Rubrik",
@@ -29146,7 +29182,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Singapore"
 ],
@@ -29957,7 +29993,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Singapore"
 ],
