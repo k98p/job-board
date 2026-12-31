@@ -7221,7 +7221,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 9,
+"misses": 10,
 "places": [
 "Sydney"
 ],
@@ -7909,7 +7909,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Hyderabad"
 ],
@@ -8717,9 +8717,10 @@
 "years_text": "3+ years of non-internship professional software development experience"
 },
 "direct:amazon:10588284": {
+"closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -9031,7 +9032,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Bengaluru"
 ],
@@ -9861,7 +9862,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -10780,7 +10781,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Bengaluru"
 ],
@@ -12078,7 +12079,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Munich"
 ],
@@ -13955,7 +13956,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "London"
 ],
@@ -14316,7 +14317,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Hyderabad"
 ],
@@ -14515,7 +14516,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -14840,7 +14841,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Bengaluru"
 ],
@@ -14931,7 +14932,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -14945,6 +14946,24 @@
 "years": "5+",
 "years_min": 5,
 "years_text": "cation on data engineering concepts and 5+ years applied experience."
+},
+"direct:jpmorgan:210806746": {
+"company": "JPMorgan Chase",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Lead Software Engineer- DBA, Aurora PostgreSQL",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806746",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "on on software engineering concepts and 5+ years applied experience"
 },
 "direct:jpmorgan:210806766": {
 "company": "JPMorgan Chase",
@@ -14986,7 +15005,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -15023,7 +15042,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Hyderabad"
 ],
@@ -15042,7 +15061,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Hyderabad"
 ],
@@ -15151,7 +15170,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -15206,7 +15225,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -15351,7 +15370,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -15370,7 +15389,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -15389,7 +15408,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -15408,7 +15427,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -15661,7 +15680,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -15717,7 +15736,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -15773,7 +15792,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -15792,7 +15811,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -15940,6 +15959,26 @@
 "years_min": null,
 "years_text": null
 },
+"direct:microsoft:1970393557041948": {
+"company": "Microsoft",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"Hyderabad",
+"Bengaluru"
+],
+"posted": "2026-12-31T06:42:59+00:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer II - CoreAI",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557041948",
+"visa": "not needed",
+"years": "3+",
+"years_min": 3,
+"years_text": "Science or related technical field AND 3+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
+},
 "direct:microsoft:1970393557043583": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
@@ -16003,14 +16042,14 @@
 "direct:microsoft:1970393557050960": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
 ],
 "posted": "2026-12-24T05:50:33+00:00",
 "role": "Software engineer",
-"rules": "bc609ff2302e",
+"rules": "266fb5d792f0",
 "tier": 1,
 "title": "Software Engineer",
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557050960",
@@ -16022,14 +16061,14 @@
 "direct:microsoft:1970393557078654": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
 ],
-"posted": "2026-11-28T13:03:59+00:00",
+"posted": "2026-12-30T13:16:06+00:00",
 "role": "Software engineer",
-"rules": "bc609ff2302e",
+"rules": "266fb5d792f0",
 "tier": 1,
 "title": "Software Engineer II",
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557078654",
@@ -16173,6 +16212,25 @@
 "years_min": null,
 "years_text": null
 },
+"direct:microsoft:1970393557136868": {
+"company": "Microsoft",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-30T06:31:11+00:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557136868",
+"visa": "not needed",
+"years": "2+",
+"years_min": 2,
+"years_text": "er Science or related technical field - 2+ years of technical engineering experience with coding in languages such as C, C++, C#, Java, JavaScript, or"
+},
 "direct:microsoft:1970393557138190": {
 "company": "Microsoft",
 "first_seen": "2026-12-30T03:32:49+00:00",
@@ -16195,7 +16253,7 @@
 "direct:microsoft:1970393557138194": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2026-12-29T22:43:23+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
 "misses": 0,
 "places": [
 "Hyderabad",
@@ -16203,7 +16261,7 @@
 ],
 "posted": "2026-12-24T05:41:34+00:00",
 "role": "Software engineer",
-"rules": "bc609ff2302e",
+"rules": "266fb5d792f0",
 "tier": 1,
 "title": "Software Engineering IC4",
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557138194",
@@ -17287,7 +17345,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Singapore"
 ],
@@ -18316,7 +18374,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "London"
 ],
@@ -23639,7 +23697,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -24901,7 +24959,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Bengaluru"
 ],
@@ -29182,7 +29240,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 8,
+"misses": 9,
 "places": [
 "Singapore"
 ],
@@ -29993,7 +30051,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Singapore"
 ],
@@ -30147,6 +30205,83 @@
 "tier": 2,
 "title": "Senior Software Development Engineer",
 "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/London-Eng/Senior-Software-Development-Engineer_R1006930-1",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:cisco.wd5/cisco/Cisco_Careers:Senior-Software-Engineer---AI-Platform_2031605-1": {
+"company": "Cisco",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"Sydney"
+],
+"posted": "2026-12-11",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Senior Software Engineer - AI Platform",
+"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Senior-Software-Engineer---AI-Platform_2031605-1",
+"visa": "no",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:cisco.wd5/cisco/Cisco_Careers:Senior-Software-Engineer_2025806": {
+"company": "Cisco",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"Krakow",
+"Warsaw"
+],
+"posted": "2026-12-10",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Senior-Software-Engineer_2025806",
+"visa": "unknown",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years of professional experience in software development."
+},
+"workday:cisco.wd5/cisco/Cisco_Careers:Software-Engineer---AI-ML_2033880": {
+"company": "Cisco",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer – AI/ML",
+"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033880",
+"visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:citi.wd5/citi/2:FX-Client-Platforms---Senior-Software-Engineer--SVP-_261013181-1": {
+"company": "Citi",
+"first_seen": "2026-12-31T10:04:30+00:00",
+"last_seen": "2026-12-31T10:04:30+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-22",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 2,
+"title": "FX Client Platforms - Senior Software Engineer (SVP)",
+"url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/FX-Client-Platforms---Senior-Software-Engineer--SVP-_261013181-1",
 "visa": "unknown",
 "years": null,
 "years_min": null,
