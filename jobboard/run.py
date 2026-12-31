@@ -13,7 +13,7 @@ from .score import age_days
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-MISSES = 3          # runs a job must be missing before we call it closed
+MISSES = 2          # runs a job must be missing before we call it closed
 UNSEEN_DAYS = 2     # the same, for sites we only read in part each run
 KEEP_CLOSED = 30    # days
 
@@ -33,14 +33,16 @@ STALE_HOURS = 8     # only report a busy site as a problem after this long
 
 def read_all(srcs, status):
     """Every source at once, except Workday: its companies share one limit, so read
-    them one by one, longest-waiting first, and stop after three refusals."""
+    them one by one, longest-waiting first, and stop after eight refusals."""
     wd = sorted((s for s in srcs if s[0] == "workday"), key=lambda s: status.get(f"workday:{s[1]}", {}).get("last_ok") or "")
 
     def workday():
         out, refused = [], 0
         for s in wd:
-            r = (s, [], BUSY, False) if refused >= 3 else read(s)
-            refused += r[2] == BUSY
+            r = (s, [], BUSY, False) if refused >= 8 else read(s)
+            if r[2] == BUSY:
+                refused += 1
+                time.sleep(2)
             out.append(r)
         return out
 
@@ -74,7 +76,7 @@ def main():
 
     cfg = json.loads((ROOT / "companies.json").read_text())
     todo_src = [(s, b, n, t) for s, bs in cfg.items() if isinstance(bs, dict) for b, (n, t) in bs.items()]
-    sources.deadline = time.monotonic() + 45
+    sources.deadline = time.monotonic() + float(os.environ.get("LIST_SECONDS", 45))
     present, queue, ok, part = set(), [], set(), set()
     for (system, board, name, tier), found, err, partial in read_all(todo_src, status):
         key = f"{system}:{board}"
@@ -85,12 +87,15 @@ def main():
         if err == BUSY:
             waited = age_days(old.get("last_ok"), now)
             problem = None if waited is not None and waited * 24 < STALE_HOURS else "too busy to read, will keep trying"
-        status[key] = {"name": name, "count": old.get("count", 0) if err else len(found), "error": problem, "last_ok": old.get("last_ok") if err else stamp}
+        status[key] = {"name": name, "count": old.get("count", 0) if err else len(found), "error": problem, "last_ok": old.get("last_ok") if err else stamp, "regions": old.get("regions", [])}
         if err:
             continue
         ok.add(key)
         if partial:
             part.add(key)
+        if found:
+            hires = {r for j in found for r in match.regions(match.places(j["locations"], j["remote"]))}
+            status[key]["regions"] = sorted(hires | (set(old.get("regions", [])) if partial else set()))
         for j in found:
             k = f"{key}:{j['id']}"
             if k in present or not match.role(j["title"]):
@@ -181,7 +186,7 @@ def main():
     save("jobs.json", jobs), save("seen.json", seen), save("status.json", status)
     (ROOT / "README.md").write_text(render.summary(jobs, status, now, waiting))
     (ROOT / "alert.md").write_text(render.alert(fresh, now))
-    (ROOT / "sheet.json").write_text(json.dumps(sheet.rows(jobs, now), ensure_ascii=False))
+    (ROOT / "sheet.json").write_text(json.dumps(sheet.tabs(jobs, status, now), ensure_ascii=False))
     bad = [v["name"] + ": " + v["error"] for v in status.values() if v["error"]]
     print(f"sources {len(ok)}/{len(status)} ok, judged {len(queue) - waiting - failed}, new {len(fresh)}, waiting {waiting}, detail failures {failed}, "
           f"open {sum(not j.get('closed') for j in jobs.values())}")

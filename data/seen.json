@@ -1,5 +1,21 @@
 {
-"_rules": "bc609ff2302e",
+"_rules": "266fb5d792f0",
+"ashby:1password:25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:airbyte:49a74b79-7c2a-455c-b714-84e74121403d": [
+"experience",
+"2026-12-31"
+],
+"ashby:airbyte:735d5deb-ba6e-49b2-88ba-5ebdf8d315a0": [
+"experience",
+"2026-12-31"
+],
+"ashby:airbyte:b59bbc91-fb77-4a08-9c47-0fca7f755942": [
+"experience",
+"2026-12-31"
+],
 "ashby:airwallex:078de7a5-2f5b-4420-ba5c-8d82a2110548": [
 "experience",
 "2026-12-31"
@@ -136,6 +152,10 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:airwallex:f4d64c0e-2425-409c-a296-4c4c6b9fe824": [
+"needs another language",
+"2026-12-31"
+],
 "ashby:airwallex:f5be8477-ca01-418b-bd22-946430d28831": [
 "US without sponsorship",
 "2026-12-31"
@@ -146,6 +166,90 @@
 ],
 "ashby:airwallex:fd520779-25ce-427e-9082-0856ea194624": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:alan:14729a35-9c9f-479e-860b-3d6c1348a2b0": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:alan:1b8c1b77-5259-4dfc-bb01-b7c970664bd6": [
+"experience",
+"2026-12-31"
+],
+"ashby:alan:365d6221-3e0f-4243-a1fe-7dd1c284f1c0": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:alan:3b78382c-b243-46c1-a22e-a67850b21821": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:alan:3d583840-d762-45a7-ac7e-07b590c6cbd2": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:alan:48c185af-22d2-4137-9d86-cd450175d297": [
+"experience",
+"2026-12-31"
+],
+"ashby:alan:9160db0d-a894-4fba-be07-c4b9f6fd2605": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:alan:db5dd7b8-0468-4dfc-87ac-03337bf1a674": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:alan:ee153e20-668b-4388-a4d1-370ddac39542": [
+"experience",
+"2026-12-31"
+],
+"ashby:alan:eecbe61b-ca24-4251-a0dc-f52ee7969e28": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:amo:08a0cb1c-dafe-4c97-86c0-f0ece6e1f2e3": [
+"experience",
+"2026-12-31"
+],
+"ashby:amo:5f204df7-6170-4256-ac64-8c92470cf885": [
+"experience",
+"2026-12-31"
+],
+"ashby:amo:8b244264-6f3a-4c15-a0c8-81feaf95ae19": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:amplitude:10e009bb-1c27-4e01-8221-a706fc065e58": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:amplitude:326944c1-7623-4ae4-bd92-fc0cc5b8b503": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:amplitude:501587a4-188f-4cb6-b3a0-fa55d345406a": [
+"experience",
+"2026-12-31"
+],
+"ashby:amplitude:8ae9a49d-36b2-470a-be85-17ec15ef35c3": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:amplitude:a3332f8c-ad59-4693-b517-697b5030d521": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:amplitude:c488d5fb-bb1e-4783-ad9a-3412324d4807": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:amplitude:d5ca7e93-0811-455e-a942-e85da8b29041": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:amplitude:fa3b877a-1bc7-4cbd-b816-45e54c1e19ef": [
+"experience",
 "2026-12-31"
 ],
 "ashby:anyscale:01aef589-e268-4b22-b513-d1f9f076210f": [
@@ -177,7 +281,7 @@
 "2026-12-31"
 ],
 "ashby:baseten:11ab2593-6648-4943-ab4a-284fe7e89720": [
-"experience",
+"US without sponsorship",
 "2026-12-31"
 ],
 "ashby:baseten:126d54b4-a7bc-4456-bf4d-5d224e4f5d63": [
@@ -272,6 +376,98 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:betterup:cde95cb5-908e-4914-8379-7d2b12ef2762": [
+"experience",
+"2026-12-31"
+],
+"ashby:camunda:61f4461d-0d1f-4fc0-8842-11c4325595fa": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:camunda:987fb6e0-1e22-45e5-b152-57acbcb59cb2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:camunda:ffd8bcc4-f714-48cc-91a0-ad14e57bde98": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:022da778-f070-4f97-9c6b-b2622ef8b7b7": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:07120606-8ddb-43bd-8e79-453573c84760": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:2b22599f-b1ee-46ef-8684-1475bc49bac0": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:cerebras:2e8dc5fb-ffe2-44d7-ad37-6fb2f1a88351": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:315e96ea-e64d-4096-b9ba-c0025cf796f6": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:43c60fa4-0622-4fa1-a066-c3f800820952": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:5f0910ab-d750-4dd4-af43-21446237b45c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:63b9c135-ce5d-4898-8e4d-9422d39e4ca6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:78f1098a-6022-40ba-b7a0-948711921de2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:80775253-7fba-4a3b-87ee-0e70ce8e995c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:8318fcc4-cda9-426c-8ff5-9c8c01408268": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:cerebras:89ed36d3-d7e4-4c41-b466-2e39a30a84f4": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:bc6bb81e-6ade-49a7-b76e-5123d87bcbba": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:c0d8fa46-fd9e-49b5-80c9-040bbd0da916": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:ce441c5a-5c03-465a-8447-2bf1fdabf370": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:e391dd3c-5908-4533-93f3-fe471187dfa9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:e62f91e4-3079-45aa-87ff-b848b56c54e6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cerebras:ef15b7be-2fa3-4343-81aa-47ef65171af0": [
+"experience",
+"2026-12-31"
+],
+"ashby:cerebras:f25b9677-32fa-41ed-84d1-0ed704a98533": [
+"experience",
+"2026-12-31"
+],
 "ashby:clickhouse:0783beef-b3db-4396-918a-cd8cc7758fde": [
 "US without sponsorship",
 "2026-12-31"
@@ -288,12 +484,20 @@
 "experience",
 "2026-12-31"
 ],
+"ashby:clickhouse:24aecf2b-0948-4fd0-94d2-1cb9875a59cd": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:clickhouse:2a0fa959-037e-44b7-b552-6b15d34e9ba9": [
 "US without sponsorship",
 "2026-12-31"
 ],
 "ashby:clickhouse:34b4407c-b902-4745-9437-e25f9707bd9b": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:clickhouse:34f9f534-67af-46ff-89a9-b3e0dece6a85": [
+"needs another language",
 "2026-12-31"
 ],
 "ashby:clickhouse:368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d": [
@@ -326,6 +530,10 @@
 ],
 "ashby:clickhouse:77bd10be-b4f0-4ca7-8e64-403be164a0da": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:clickhouse:7fb1aca5-b7d2-463b-aac0-28b75cfbec7d": [
+"experience",
 "2026-12-31"
 ],
 "ashby:clickhouse:863956bc-9a2e-4531-ba9e-45c409e4f1ca": [
@@ -396,11 +604,39 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:clickhouse:db498a8c-c8d8-405b-b86a-0943a5122e7d": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:clickhouse:e1a83e12-d19b-40e8-b946-18d5a88b8f1c": [
 "US without sponsorship",
 "2026-12-31"
 ],
 "ashby:clickhouse:e6ea501b-70dc-4d50-8e53-68ec87139b6d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:clickup:3dddfea4-7c61-4a98-85a7-c9ea230791ca": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cognition:13fdacf7-b4dc-4b9a-ac43-addc87de79ec": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cognition:439404bb-3185-4d22-b6df-4a5e39a510d6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cognition:d72d584c-bb11-4b6a-b043-d81425ea884a": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cognition:e8086415-62bc-4cc0-96a4-84bb56182d35": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cognition:f1430967-f367-4afe-9107-e58da423633c": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -421,10 +657,6 @@
 "2026-12-31"
 ],
 "ashby:cohere:41f23dad-9da2-451a-bd1e-a1800437cb64": [
-"US without sponsorship",
-"2026-12-31"
-],
-"ashby:cohere:443368a3-6276-4b90-9671-27fed40fd6d2": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -456,12 +688,68 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:column:1367df7a-7824-41a4-9d71-9c396a67e2b4": [
+"experience",
+"2026-12-31"
+],
+"ashby:column:5d465c7c-9e05-4ec0-83fc-4bb3ea6105d0": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:column:8ad3cf7b-7ea3-47f6-86c4-c83a9d78ff50": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:column:fad3b99d-89a6-4bbd-87bc-1f092ca1145f": [
+"needs another language",
+"2026-12-31"
+],
 "ashby:composio:bfb59e2d-a92c-46e9-8d67-3a09208a7e5e": [
 "US without sponsorship",
 "2026-12-31"
 ],
 "ashby:composio:c4795283-1766-4b5f-9079-eefe47ddb318": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:cribl:090effe0-481a-43da-a181-416600d35c34": [
+"experience",
+"2026-12-31"
+],
+"ashby:cribl:0cedc307-2917-48c7-80a1-d50c93ad62ba": [
+"experience",
+"2026-12-31"
+],
+"ashby:cribl:2affe89b-0e1c-4fa0-9b94-9c9f45811a07": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:cribl:4af096f6-8558-42ce-81d7-9af13b02aa68": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cribl:5b5e8e4f-0805-4086-875f-1fac61fd939b": [
+"experience",
+"2026-12-31"
+],
+"ashby:cribl:64b02f05-5753-4224-a90b-076ce225ed60": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cribl:7e21627d-5692-4f8e-b5a3-160c704bc30c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:cribl:86117dfb-7ade-4359-9ba5-8cc1e44d33ed": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:cribl:b15dc6ba-34ad-4001-9ee9-d958cceccdd2": [
+"experience",
+"2026-12-31"
+],
+"ashby:cribl:c78e69ba-04fc-4eea-9319-5204bc86976b": [
+"experience",
 "2026-12-31"
 ],
 "ashby:crusoe:059284e3-7e71-4d8a-9379-7a485a8a4513": [
@@ -546,6 +834,10 @@
 ],
 "ashby:crusoe:fb2f4059-00a0-4e89-a58b-2e8d7a3ed0c6": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:cyberhaven:020d895a-a68e-400d-8b19-71634a331915": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "ashby:decagon:2351ca53-b7fd-4835-b967-4ae2b976b5b4": [
@@ -636,11 +928,211 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"ashby:docker:30babe0a-57e8-4425-8991-8797e8337e82": [
+"experience",
+"2026-12-31"
+],
+"ashby:docker:9bbe3ad7-f4be-4efa-8889-b93e9d62c1ed": [
+"experience",
+"2026-12-31"
+],
+"ashby:docker:ed0ec3c2-aa74-4d81-97d9-f99e6b47d078": [
+"experience",
+"2026-12-31"
+],
+"ashby:doctolib:7db195cf-57f3-4097-ac1d-0a3903bf10ff": [
+"experience",
+"2026-12-31"
+],
 "ashby:doctolib:b74850a3-cf80-4583-b00a-69bd9344978e": [
 "experience",
 "2026-12-31"
 ],
+"ashby:e2b:96b26fcc-daa1-4311-9ae2-a38426119dfa": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:e2b:98c4b5ca-05c0-4456-9b86-78fa4922d448": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:e2b:ad6febd3-7e17-403a-9449-fef78a8bb163": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:e2b:b183352f-bfbb-42fa-9e8f-a03f42162b74": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:elevenlabs:6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:eliseai:3e8782a8-f397-413d-8939-ab5e4913d954": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:eliseai:6b756f91-4355-49af-901b-77d3b62d656a": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:eliseai:bd740e67-b145-46f0-b1f0-0a13610365dc": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:eliseai:d2fa8099-0cd1-47f3-928e-073aece1f7cf": [
+"experience",
+"2026-12-31"
+],
+"ashby:eliseai:d9178355-392e-4197-811f-32a1f9c2887e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:eliseai:dc08433d-67d7-4498-891d-f7f174e312c1": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:eliseai:efc949ef-22ce-401c-8161-091e387e776d": [
+"experience",
+"2026-12-31"
+],
+"ashby:epidemic-sound:81e22adb-de47-4c57-b488-8bd9f916e022": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:epidemic-sound:c852ec26-1fbd-4e62-9e64-5e8c5725369c": [
+"experience",
+"2026-12-31"
+],
+"ashby:etched:0f9c0162-97c6-4be6-9cb7-d9afdcf0fa7c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:etched:1c03c13b-6f2e-44e7-b5bd-b7628412f8b9": [
+"experience",
+"2026-12-31"
+],
+"ashby:etched:38d0fd18-2ac1-4825-8182-5d235b266ea3": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:etched:4cd00190-49b5-44a5-b457-e3f4e3d1c2e8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:etched:57f67bcc-7913-4ecd-8224-40e560163202": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:etched:610c3836-9798-46ea-931a-02bb95b29467": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:etched:8e280db7-f954-4467-b3ea-b9b4386d6632": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:etched:b03b607d-88ef-4871-8496-98cfee9cef4b": [
+"experience",
+"2026-12-31"
+],
+"ashby:etched:b4ad6323-3d69-4881-a2db-e3967afbae65": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:0298c908-e2ff-4dbb-a8cc-4899a9f6737a": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:1f90ebb9-0f74-4a52-822a-d0ea6acdef4f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:41eb773d-9909-422c-b6b8-5bbdc407d318": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:57a15778-679b-45ef-a6d1-2aa3103b77d9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:8932d319-b456-4ee0-9efd-16d82be8de80": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:98a8bab6-4cbf-4d39-a5a7-0867addc4086": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:c4081592-fa8c-4fed-9041-70c62feee157": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:c53331ce-f70f-420f-ab42-08c6428ead93": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:c542d672-691c-46c1-9741-856d66f2c2ea": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:d785f622-9b1c-4e27-9cb6-686546028576": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:exa:eb9377c8-d553-4cc1-9964-a96e36012c30": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:14449619-5d7a-48e9-8419-d8097657955e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:2243dab2-62dc-4c64-b4bc-8f7314475607": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:3012b856-9dda-48b7-b497-8895de58ce55": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:372c8423-be64-463e-9bdd-0dbeb361b81e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:48962b15-6796-4f34-a4ca-4cebe142103d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:51e672be-a279-4295-a6b5-6c437da94a28": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:58d0e05c-6841-4651-9dd8-61037a0876a3": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:90629486-0281-4746-bb4c-5e614dd5cec8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:factory:ca2b1c66-153e-4353-9a59-4b2acbfbb2f0": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:faculty:043ba183-f468-4b8d-a61c-c536247c803e": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:faculty:68c71d8a-419d-4f1a-9949-cb902f1caa45": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:faculty:843abdb0-ac39-40d9-a2eb-7b883e72ea8b": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:firecrawl:bda40f47-a69b-44d4-ac1a-3f86f20d802d": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -724,6 +1216,142 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:fluidstack:0337be3a-3844-4832-9078-b098bdefd736": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:10215006-5bb7-423c-81be-2e41b84eff72": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:1f191895-fcfd-4cfb-8d4f-2cc3904e3cf2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:3d7e9a94-325f-4205-a88e-b765e137813f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:3dacc390-e34f-4644-8138-3dbd32d68682": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:559542ae-2c39-450b-af41-cb87c97796c1": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:69e471e5-d5a2-4a8d-a5c2-24b79e797b7b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:6e705aa9-fb62-4ecf-a86d-67bb900fba5b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:7a527b3f-0f4e-4c98-a67f-4a95437ac7c8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:835e6b2c-bf7a-41e8-a308-71ecf4adad07": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:86c88fd8-527a-4503-a142-0090936cab39": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:898454d6-3c07-452c-b0cb-de370942f22c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:9e7a062f-752b-4690-98fd-a3cf29860636": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:a59fc19b-ce9d-45ba-b303-58ec58ac6199": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:b1f04ac9-e0a0-430c-a77b-41ff56dd643a": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:b2c06bf2-6153-41ff-ade8-638894552984": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:c3d2563b-c884-4e8e-9f1d-aa4163aad4df": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:c761f619-c88f-4e30-b5de-059102f13b16": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:cd97ec50-81f7-4fdd-a95b-602e6e1303a8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:d724aa9e-db4f-443e-8f86-9d8ac13fd625": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:e3724ccd-ec69-4253-98e6-892c85264dc9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:eabc6d0d-c105-469d-8a58-7c05811fece5": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:f5444f2e-60a0-48ed-a38b-6c500743a6ff": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:f55e793b-ef9b-4e70-8c6b-6b0de57658e9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:fluidstack:fdf7e107-e93b-4eff-aa66-713bfe2e1411": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gamma:1d76bf68-c948-4594-a6f5-b836eaf33c4b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gamma:4b2c97d1-b12b-46b7-9e24-1fcd248e28a3": [
+"experience",
+"2026-12-31"
+],
+"ashby:gamma:5902d0ff-c12b-4506-8ef4-ac441a1a156e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gamma:71009abf-dff3-44a9-b347-95e3362bffef": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gamma:76767d60-e375-456d-a195-984854b256ce": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gamma:a546c0a8-4c8b-471c-909c-9c7b34d1f64d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gamma:fb12356a-e868-4a4a-801c-882a6b0ac83f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gen-digital:4de4bdbf-2004-41e9-b041-35b5b105b334": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gen-digital:f4ba76dd-84c7-497d-a5f6-2efcfe8deff4": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:getyourguide:0bd3f61a-55de-4825-be91-3abbe08ae3a2": [
 "experience",
 "2026-12-31"
@@ -737,6 +1365,46 @@
 "2026-12-31"
 ],
 "ashby:getyourguide:de78a539-f546-4920-8b07-bd9e574c0ea1": [
+"experience",
+"2026-12-31"
+],
+"ashby:gigaml:0356bbca-0bc4-4463-8ca6-ea2db04c0d83": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gigaml:0bd3cb15-811f-4a6b-ac12-781f24735a86": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gigaml:16876587-6ea6-4312-bf38-f62de6941626": [
+"experience",
+"2026-12-31"
+],
+"ashby:gigaml:824ffdd6-91d4-4377-a29a-d3e320c7b054": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gigaml:8adaaa03-6e33-4906-8ca3-6227abbee8bd": [
+"experience",
+"2026-12-31"
+],
+"ashby:gigaml:96f0c2f8-3d97-4763-ab46-b6af6ad8b2e7": [
+"experience",
+"2026-12-31"
+],
+"ashby:gigaml:ba9b543d-e85c-4bd1-978b-f838d7a4062f": [
+"experience",
+"2026-12-31"
+],
+"ashby:gigaml:d9a89446-1f1a-49c1-8df4-ae67aafe39bb": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gigaml:ea4abfde-77d8-4a80-878b-c5132163c7f0": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:gigs:c0947206-9dd6-4896-b353-8fd91cf64ebd": [
 "experience",
 "2026-12-31"
 ],
@@ -896,6 +1564,130 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:hinge-health:029922c4-a481-45b2-81f9-9c4dd76d3f1d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:0a1efa11-60f1-4d86-9f88-43362954c8ef": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:2eb66662-40fc-4554-b8b7-eb15bdadc3e4": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:4fba45fc-b27f-4ac8-9eac-2b8ac66c0a58": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:5011fad1-6e21-4ed2-be58-5b820e4f9b6f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:606c50e5-9b4d-41a3-9435-428bad17d01a": [
+"experience",
+"2026-12-31"
+],
+"ashby:hinge-health:6f03efe9-17b3-4aec-8c53-50a815edf9b2": [
+"experience",
+"2026-12-31"
+],
+"ashby:hinge-health:861316e2-8b23-43bc-85c4-5b0b93ca6bd0": [
+"experience",
+"2026-12-31"
+],
+"ashby:hinge-health:8bfabfb5-5e65-4781-9991-accef77b4295": [
+"experience",
+"2026-12-31"
+],
+"ashby:hinge-health:8da6ed79-cace-4156-9269-6f7124f40e6e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:aaef9501-f998-442b-882c-32d0e8023405": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:abcb2ec9-e2f0-4191-bc94-f73547db5499": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:d7bba1dc-1f6d-4ad0-9ad0-e65aa0aae628": [
+"experience",
+"2026-12-31"
+],
+"ashby:hinge-health:da6da560-9790-45a5-b805-a780c2aba505": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hinge-health:fa22327c-9984-4ea5-9994-fd2459dec8e1": [
+"experience",
+"2026-12-31"
+],
+"ashby:hopper:1814729f-bf68-45cb-8710-aa733714a91b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hopper:4142a491-9240-4a5c-837a-e5efc5a8ab1c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:hopper:927864e8-c69a-48c2-a1ff-e627b980fc8f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:inovalon:0c37e25d-6fd3-42c1-96e7-91d9521fd2d2": [
+"experience",
+"2026-12-31"
+],
+"ashby:inovalon:359ada14-bc6e-429d-98df-62adc95ad1cf": [
+"experience",
+"2026-12-31"
+],
+"ashby:inovalon:3e71e3e3-314d-4cc6-a607-7cc4894251c9": [
+"experience",
+"2026-12-31"
+],
+"ashby:inovalon:c2306aa2-1ddb-48ea-9522-78fe5ef2f10b": [
+"experience",
+"2026-12-31"
+],
+"ashby:kaluza:88476b58-dfb9-4ffb-84fb-076cf582abb8": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:kong:1fe4ace8-a6b7-41ae-bd48-0222727ad57b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:kong:33442c96-802c-450c-8200-16bbdf911142": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:kong:7784ccd4-fe19-40bb-a781-d0226beb4b03": [
+"experience",
+"2026-12-31"
+],
+"ashby:kong:d52fda5c-51b7-44b4-b152-32cc7b8ffcf1": [
+"experience",
+"2026-12-31"
+],
+"ashby:kong:e75c7ded-f94e-4ee8-9365-794bbd0e0e91": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:kraken.com:1684f021-2d66-43fb-ae49-30feb46bbdab": [
+"experience",
+"2026-12-31"
+],
+"ashby:kraken.com:7cf68627-a5f2-4f6b-b6a3-012c07fd7938": [
+"experience",
+"2026-12-31"
+],
+"ashby:kraken.com:c0d90cde-96ab-455a-b613-16b2f395e683": [
+"experience",
+"2026-12-31"
+],
 "ashby:lambda:0342f2f4-1ea4-451b-a1dd-84e707e5fef0": [
 "US without sponsorship",
 "2026-12-31"
@@ -960,10 +1752,6 @@
 "experience",
 "2026-12-31"
 ],
-"ashby:lambda:f7b9f214-b395-4fd3-8fc7-934da0106064": [
-"experience",
-"2026-12-30"
-],
 "ashby:lambda:fcf25f23-bc18-4090-aadf-77c6c70bfa3e": [
 "experience",
 "2026-12-31"
@@ -984,12 +1772,40 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:langchain:d8a8c75c-0456-440c-982e-3061133ad7f3": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:langchain:e6d2bc1e-e0b9-4076-be01-ef8681863c01": [
 "US without sponsorship",
 "2026-12-31"
 ],
 "ashby:langchain:f07c1416-f126-4925-8606-5dd7c5a90f6f": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:legora:33c8b9c1-f7b7-43bc-94f8-a16d540b8bd2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:legora:3fcdc6ba-e35f-470e-823e-7c4563c933a2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:legora:9cbd8455-89f5-46c7-b7ad-9a6255c8ebb4": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:legora:a7d29888-3159-4651-915a-d1a4814d1916": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:legora:f76a3939-895d-4203-9322-927bae45f533": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:level-ai:f74416b1-c490-4631-bbf8-71d9d80468f2": [
+"experience",
 "2026-12-31"
 ],
 "ashby:linear:0c7c2e26-0a98-42cf-a47c-9a3999fb513b": [
@@ -1008,6 +1824,26 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:livekit:463e2769-bb85-4429-96a3-3a175eb228cd": [
+"experience",
+"2026-12-31"
+],
+"ashby:livekit:b278b3c7-f9cd-4564-9c6b-ee655de75039": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:livekit:b889ef16-4d5d-4b71-b0a9-682026a0a1ee": [
+"experience",
+"2026-12-31"
+],
+"ashby:livekit:d9d5afc8-12f1-4943-a19c-f2b3359c1760": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:lovable:3b6525b4-8229-4b7e-a307-a550646d0483": [
+"experience",
+"2026-12-31"
+],
 "ashby:lovable:5757fd07-a192-4986-8cdc-1cded652d49d": [
 "experience",
 "2026-12-31"
@@ -1024,7 +1860,139 @@
 "experience",
 "2026-12-31"
 ],
+"ashby:lovable:99f2854e-4937-4227-b96a-81269b5f871d": [
+"experience",
+"2026-12-31"
+],
 "ashby:lovable:fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c": [
+"experience",
+"2026-12-31"
+],
+"ashby:mercor:03662092-4f6b-4c82-8d6d-5e7e839c31d7": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:35e1923b-3c1c-4bb4-94d6-ef3a529ef871": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:374cd009-516f-4a1f-abbf-bcca5287daae": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:3750ee8a-64d1-46ac-b4f9-6a823f949034": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:415d2ee3-44b9-40e5-ab4b-04340faa3872": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:4b0920c5-49f9-4851-a8ca-26825ff570f8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:4d817fa9-8860-4063-9da7-f484569ed1dc": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:4f4fc8c3-4056-47bb-9e00-1db6e5dd958f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:505df33d-4051-41b7-baa1-82723f3c1229": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:55fc9bb6-414b-49fc-b8df-595514bd67f1": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:5ece408b-0741-4917-a3f7-27d5acb25d57": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:6d1de461-c08d-419c-96cf-ed38083e0976": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:799ecfcc-4258-4075-8b11-12fc64fb2868": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:861df396-2508-4ede-97b8-51a85bbc98e2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:9431db0b-904e-4f91-8be7-87fad304db6d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:a24b4495-e8b8-475c-9946-7b7a35403bc2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:ae344099-3fde-4027-bfde-f953db8b4728": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:b0f12b3f-91ae-4b9e-ad0b-ed0299f80554": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:c6f9c6bd-68b8-49c5-aecb-b586616d7102": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:cae88190-a2fd-4d04-9352-9f48fedb56a7": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:da3f6d36-022d-4b64-a2cc-bbf1a424cc70": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:e106399e-d85e-4af2-9bc8-6a0e144f318f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:f6035e89-f820-482c-9500-efb70226b134": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mercor:fa580f7f-8752-428c-bb6b-439fa72c76e7": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mindbody:22eaffa5-ca64-4645-b2dc-9020748117b3": [
+"experience",
+"2026-12-31"
+],
+"ashby:mindbody:68fa3b43-9c55-4cf3-a81e-1a05423595c9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mistral.ai:2ec2dacd-1117-479b-a4c1-efa9df530798": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mistral.ai:56c046a0-98d1-4c44-a3c0-5d0e9b2c2c87": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:mistral.ai:7acbb74e-ca8e-44bb-8033-ca14f651dddc": [
+"experience",
+"2026-12-31"
+],
+"ashby:mistral.ai:80f8c81d-394f-4892-8f06-97a880563cc7": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:mistral.ai:8d8bfa51-122a-4a7a-bff0-197726ecfb7d": [
+"experience",
+"2026-12-31"
+],
+"ashby:mistral.ai:ca89e0d5-ac39-4a53-991a-e29217bd0baa": [
 "experience",
 "2026-12-31"
 ],
@@ -1069,6 +2037,50 @@
 "2026-12-31"
 ],
 "ashby:modal:cbbbee50-3d3b-4873-8ae8-ff4b885b8e54": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:moderntreasury:3fdb44fa-8285-4080-b840-bc645f8fef05": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:moderntreasury:f2ff4c9c-0c2f-4bb8-b446-77cab281126a": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:monday.com:004b8eae-05bc-4a62-9a3f-4ee3c982cedb": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:monday.com:035a07cb-8468-46dc-9942-0e7246903563": [
+"experience",
+"2026-12-31"
+],
+"ashby:monday.com:17243777-171b-4421-ad2e-ffe06c15af59": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:monday.com:4ca8e8f4-2023-4040-b2fa-8d83e8f8a148": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:monday.com:840ea873-bb6d-4473-81be-e39b61af01c6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:monday.com:ad41d520-8947-49e1-bb99-0cf431921684": [
+"experience",
+"2026-12-31"
+],
+"ashby:monday.com:cc73c9b7-6fbc-407f-bc36-5c53767fb428": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:monday.com:e1e9c1a3-a38c-44c5-98d7-bf1f4f2f9951": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:motherduck:111fd8f5-a8ad-4aa4-937f-79da7c2184db": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -1134,6 +2146,18 @@
 ],
 "ashby:notion:f524ef6b-6a8a-4d73-b7ff-eac85bd6c887": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:nubank:01dfff26-50a3-471f-890e-1be083ec113d": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:nubank:6820f968-78d2-4ff9-a569-1b0bc9b2dadb": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:nubank:cce0d503-c999-48fb-948b-ff3851b2f0a9": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "ashby:openai:00207abc-49b7-465c-a219-f7c1140f8047": [
@@ -1764,6 +2788,22 @@
 "experience",
 "2026-12-31"
 ],
+"ashby:patreon:9ab71088-7bd6-4742-9232-4c0345db6081": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:patreon:c277b009-0c9c-4ae7-a72b-56aaad0d985c": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:pennylane:aee7ca91-2914-4f12-bf27-88c2593e2c5c": [
+"experience",
+"2026-12-31"
+],
+"ashby:pennylane:ef6211d7-777e-4fd7-ae8f-d25c17df144d": [
+"experience",
+"2026-12-31"
+],
 "ashby:perplexity:043d6a58-87a1-4e3c-bf47-4dc351b94cf4": [
 "US without sponsorship",
 "2026-12-31"
@@ -1880,6 +2920,10 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:phantom:5198c911-6232-493d-bf14-41a13e713b99": [
+"experience",
+"2026-12-31"
+],
 "ashby:pinecone:08760530-e6c3-4167-9272-923d85a2388d": [
 "US without sponsorship",
 "2026-12-31"
@@ -1976,8 +3020,16 @@
 "US without sponsorship",
 "2026-12-31"
 ],
-"ashby:quantcast:9dff7e55-ebac-4af5-a57c-e3c9892fc5ee": [
+"ashby:polymarket:2d76aae2-f388-45cc-8c7b-70da9118c5f6": [
 "experience",
+"2026-12-31"
+],
+"ashby:qonto:607074df-cc9f-4f48-94e7-6f19e983ee19": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:quantexa:5d858bc2-cb61-4562-b0ef-a994cd2864a6": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "ashby:ramp:09360e92-fc95-4ba6-9611-dfefd60b13ce": [
@@ -2060,6 +3112,38 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:reflectionai:09d9bfdb-2aa7-4fe7-b133-3d3d3fe2a0cb": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:reflectionai:349b9229-a122-4d63-9f9e-835fbef1063a": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:reflectionai:3df75b72-7958-4cb4-a7ae-ac65787974fa": [
+"experience",
+"2026-12-31"
+],
+"ashby:reflectionai:4c20bdab-01ff-4ed8-9a75-d258465ba14f": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:reflectionai:90f44c78-5612-40ca-91b8-71575d774cf9": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:reflectionai:a4557506-cc62-4efc-b051-c393067c2740": [
+"experience",
+"2026-12-31"
+],
+"ashby:reflectionai:b8754754-e927-41db-8c33-3a5f72653631": [
+"experience",
+"2026-12-31"
+],
+"ashby:reflectionai:b8aa9e15-39c1-416d-bdca-9f06244ac5af": [
+"experience",
+"2026-12-31"
+],
 "ashby:render:06377f8a-a255-412a-8032-18ace1d005a5": [
 "experience",
 "2026-12-31"
@@ -2140,19 +3224,59 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"ashby:rogo:04777127-53d6-49cb-9372-4332280857a1": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:1c5d976d-5988-4551-a288-c0eeb88a0f1f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:46da838e-af45-4cb9-bb15-d1818613a876": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:7a995f99-b4e1-46e1-a805-d76c65ff63a0": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:9ab1b819-4fcf-4b14-98af-06dcfc82c31e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:ac4e74a3-4f95-4a5b-843c-d28591c82da8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:cb7ea008-687b-4689-a185-1df249e5e939": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:d2142883-08fd-4ffe-a678-44381c0d1b87": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:fd7cecdb-5ae4-494f-a2e1-fd310398efaf": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:rogo:fd7d1775-9fa3-470d-8cc1-b2c91e19a31b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:runpod:30f78916-f987-4f69-8b7a-087830c7d3f6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:runpod:d7c53f7a-ce66-4ecb-91f6-75b1565d4d62": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:runway:6dc52fd2-0ec0-4d93-9c67-23ebe95c2c4b": [
 "US without sponsorship",
 "2026-12-31"
 ],
 "ashby:runway:950876a1-709e-49b7-93f3-6e130efdf6fa": [
-"US without sponsorship",
-"2026-12-31"
-],
-"ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704": [
-"experience",
-"2026-12-31"
-],
-"ashby:sardine:5a6411d4-455f-48d5-a282-7bec2bec3494": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -2194,6 +3318,10 @@
 ],
 "ashby:sentry:f7b4f37b-4293-433d-910e-9033bf10d6d4": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:servicetitan:39637313-2592-4fda-8d25-c1953f6e5f2d": [
+"experience",
 "2026-12-31"
 ],
 "ashby:sierra:0cb4da3e-3c67-4f14-a84d-956042669275": [
@@ -2273,6 +3401,10 @@
 "2026-12-31"
 ],
 "ashby:sierra:b8666a78-fcb1-47bb-ad07-5edb6cd3ad71": [
+"experience",
+"2026-12-31"
+],
+"ashby:sierra:b89816c1-80b2-449b-b69e-2c261b8e9e23": [
 "experience",
 "2026-12-31"
 ],
@@ -2552,11 +3684,143 @@
 "experience",
 "2026-12-31"
 ],
+"ashby:socure:0fa30965-200d-435b-ad30-7f778b9f8ec7": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:socure:15872d0f-7897-4934-9567-8fb39a79378f": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:socure:382aacca-5f17-41a9-961e-6f89982058fe": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:socure:5fe679df-bf03-42e0-bcb0-7d4056b76f2c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:socure:66285a16-e1ef-43a0-8865-e25e143aea51": [
+"experience",
+"2026-12-31"
+],
+"ashby:socure:829a4670-67e4-497b-9544-9a77be69cdaf": [
+"experience",
+"2026-12-31"
+],
+"ashby:socure:d40ea2d5-8b9d-4168-aeee-e63387d25ba9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:socure:df5e69e4-e19a-495a-80d0-159528efd7a7": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:stream:82b37457-3d54-4f7a-8a0e-ae52c0b67362": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:suno:16c7d5bf-e43c-4319-bdfc-6a7dbdf58e43": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:2b0cd5e3-0e97-4c85-a959-56a421300ea4": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:suno:44860a61-5d54-4ba4-b48e-4378d3040da3": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:56372310-e8cd-4406-b843-394128dac97d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:6eea0863-41c3-4bce-b54e-7a1ae1670166": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:70bb2a0c-b32d-41ad-9848-158edd5e9bac": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:84af340c-efff-42b6-9861-4baee60b7405": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:9401ddbc-f1df-429c-ab35-9d3485e02785": [
+"experience",
+"2026-12-31"
+],
+"ashby:suno:9e6da9b6-8562-4d9e-ae8e-c3319f76bdba": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:adb5c5ef-5897-4acb-8014-0a7f162742d8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:dba162e0-97f1-4efe-b4ff-c7d671a01b11": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:e3ba8b9c-b1a4-43af-bafb-bb0a6afaa5cc": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:suno:f8fd9d3e-4ef7-471a-9205-9f7ca5c36c81": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:supabase:463d8cd7-3092-44eb-b80e-8d21008e569e": [
 "experience",
 "2026-12-31"
 ],
+"ashby:supabase:620bcab3-787c-4ffe-bd37-5d45e209925e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:supabase:9073c0cd-2545-473a-b2ac-63e4615c69b5": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:supabase:cb04ae3a-3a47-4e21-928f-c2456b7b214e": [
+"experience",
+"2026-12-31"
+],
+"ashby:surveymonkey:0223e383-e784-413d-8797-1b249017afe2": [
+"experience",
+"2026-12-31"
+],
+"ashby:surveymonkey:24dbe020-0755-489c-84dc-fae978f6909b": [
+"experience",
+"2026-12-31"
+],
+"ashby:surveymonkey:ae0feabb-22b9-498e-9f40-23eaaed68505": [
+"experience",
+"2026-12-31"
+],
+"ashby:surveymonkey:e86b5249-c583-4f65-a174-d14bf171af10": [
+"experience",
+"2026-12-31"
+],
+"ashby:surveymonkey:faea2da5-d203-4482-a12d-44a46780bb2d": [
+"experience",
+"2026-12-31"
+],
+"ashby:tacto:c90de680-5c9e-4cee-990a-3e78459e1b78": [
+"needs another language",
+"2026-12-31"
+],
+"ashby:tekion:0a9ec273-1b66-4b41-a831-79f664a64192": [
+"experience",
+"2026-12-31"
+],
+"ashby:tekion:3e6314d9-b1a0-4d41-81e1-c05c2b4e5cd7": [
+"experience",
+"2026-12-31"
+],
+"ashby:tekion:fc001a2f-b2fa-4d59-adbf-1aa7da763fde": [
 "experience",
 "2026-12-31"
 ],
@@ -2660,11 +3924,87 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"ashby:thought-machine:971d2ef1-63f8-4c80-86bb-594f4a1110d3": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:thoughtworks:2b991c89-56fa-4769-a3f0-5cb9c724a593": [
+"experience",
+"2026-12-31"
+],
+"ashby:thoughtworks:ace68b0f-a7a2-40b9-818f-139917638787": [
+"experience",
+"2026-12-31"
+],
+"ashby:thoughtworks:b7ed61e7-b648-4586-a643-9ab1d5769a26": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:thoughtworks:c8285da6-cb0d-43e5-abc9-c04ed2503932": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:thoughtworks:e36f125d-846f-4338-b450-3003ab4c8c42": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"ashby:tigerdata:8c701831-c4cf-4cc8-a9f0-0afa30474c08": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:trustly:133ffb79-553a-431c-8c09-6e42b5870e73": [
+"experience",
+"2026-12-31"
+],
+"ashby:trustly:2acbe9b7-1860-4aed-98cc-a2098d30ea85": [
+"experience",
+"2026-12-31"
+],
+"ashby:trustly:5fe23177-4d2b-4c18-a060-bc8b94620927": [
+"experience",
+"2026-12-31"
+],
+"ashby:trustly:646d4aee-ffc1-4100-9365-9654d40ddc25": [
+"experience",
+"2026-12-31"
+],
+"ashby:trustly:731ea89f-16fa-4abc-ac6b-b69a7c94f635": [
+"experience",
+"2026-12-31"
+],
+"ashby:trustly:a1595b31-7f2f-4d45-938d-8592c94a2790": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:trustly:a8977722-3da3-4186-b623-df9b68e2249c": [
+"experience",
+"2026-12-31"
+],
+"ashby:trustly:aa2da7bd-bb22-42c7-bb39-a95b260943fc": [
+"experience",
+"2026-12-31"
+],
 "ashby:uipath:733b5306-61f9-4320-904b-7e32fbdb32ac": [
 "US without sponsorship",
 "2026-12-31"
 ],
+"ashby:valon:2de94485-130f-4f93-abe7-c21d70401b0b": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:valon:7827fd75-02a2-4236-b661-67c53ce657ef": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:valon:9d1af085-b312-4f75-9b50-5d8fa4413fa8": [
+"experience",
+"2026-12-31"
+],
 "ashby:vanta:06fbe631-946a-4628-a3f8-9d5d523b9fb2": [
+"experience",
+"2026-12-31"
+],
+"ashby:voodoo:52969c9a-dc02-4e52-8f9c-4d87bb1b13c7": [
 "experience",
 "2026-12-31"
 ],
@@ -2692,6 +4032,54 @@
 "experience",
 "2026-12-31"
 ],
+"ashby:wealthsimple:8e3b93ba-4e96-47eb-8f88-d53bd1b1b225": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:webflow:17b87b13-474f-4636-9ccc-97f8296eab9e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:webflow:b9d5ffc3-6a7a-4c0e-8506-7548c7397a71": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:07a7d732-ac5d-4aab-b4bf-ee89951660c2": [
+"experience",
+"2026-12-31"
+],
+"ashby:workos:10d184bd-7b94-4205-8dc5-d3e3ede9bdc2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:1269a212-2b49-4e99-a379-fc47f1d76e46": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:639bcb50-f1dd-4756-aa45-ce176494b4b1": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:8317f6f4-3d85-4a9f-bec3-753e4b646fc2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:cff5a16f-fd1c-4b64-9b66-8a8321122375": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:d76843a8-2a45-444a-b187-3336b45a7934": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:efb9c3ce-a405-423f-8dc0-efa8064c0fea": [
+"US without sponsorship",
+"2026-12-31"
+],
+"ashby:workos:ffba59a1-cead-4231-bd2d-a24649c6a3b9": [
+"US without sponsorship",
+"2026-12-31"
+],
 "ashby:writer:2111a9b4-8dab-4562-9692-ad7cb2c7b968": [
 "US without sponsorship",
 "2026-12-31"
@@ -2714,6 +4102,14 @@
 ],
 "ashby:writer:f46621ab-1532-402f-9cd6-96b03f9eaec5": [
 "US without sponsorship",
+"2026-12-31"
+],
+"ashby:xero:b9f266cc-083f-46db-80a7-25a22b18a437": [
+"experience",
+"2026-12-31"
+],
+"ashby:xero:f2f032d2-b2c9-4bd4-8e54-97431b5a1cbb": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "direct:amazon:10558800": [
@@ -2788,6 +4184,50 @@
 "experience",
 "2026-12-31"
 ],
+"direct:goldman:108692": [
+"experience",
+"2026-12-31"
+],
+"direct:goldman:119977": [
+"experience",
+"2026-12-31"
+],
+"direct:goldman:169136": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:169165": [
+"experience",
+"2026-12-31"
+],
+"direct:goldman:170575": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:174505": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:177645": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:180700": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:183356": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:188640": [
+"US without sponsorship",
+"2026-12-31"
+],
+"direct:goldman:191547": [
+"US without sponsorship",
+"2026-12-31"
+],
 "direct:google:101111919615582918": [
 "experience",
 "2026-12-31"
@@ -2815,10 +4255,6 @@
 "direct:google:119011617802199750": [
 "experience",
 "2026-12-31"
-],
-"direct:google:124990370118279878": [
-"experience",
-"2026-12-29"
 ],
 "direct:google:125325901553377990": [
 "experience",
@@ -2848,6 +4284,10 @@
 "experience",
 "2026-12-31"
 ],
+"direct:google:140477596985893574": [
+"experience",
+"2026-12-31"
+],
 "direct:google:142524462435050182": [
 "experience",
 "2026-12-31"
@@ -2865,6 +4305,14 @@
 "2026-12-31"
 ],
 "direct:google:75618681668674246": [
+"experience",
+"2026-12-31"
+],
+"direct:google:75875516418007750": [
+"experience",
+"2026-12-31"
+],
+"direct:google:76410318229512902": [
 "experience",
 "2026-12-31"
 ],
@@ -2897,6 +4345,10 @@
 "2026-12-31"
 ],
 "direct:google:92359364676854470": [
+"experience",
+"2026-12-31"
+],
+"direct:google:95030503622484678": [
 "experience",
 "2026-12-31"
 ],
@@ -2956,10 +4408,6 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"direct:jpmorgan:210705851": [
-"staff or lead with no experience stated",
-"2026-12-30"
-],
 "direct:jpmorgan:210715495": [
 "staff or lead with no experience stated",
 "2026-12-31"
@@ -2996,6 +4444,10 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210759503": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "direct:jpmorgan:210760340": [
 "staff or lead with no experience stated",
 "2026-12-31"
@@ -3009,6 +4461,10 @@
 "2026-12-31"
 ],
 "direct:jpmorgan:210763839": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210764980": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -3036,11 +4492,59 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210771527": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "direct:jpmorgan:210771858": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210772418": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210773809": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210774912": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210775774": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210775790": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210779061": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "direct:jpmorgan:210782269": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210783519": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210784877": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210785205": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210785619": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210786697": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -3056,7 +4560,35 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210788784": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210788823": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210789001": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "direct:jpmorgan:210789818": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210789939": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210790472": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210790722": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210791355": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -3068,6 +4600,14 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210792090": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210792514": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "direct:jpmorgan:210794373": [
 "staff or lead with no experience stated",
 "2026-12-31"
@@ -3076,7 +4616,23 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210795824": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210796235": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210797393": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "direct:jpmorgan:210798366": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210798567": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -3100,6 +4656,14 @@
 "experience",
 "2026-12-31"
 ],
+"direct:jpmorgan:210802133": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210803332": [
+"experience",
+"2026-12-31"
+],
 "direct:jpmorgan:210804768": [
 "experience",
 "2026-12-31"
@@ -3120,21 +4684,29 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"direct:jpmorgan:210808319": [
-"experience",
-"2026-12-30"
-],
 "direct:jpmorgan:210808761": [
 "experience",
+"2026-12-31"
+],
+"direct:jpmorgan:210809962": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210809980": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "direct:jpmorgan:210810408": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"direct:jpmorgan:210810837": [
-"experience",
-"2026-12-30"
+"direct:jpmorgan:210812257": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210812313": [
+"staff or lead with no experience stated",
+"2026-12-31"
 ],
 "direct:jpmorgan:210812499": [
 "staff or lead with no experience stated",
@@ -3168,7 +4740,19 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"direct:jpmorgan:210816631": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210816982": [
+"experience",
+"2026-12-31"
+],
 "direct:jpmorgan:210817305": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"direct:jpmorgan:210817335": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -3196,85 +4780,41 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"direct:jpmorgan:210818649": [
+"direct:netflix:790317741558": [
 "experience",
 "2026-12-31"
 ],
-"direct:jpmorgan:210818985": [
-"staff or lead with no experience stated",
+"greenhouse:6sense:7100430": [
+"experience",
 "2026-12-31"
 ],
-"direct:microsoft:1970393556991524": [
+"greenhouse:6sense:7647929": [
 "experience",
-"2026-12-29"
+"2026-12-31"
 ],
-"direct:microsoft:1970393556992543": [
+"greenhouse:6sense:8258411": [
 "experience",
-"2026-12-29"
+"2026-12-31"
 ],
-"direct:microsoft:1970393556999798": [
-"experience",
-"2026-12-29"
+"greenhouse:6sense:8304082": [
+"US without sponsorship",
+"2026-12-31"
 ],
-"direct:microsoft:1970393557006368": [
+"greenhouse:6sense:8304088": [
 "experience",
-"2026-12-29"
+"2026-12-31"
 ],
-"direct:microsoft:1970393557007507": [
+"greenhouse:6sense:8304090": [
 "experience",
-"2026-12-29"
+"2026-12-31"
 ],
-"direct:microsoft:1970393557017633": [
+"greenhouse:6sense:8444302": [
 "experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557037550": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557041954": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557044875": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557045291": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557047820": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557054113": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557075823": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557106743": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557107354": [
-"experience",
-"2026-12-29"
-],
-"direct:microsoft:1970393557108833": [
-"experience",
-"2026-12-29"
+"2026-12-31"
 ],
 "greenhouse:adyen:7124398": [
 "experience",
 "2026-12-31"
-],
-"greenhouse:adyen:7342887": [
-"experience",
-"2026-12-29"
 ],
 "greenhouse:adyen:7342892": [
 "experience",
@@ -3328,15 +4868,19 @@
 "experience",
 "2026-12-31"
 ],
-"greenhouse:affirm:7819445003": [
-"US without sponsorship",
-"2026-12-30"
-],
 "greenhouse:affirm:7819704003": [
 "experience",
 "2026-12-31"
 ],
 "greenhouse:affirm:7833950003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:affirm:7931494003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:affirm:7931496003": [
 "experience",
 "2026-12-31"
 ],
@@ -3432,6 +4976,22 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:agoda:6603735": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:agoda:6750697": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:agoda:7543802": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:agoda:8248586": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:airbnb:7525479": [
 "experience",
 "2026-12-31"
@@ -3497,6 +5057,14 @@
 "2026-12-31"
 ],
 "greenhouse:akunacapital:8403931": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:alloy:8617057002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:amplemarket:4066899101": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -3680,6 +5248,10 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:anthropic:5391021008": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:anthropic:5392335008": [
 "experience",
 "2026-12-31"
@@ -3856,6 +5428,14 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:arizeai:5396396004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:arizeai:5396420004": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:asana:7962412": [
 "US without sponsorship",
 "2026-12-31"
@@ -3869,6 +5449,14 @@
 "2026-12-31"
 ],
 "greenhouse:asana:8226969": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:asana:8264089": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:asana:8476130": [
 "experience",
 "2026-12-31"
 ],
@@ -3888,15 +5476,203 @@
 "US without sponsorship",
 "2026-12-31"
 ],
-"greenhouse:bitgo:8869949002": [
+"greenhouse:attentive:4301174009": [
 "experience",
 "2026-12-31"
 ],
-"greenhouse:bitgo:8987295002": [
+"greenhouse:attentive:4369486009": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:attentive:4424815009": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:attentive:4434476009": [
 "US without sponsorship",
 "2026-12-31"
 ],
-"greenhouse:bitgo:8987298002": [
+"greenhouse:attentive:4456112009": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:attentive:4544298009": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:6592810003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:6592811003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:6592813003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:6672318003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7336166003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7499970003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:7504120003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:7624046003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7650820003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7690503003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7693240003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7693244003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7694613003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7698973003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7704335003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7766519003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7984524003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:7992232003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:8009625003": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:axon:8076931003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:8163121003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:8199185003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:8204571003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:8242618003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:axon:8242781003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:axon:8242783003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:billcom:6251823004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:billcom:6267623004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:billcom:6268144004": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:billcom:6268202004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:billcom:6268240004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:billcom:6269302004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:billcom:6275133004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:binance:5002248101": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:binance:5002387101": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:binance:5002673101": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:binance:5008234101": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8216559002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8806253002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8876830002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8942325002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8976743002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8980946002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:blinkhealth:8984039002": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -4004,6 +5780,130 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:braze:7947577": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8207903": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8238534": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8238544": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8238546": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8238548": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8247538": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8249740": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8249742": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8249744": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8349922": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8349982": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8350514": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8350519": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8350523": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8350627": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8350630": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8350632": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8374442": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8383341": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8383346": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8383352": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:braze:8399181": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8399184": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8430864": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8430867": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8430876": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8473577": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8473586": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8473588": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:braze:8473590": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:brex:8430182002": [
 "experience",
 "2026-12-31"
@@ -4100,6 +6000,34 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:bybit:4942186101": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:canonical:2413329": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:canonical:4272811": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:canonical:4647417": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:canonical:6707824": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:capstoneinvestmentadvisors:8790908002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:capstoneinvestmentadvisors:8998891002": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:celonis:7683435003": [
 "experience",
 "2026-12-31"
@@ -4112,9 +6040,17 @@
 "experience",
 "2026-12-31"
 ],
-"greenhouse:celonis:8037507003": [
+"greenhouse:celonis:7926567003": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:celonis:8007977003": [
 "experience",
-"2026-12-30"
+"2026-12-31"
+],
+"greenhouse:celonis:8016389003": [
+"experience",
+"2026-12-31"
 ],
 "greenhouse:celonis:8173186003": [
 "experience",
@@ -4144,8 +6080,104 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:celonis:8198943003": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:celonis:8207711003": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:celonis:8209130003": [
 "US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:celonis:8229623003": [
+"needs another language",
+"2026-12-31"
+],
+"greenhouse:chainguard:4727461006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:chime:8505462002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8594959002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8616359002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8627466002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8656937002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:chime:8657011002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8662237002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8765684002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8782503002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8875663002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8875820002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8875914002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:chime:8944925002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:chime:8954542002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:circleci:8420901002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:circleci:8475304002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:circleci:8814842002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:circleci:8881777002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:circleci:8881929002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:circleci:8882264002": [
+"experience",
 "2026-12-31"
 ],
 "greenhouse:cockroachlabs:8328236": [
@@ -4284,6 +6316,162 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:commerceiq:8045817003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:commerceiq:8045822003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4553828006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4577764006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4604832006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4612021006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4617013006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4625588006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4647603006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4656273006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4663670006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4671479006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4676913006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4678600006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4678602006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4680390006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4680395006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4681716006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4692003006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4692028006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4695106006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4696332006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4702966006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4703200006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4703844006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4709392006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4709398006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4710738006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4712385006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4716488006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4719120006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4731675006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4733505006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4734118006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4734795006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4735208006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:coreweave:4735211006": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:coreweave:4735318006": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:coreweave:4735607006": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:coupang:7342961": [
 "experience",
 "2026-12-31"
@@ -4400,6 +6588,98 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:cresta:4759347008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:cresta:5026012008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:cresta:5049642008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:cresta:5133464008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:cresta:5137153008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:cresta:5288477008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8074590": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8103939": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8168263": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8221358": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8221470": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8286468": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8302268": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8463375": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:crunchyroll:8463425": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dashlane:8469287": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dashlane:8469359": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dashlane:8473423": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dashlane:8473473": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:databento:7989069": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:databento:8074345": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:databento:8074350": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:databento:8076835": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:databricks:4513122002": [
 "US without sponsorship",
 "2026-12-31"
@@ -4480,6 +6760,10 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:databricks:7642799002": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:databricks:7648669002": [
 "experience",
 "2026-12-31"
@@ -4552,6 +6836,10 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:databricks:8303014002": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:databricks:8303015002": [
 "experience",
 "2026-12-31"
@@ -4613,6 +6901,10 @@
 "2026-12-31"
 ],
 "greenhouse:databricks:8509534002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:databricks:8514430002": [
 "experience",
 "2026-12-31"
 ],
@@ -4760,7 +7052,39 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:datadog:8441588": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:datadog:8462830": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:datadog:8501791": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:deliveroo:8202442": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:deliveroo:8202560": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:deliveroo:8202586": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:deliveroo:8206055": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:deliveroo:8281030": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:deliveroo:8462628": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -4888,6 +7212,22 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:dremio:7979074003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dremio:8011126003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dremio:8196387003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:dropbox:6330333": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:dropbox:8280093": [
 "US without sponsorship",
 "2026-12-31"
@@ -4988,6 +7328,10 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:duolingo:8584012002": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:elastic:7723819": [
 "US without sponsorship",
 "2026-12-31"
@@ -5032,7 +7376,43 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:endorlabs:4746734005": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:endorlabs:4762342005": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:epicgames:6250171004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:faire:8959089002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:faire:8964441002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:faire:8989192002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:fastly:8153142": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fastly:8260034": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fastly:8334023": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fastly:8509154": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -5074,6 +7454,70 @@
 ],
 "greenhouse:figma:6242561004": [
 "US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fivetran:7778979003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fivetran:7818226003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:7818250003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:7818294003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:7818352003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:7818380003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:8003720003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fivetran:8003725003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fivetran:8017186003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:fivetran:8036626003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:8046052003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:8207717003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:fivetran:8208924003": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:fivetran:8214660003": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:flexport:8256566": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:flohealth:8234041003": [
+"experience",
 "2026-12-31"
 ],
 "greenhouse:flowtraders:8027267": [
@@ -5120,6 +7564,10 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"greenhouse:gitlab:8926105002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "greenhouse:gitlab:8930224002": [
 "staff or lead with no experience stated",
 "2026-12-31"
@@ -5144,7 +7592,15 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:gitlab:8977395002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "greenhouse:gitlab:8978037002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:gitlab:8978340002": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
@@ -5158,6 +7614,10 @@
 ],
 "greenhouse:gitlab:8988161002": [
 "staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:glance:8054888": [
+"experience",
 "2026-12-31"
 ],
 "greenhouse:gleanwork:4006731005": [
@@ -5240,6 +7700,66 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:graphcore:8551935002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:graphcore:8885090002": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:gusto:7760341": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:7942791": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:7943169": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8168064": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8193619": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:gusto:8243505": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8244949": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8244957": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8248374": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:gusto:8257983": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8394504": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:gusto:8417534": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:gusto:8417572": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:hackerrank:7729208": [
 "US without sponsorship",
 "2026-12-31"
@@ -5265,6 +7785,30 @@
 "2026-12-31"
 ],
 "greenhouse:hellofresh:8395235": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:heygen:4172070007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:heygen:4172075007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:heygen:4352234007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:heygen:5309835007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:honeycomb:5389580008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:honeycomb:5492289008": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -5372,6 +7916,106 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:jetbrains:4963991101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:kalshi:4327952003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:kalshi:5194694003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:kalshi:6089733003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:kalshi:6335667003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:kalshi:6650541003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7597868003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7695230003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7696724003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7777369003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7780009003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7783904003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7801047003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:7809608003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:8012938003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:8035953003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:klaviyo:8041054003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:klaviyo:8199437003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:klaviyo:8215593003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:labelbox:5101187007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:labelbox:5101375007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:labelbox:5246362007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:labelbox:5294769007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:lithic:6196777004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:lithic:6261185004": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:lyft:8445493002": [
 "US without sponsorship",
 "2026-12-31"
@@ -5401,6 +8045,14 @@
 "2026-12-31"
 ],
 "greenhouse:mangroup:5044651101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:mixpanel:7943560": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:mixpanel:8157627": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -5500,8 +8152,84 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"greenhouse:monzo:6656228": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "greenhouse:monzo:8392560": [
 "staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:motional:6689238003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:motional:8204928003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:motional:8221413003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:mozilla:8142616": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8315175": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:mozilla:8315181": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:mozilla:8315185": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:mozilla:8315192": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:mozilla:8315195": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:mozilla:8315197": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:mozilla:8351060": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8394830": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8395632": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8395633": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8395642": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8395647": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:mozilla:8395653": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:navvis:4792456101": [
+"experience",
 "2026-12-31"
 ],
 "greenhouse:nebius:4765610101": [
@@ -5574,6 +8302,226 @@
 ],
 "greenhouse:nebius:5057101101": [
 "experience",
+"2026-12-31"
+],
+"greenhouse:neo4j:4707650006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:neo4j:4730836006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:netradyne:4722170005": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:netradyne:4743105005": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:netradyne:4760191005": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nextdoor:2080930": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nextdoor:4980947": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8397501": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8403785": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8403853": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8403856": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8508280": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8508286": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8508287": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nextdoor:8508288": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nice:5034012101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nice:5056555101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nice:5057452101": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:nice:5077588101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:6516915": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:6523341": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:6810051": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:6832319": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:6953540": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7078804": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7137941": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:7238934": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7243150": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7280336": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:7389868": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7638789": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7736012": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7736159": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7786521": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7786596": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7896050": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7998327": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:7998328": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8097555": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8160091": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:8163179": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8163195": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:8163202": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:8163209": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8163218": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8164473": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8221208": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8230855": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8263453": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8324974": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8357721": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8376286": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:8386877": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:nuro:8501183": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:nuro:8501193": [
+"US without sponsorship",
 "2026-12-31"
 ],
 "greenhouse:okta:7471202": [
@@ -5724,10 +8672,6 @@
 "experience",
 "2026-12-31"
 ],
-"greenhouse:okta:8484344": [
-"experience",
-"2026-12-30"
-],
 "greenhouse:okta:8484346": [
 "experience",
 "2026-12-31"
@@ -5748,10 +8692,6 @@
 "experience",
 "2026-12-31"
 ],
-"greenhouse:okx:6543530003": [
-"staff or lead with no experience stated",
-"2026-12-30"
-],
 "greenhouse:okx:6610645003": [
 "experience",
 "2026-12-31"
@@ -5764,21 +8704,13 @@
 "experience",
 "2026-12-31"
 ],
-"greenhouse:okx:8042376003": [
-"experience",
-"2026-12-29"
-],
-"greenhouse:okx:8187582003": [
-"US without sponsorship",
-"2026-12-29"
+"greenhouse:okx:7749091003": [
+"needs another language",
+"2026-12-31"
 ],
 "greenhouse:okx:8209722003": [
 "experience",
 "2026-12-31"
-],
-"greenhouse:okx:8209786003": [
-"experience",
-"2026-12-29"
 ],
 "greenhouse:optiverus:8142708002": [
 "US without sponsorship",
@@ -5826,6 +8758,26 @@
 ],
 "greenhouse:optiverus:8971183002": [
 "staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:pagerduty:6216870004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:pagerduty:6217049004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:pdtpartners:3914106": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:physicsx:4839390101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:physicsx:4932720101": [
+"US without sponsorship",
 "2026-12-31"
 ],
 "greenhouse:pinterest:5572858": [
@@ -5896,6 +8848,22 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:planetlabs:7555019": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:planetlabs:8231897": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:planetlabs:8291896": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:planetlabs:8337787": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:point72:7297622002": [
 "experience",
 "2026-12-31"
@@ -5908,7 +8876,15 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:point72:8363166002": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:point72:8389781002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:point72:8415878002": [
 "experience",
 "2026-12-31"
 ],
@@ -5925,6 +8901,10 @@
 "2026-12-31"
 ],
 "greenhouse:point72:8605296002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:point72:8875668002": [
 "experience",
 "2026-12-31"
 ],
@@ -5959,10 +8939,6 @@
 "greenhouse:purestorage:8179759": [
 "US without sponsorship",
 "2026-12-31"
-],
-"greenhouse:purestorage:8186404": [
-"experience",
-"2026-12-29"
 ],
 "greenhouse:purestorage:8241414": [
 "US without sponsorship",
@@ -6022,6 +8998,30 @@
 ],
 "greenhouse:purestorage:8461835": [
 "experience",
+"2026-12-31"
+],
+"greenhouse:quberesearchandtechnologies:8363088002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:quberesearchandtechnologies:8381542002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:quberesearchandtechnologies:8642412002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:quberesearchandtechnologies:8785351002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:quberesearchandtechnologies:8878488002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:quintoandar:4472488009": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "greenhouse:reddit:6469397": [
@@ -6116,6 +9116,78 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:riotgames:7906062": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:7959470": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8003927": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:riotgames:8011859": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8080763": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8163299": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8174908": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8221973": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8222064": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8234673": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8248055": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8275279": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:riotgames:8369218": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8384686": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:riotgames:8434994": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:riotgames:8477899": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:riotgames:8477901": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:riotgames:8491331": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:ripple:8129139": [
 "experience",
 "2026-12-31"
@@ -6143,10 +9215,6 @@
 "greenhouse:robinhood:8008723": [
 "US without sponsorship",
 "2026-12-31"
-],
-"greenhouse:robinhood:8036506": [
-"experience",
-"2026-12-29"
 ],
 "greenhouse:robinhood:8167546": [
 "experience",
@@ -6195,10 +9263,6 @@
 "greenhouse:robinhood:8333757": [
 "experience",
 "2026-12-31"
-],
-"greenhouse:robinhood:8346036": [
-"experience",
-"2026-12-29"
 ],
 "greenhouse:robinhood:8354333": [
 "US without sponsorship",
@@ -6592,6 +9656,86 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:roku:7032060": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:7032137": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:7118167": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:7931241": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:7960132": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8048097": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8208163": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:roku:8208303": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:roku:8221707": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8221787": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:roku:8223823": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:roku:8232158": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:roku:8312414": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8312497": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8312506": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8357002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8357030": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8404548": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:roku:8431636": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:roku:8457752": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:rubrik:7918690": [
 "experience",
 "2026-12-31"
@@ -6610,6 +9754,14 @@
 ],
 "greenhouse:rubrik:8351288": [
 "experience",
+"2026-12-31"
+],
+"greenhouse:sambanovasystems:6007942004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:sambanovasystems:6115604004": [
+"US without sponsorship",
 "2026-12-31"
 ],
 "greenhouse:samsara:7266287": [
@@ -6752,27 +9904,95 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:seatgeek:8128886": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:seatgeek:8128889": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:seatgeek:8332432": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:seatgeek:8332433": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:seatgeek:8357320": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:seatgeek:8357322": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:singlestore:7868684": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:singlestore:8230569": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:singlestore:8329227": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:singlestore:8395551": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:snorkelai:5689470004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:snorkelai:5811245004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:snorkelai:6167049004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:snorkelai:6167063004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:snorkelai:6185944004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:snorkelai:6204036004": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:snorkelai:6208931004": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:sofi:8089599003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:sofi:8089606003": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:sofi:8197346003": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:sofi:8236399003": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
 "greenhouse:squarepointcapital:4906785": [
 "experience",
 "2026-12-31"
 ],
 "greenhouse:squarepointcapital:5986280": [
-"experience",
-"2026-12-31"
-],
-"greenhouse:squarespace:8174790": [
-"experience",
-"2026-12-31"
-],
-"greenhouse:squarespace:8392753": [
-"experience",
-"2026-12-31"
-],
-"greenhouse:squarespace:8494016": [
-"experience",
-"2026-12-31"
-],
-"greenhouse:squarespace:8501956": [
 "experience",
 "2026-12-31"
 ],
@@ -6789,6 +10009,38 @@
 "2026-12-31"
 ],
 "greenhouse:stabilityai:5057663101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:stackav:5188096007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:stackav:5234073007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:stackav:5270318007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:stackav:5293676007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:stackav:5293721007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:stackav:5312220007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:starburst:5432864008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:starburst:5513586008": [
 "US without sponsorship",
 "2026-12-31"
 ],
@@ -6829,7 +10081,7 @@
 "2026-12-31"
 ],
 "greenhouse:stripe:8039548": [
-"US without sponsorship",
+"needs another language",
 "2026-12-31"
 ],
 "greenhouse:stripe:8127182": [
@@ -6908,13 +10160,161 @@
 "experience",
 "2026-12-31"
 ],
-"greenhouse:toast:7731560": [
+"greenhouse:tanium:7631113": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tanium:8180054": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tanium:8250440": [
 "experience",
 "2026-12-31"
 ],
-"greenhouse:toast:8131117": [
+"greenhouse:tanium:8250447": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tanium:8275598": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tanium:8282118": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tanium:8357200": [
 "experience",
-"2026-12-30"
+"2026-12-31"
+],
+"greenhouse:tanium:8359784": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tavily:4913412101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:tavily:4936041101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tavily:4936043101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tavily:5026691101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tenstorrent:5056085007": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:tenstorrent:5324520007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:tenstorrent:5339016007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5073512007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5166572007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5196829007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5199727007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5200996007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5202717007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5211351007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5216124007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5266643007": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5293813007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5293915007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5294056007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5294061007": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5294149007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5297279007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5297281007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5298122007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5301298007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5311354007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5331100007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:thetradedesk:5332994007": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:tide:8229886003": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:tide:8229893003": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:toast:7731560": [
+"experience",
+"2026-12-31"
 ],
 "greenhouse:toast:8162174": [
 "US without sponsorship",
@@ -7016,6 +10416,18 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:truecaller:8146821": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:truecaller:8467690": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:truecaller:8497725": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:twilio:7782805": [
 "experience",
 "2026-12-31"
@@ -7062,6 +10474,10 @@
 ],
 "greenhouse:twilio:8476928": [
 "US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:twilio:8494645": [
+"needs another language",
 "2026-12-31"
 ],
 "greenhouse:twitch:8700578002": [
@@ -7114,6 +10530,162 @@
 ],
 "greenhouse:twitch:8993679002": [
 "US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:uberfreight:5457920008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:uberfreight:5457925008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:uberfreight:5457927008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:uberfreight:5467522008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:uberfreight:5467567008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:uberfreight:5467670008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:7913770": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:7917372": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:7947373": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:upstart:8039664": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:8047637": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:8056243": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:8060056": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:8161883": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:upstart:8214129": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:8256320": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:upstart:8325794": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:upstart:8400676": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4888358101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4888443101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4939100101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4968150101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4968162101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4977344101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:4981308101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5001960101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5001990101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5005406101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5007259101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5007283101": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5007307101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5007827101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5042160101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5042174101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5048098101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5048103101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5075747101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5078701101": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:veeamsoftware:5085159101": [
+"experience",
 "2026-12-31"
 ],
 "greenhouse:vercel:5179639004": [
@@ -7204,8 +10776,128 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"greenhouse:waymo:7121224": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7222566": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7347335": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:7429795": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7429828": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7438645": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7461052": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7540809": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:waymo:7902617": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:7905695": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:7912801": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:7912831": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:7917911": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7943238": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7947243": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:7978589": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8027386": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:waymo:8110366": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:8209835": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:8211608": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:8211704": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8212440": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8249941": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8347361": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8386398": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8394788": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:waymo:8399242": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:8495501": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:waymo:8504748": [
+"US without sponsorship",
+"2026-12-31"
+],
 "greenhouse:wehrtyou:6703952": [
 "US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:wikimedia:8432041": [
+"remote limited to US or Canada",
 "2026-12-31"
 ],
 "greenhouse:wizinc:4614638006": [
@@ -7213,6 +10905,10 @@
 "2026-12-31"
 ],
 "greenhouse:wizinc:4615213006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:workato:8929800002": [
 "experience",
 "2026-12-31"
 ],
@@ -7232,7 +10928,71 @@
 "experience",
 "2026-12-31"
 ],
+"greenhouse:worldquant:4672066006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:worldquant:4732667006": [
+"experience",
+"2026-12-31"
+],
 "greenhouse:worldquant:4733021006": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:youcom:4528457008": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8072568": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8082085": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8227741": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8239465": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8415009": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8417021": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8446987": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zocdoc:8446991": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:zoominfo:8604692002": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:zoominfo:8822475002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zoominfo:8909125002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zoominfo:8951425002": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zoominfo:8993058002": [
 "experience",
 "2026-12-31"
 ],
@@ -7388,6 +11148,130 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"greenhouse:zuora:7845455": [
+"US without sponsorship",
+"2026-12-31"
+],
+"greenhouse:zuora:8050523": [
+"experience",
+"2026-12-31"
+],
+"greenhouse:zuora:8243466": [
+"experience",
+"2026-12-31"
+],
+"lever:angellist:3793d37e-e687-4109-9927-39777013a3f4": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:angellist:68928f0e-cb1b-4a94-9a9f-e880e6a755e2": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:angellist:715b6b72-3ea8-40c5-afc0-3870a301b224": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:angellist:9870a63b-ac75-436b-b1a6-a2fb006afd1c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:crypto:38187660-9908-465f-9b89-562dcf10db2c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:crypto:5957a4b8-235b-490c-b4ad-86384baee628": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:crypto:6c4cb921-2657-477e-91d3-0e72118d8633": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:extremenetworks:0100b069-56f7-4aec-96b8-c34cae660a5d": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:191695a2-938d-4c78-87cb-bf1f1235e293": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:1a499498-d95e-46c5-8457-500d1a5ba731": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:2a0c7b1c-12f2-44ef-b032-d4dbb36f6440": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:4d50d354-f58e-44e1-9009-f66d3b50cd19": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:extremenetworks:51eeeff5-d3b7-43e7-9db3-415abd11afa0": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:539a2035-a501-4ee5-9520-bd7e05f80450": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:6af93f26-f84c-4335-b21a-d2243e9b5a54": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:extremenetworks:807e6d86-089e-48ac-a4d5-98434dc36315": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:80ead132-7f43-44da-adfb-d23af7cdb667": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:a1dc29d0-872a-414b-b142-b7093e467a98": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:b093c745-a9f6-47f7-aca3-078cb8f816cc": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:c7e396a4-78ee-4e0c-a5f3-895073ff2652": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:extremenetworks:fd9cb742-57e8-4787-aecc-ebd17f244684": [
+"experience",
+"2026-12-31"
+],
+"lever:extremenetworks:fda310fa-472e-4e60-8257-28a51a68b9e9": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:greenlight:6aec918e-83f3-4ec2-a946-e577811530e7": [
+"experience",
+"2026-12-31"
+],
+"lever:hevodata:272ae17d-2b06-4b62-b596-e3687b0f744d": [
+"experience",
+"2026-12-31"
+],
+"lever:hevodata:6cbbe304-e065-4711-bf3e-756795d2bc2a": [
+"experience",
+"2026-12-31"
+],
+"lever:hevodata:77fcac7b-da15-44a5-809f-48e78100e3e6": [
+"experience",
+"2026-12-31"
+],
+"lever:outreach:4b20d94b-ecae-4761-86ae-4f474d091adc": [
+"experience",
+"2026-12-31"
+],
+"lever:outreach:b7eb292a-f68f-4266-b67a-049c6cafba48": [
+"US without sponsorship",
+"2026-12-31"
+],
 "lever:palantir:1345438c-ebfc-4fa5-b545-30c1414f317c": [
 "US without sponsorship",
 "2026-12-31"
@@ -7458,6 +11342,10 @@
 ],
 "lever:palantir:4cba9c95-d16f-440d-83e7-2352480f689f": [
 "US without sponsorship",
+"2026-12-31"
+],
+"lever:palantir:53fb4c05-f949-4146-a046-5c063c36a628": [
+"needs another language",
 "2026-12-31"
 ],
 "lever:palantir:55005ee7-4e06-4520-b569-f6e8f26745cb": [
@@ -7560,6 +11448,10 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"lever:palantir:a20e5085-3a36-497e-bf09-11de7f3cb87e": [
+"needs another language",
+"2026-12-31"
+],
 "lever:palantir:a2e9ab0f-4dd1-4744-92b9-edc7ae393c58": [
 "US without sponsorship",
 "2026-12-31"
@@ -7578,6 +11470,10 @@
 ],
 "lever:palantir:a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb": [
 "US without sponsorship",
+"2026-12-31"
+],
+"lever:palantir:a8eb96f4-e39b-4c0f-b42e-610165b88f34": [
+"needs another language",
 "2026-12-31"
 ],
 "lever:palantir:a90eb029-19cc-413c-bd51-b8411053d7d4": [
@@ -7606,6 +11502,10 @@
 ],
 "lever:palantir:be4ab5cb-9caa-4c2a-97b9-c73805fca4fc": [
 "US without sponsorship",
+"2026-12-31"
+],
+"lever:palantir:bf718bd3-b2ef-451e-8033-cb4d2d9c094b": [
+"needs another language",
 "2026-12-31"
 ],
 "lever:palantir:c288bb43-3c63-4557-bd96-600ef0d1b7a6": [
@@ -7672,8 +11572,216 @@
 "US without sponsorship",
 "2026-12-31"
 ],
+"lever:pigment:d4f42533-dabb-49c5-9846-24abbb3f61d8": [
+"needs another language",
+"2026-12-31"
+],
+"lever:sonarsource:083e1363-f774-4f2a-9d72-d17c6a2e3f1d": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"lever:sonarsource:2af7d7de-0c0d-4178-a538-8989e24f37c8": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:sonarsource:5341371c-436e-4e0e-8542-458e18ba8a5d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:sonarsource:86161ae0-2849-435a-a2ff-8c24ba18b49a": [
+"experience",
+"2026-12-31"
+],
+"lever:sonarsource:cd311055-d0eb-4137-80b6-9e5a91d40cde": [
+"experience",
+"2026-12-31"
+],
+"lever:veeva:31f6b129-0bf7-43c3-b572-d551f7bf838e": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:veeva:47279623-8cbf-42f9-8f41-461c25af2edf": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:veeva:52ba79af-1086-457d-b5d2-8e184f111ffd": [
+"experience",
+"2026-12-31"
+],
+"lever:veeva:9a815758-75ba-45f1-8fec-05adfd395ff8": [
+"experience",
+"2026-12-31"
+],
+"lever:veeva:aa612764-6dc2-49f9-ab5a-125b03f6954a": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:00bede24-f74d-4447-ace1-48638965382e": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:15b6716e-5b08-4e04-a0c7-00532b82fa69": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:1de7207d-2d77-44c8-b875-06b78b98e69c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:24acfe86-aa1b-4aa6-903b-99b4596e42cf": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"lever:zoox:2783987b-5ab8-4447-a9e4-77745439e7ba": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:2aa94106-52ac-4f67-871b-1140f8644ea4": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:2ae1f38f-1b7e-4ec1-8a20-cc3816f96878": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:2d23cf58-a117-4f40-ac98-7c6a691eb273": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:2ff4b934-b823-4d33-a0c2-3372389aeef7": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:36377a76-8c8d-495c-abe4-82ebae3d6581": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"lever:zoox:5ab0cc36-0d91-4acd-9cf3-c38a273293cb": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:6320b978-abf4-483b-a09f-bfba0c44c485": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:6d975a67-c0ec-4eb5-99b5-5ba4a455e5bd": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:6da52aa7-0ccb-48d0-af25-0889f41ddee5": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:6efb15a8-ebe0-4ffc-bcc6-1d8f8375dbee": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:71a2b465-11fb-49fa-b5f8-29757bc6bba6": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:7dd45151-9d8a-45a4-bb33-86fb88c1995d": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:8102c816-7ce1-49c8-8093-f46c8074652c": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:83ad368b-0815-40b8-bed1-bdeb80342874": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:894881b8-3b4d-405b-bb77-d11fd0ce4583": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:902e4cf1-10ca-41fe-abe6-a6494a906ec0": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:909ee174-0c55-4bcb-9891-48569bcd7651": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:9176aa65-14e3-4f9d-98f9-e755e9777d67": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:91ff6263-49fb-421e-860f-36e7b9bae784": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:94b5b4a5-257a-43d8-96bb-8dccd6d690f0": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:978e36ef-e8e9-4874-ade6-f33a80e46309": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:b7c1a78f-43b9-4142-bd71-97022a760750": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:beeb6f55-0d41-4481-a5d8-18b1f9b6657b": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:c03ac4b4-ad7b-4407-aaea-66ebc09ca579": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:c2abc555-0105-4eda-b9c9-5c9ee28703e7": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:c8bf3861-22f7-4c78-a055-f173dbdaf452": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:d94592cf-cbc6-4966-9761-e7e07b40da3b": [
+"experience",
+"2026-12-31"
+],
+"lever:zoox:de43fa7a-1cf2-41b9-ba99-244f699e3870": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"lever:zoox:e1e3ddc4-b6cc-4873-87cf-bff2295109fb": [
+"staff or lead with no experience stated",
+"2026-12-31"
+],
+"lever:zoox:ef2fe77d-9b7b-4fdf-a98d-93e46f7ed272": [
+"US without sponsorship",
+"2026-12-31"
+],
+"lever:zoox:f62f1083-acff-4862-984e-4d16d2a827a6": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:aristanetworks:744000142624034": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:aristanetworks:744000151582249": [
+"US without sponsorship",
+"2026-12-31"
+],
+"smartrecruiters:aristanetworks:744000151901889": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:aristanetworks:744000164398888": [
+"US without sponsorship",
+"2026-12-31"
+],
 "smartrecruiters:canva:6000000001591054": [
 "staff or lead with no experience stated",
+"2026-12-31"
+],
+"smartrecruiters:carousellgroup:744000157387079": [
+"experience",
 "2026-12-31"
 ],
 "smartrecruiters:freshworks:744000134600399": [
@@ -7692,12 +11800,28 @@
 "experience",
 "2026-12-31"
 ],
+"smartrecruiters:grab:744000145647179": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:grab:744000146154299": [
+"experience",
+"2026-12-31"
+],
 "smartrecruiters:grab:744000147831203": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:grab:744000156250029": [
 "experience",
 "2026-12-31"
 ],
 "smartrecruiters:grab:744000161454200": [
 "experience",
+"2026-12-31"
+],
+"smartrecruiters:grab:744000162216159": [
+"staff or lead with no experience stated",
 "2026-12-31"
 ],
 "smartrecruiters:grab:744000163090449": [
@@ -7716,6 +11840,26 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"smartrecruiters:grab:744000168702172": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:grab:744000169364604": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:grab:744000169368669": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:nexthink:744000165926599": [
+"experience",
+"2026-12-31"
+],
+"smartrecruiters:swiggy:6000000001676492": [
+"experience",
+"2026-12-31"
+],
 "smartrecruiters:wise:744000158567420": [
 "experience",
 "2026-12-31"
@@ -7728,67 +11872,15 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"workday:adobe.wd5/adobe/external_experienced:Lead-Forward-Deployed-Engineer_R174234": [
+"workday:capitalone.wd12/capitalone/Capital_One:Lead-Software-Development-Engineer_R1006571-1": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"workday:broadcom.wd1/broadcom/External_Career:Staff-Software-Engineer_R028283-6": [
-"experience",
-"2026-12-31"
-],
-"workday:broadcom.wd1/broadcom/External_Career:Staff-Software-Engineer_R028472": [
-"experience",
-"2026-12-31"
-],
-"workday:intel.wd1/intel/External:Infrastructure-Devops-Platform-Engineer_JR0290379": [
-"experience",
-"2026-12-31"
-],
-"workday:mastercard.wd1/mastercard/CorporateCareers:Lead-Software-Engineer_R-287186": [
+"workday:capitalone.wd12/capitalone/Capital_One:Staff-Software-Engineer_R1007413-1": [
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
-"workday:mastercard.wd1/mastercard/CorporateCareers:Lead-Software-Engineer_R-289680": [
-"experience",
-"2026-12-31"
-],
-"workday:mastercard.wd1/mastercard/CorporateCareers:Senior-Software-Engineer_R-279224": [
-"experience",
-"2026-12-31"
-],
-"workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite:Senior-System-Software-Engineer--Deep-Learning-Accelerator-_JR2014631": [
-"experience",
-"2026-12-29"
-],
-"workday:salesforce.wd12/salesforce/External_Career_Site:Lead-Software-Engineer---Database-Systems--Databasecom-Hyper_JR368927": [
-"experience",
-"2026-12-30"
-],
-"workday:salesforce.wd12/salesforce/External_Career_Site:MTS-SMTS-LMTS--Software-Engineer_JR345413": [
-"experience",
-"2026-12-29"
-],
-"workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-LMTS_JR338174": [
-"experience",
-"2026-12-30"
-],
-"workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-SMTS_JR365866": [
-"experience",
-"2026-12-30"
-],
-"workday:wf.wd1/wf/WellsFargoJobs:Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758": [
-"experience",
-"2026-12-31"
-],
-"workday:wf.wd1/wf/WellsFargoJobs:Lead-Specialty-Software-Engineer--CDS-Trading---Data-Analytics_R-592486": [
-"staff or lead with no experience stated",
-"2026-12-31"
-],
-"workday:wf.wd1/wf/WellsFargoJobs:Lead-Specialty-Software-Engineer_R-592315": [
-"staff or lead with no experience stated",
-"2026-12-31"
-],
-"workday:workday.wd5/workday/Workday:Sr-AI-Deployment-Engineer_JR-0109911": [
+"workday:expedia.wd108/expedia/search:Senior-Software-Development-Engineer_R-107083-1": [
 "experience",
 "2026-12-31"
 ]

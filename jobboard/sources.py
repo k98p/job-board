@@ -11,12 +11,13 @@ import urllib.request
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
-COUNTRIES = ["India", "United Kingdom", "Netherlands", "Switzerland", "Ireland", "Germany", "Singapore", "Australia"]
-_CITY = re.compile(r"bengaluru|bangalore|hyderabad|\blondon|amsterdam|z[uü]rich|dublin|berlin|munich|singapore|melbourne|sydney", re.I)
+CORE = ["India", "United Kingdom", "Netherlands", "Switzerland", "Ireland", "Germany", "Singapore", "Australia"]
+COUNTRIES = CORE + ["Sweden", "Poland", "Spain", "France", "Portugal", "Denmark", "Malaysia", "Indonesia", "Thailand", "Vietnam", "Philippines"]
+_CITY = re.compile(r"bengaluru|bangalore|hyderabad|\blondon|amsterdam|z[uü]rich|dublin|berlin|munich|singapore|melbourne|sydney|stockholm|paris\b|barcelona|madrid|lisbon|warsaw|krak[oó]w|copenhagen|edinburgh|kuala lumpur|jakarta|bangkok|ho chi minh|manila", re.I)
 _LIMITS = defaultdict(lambda: threading.Semaphore(3))
-for _h, _n in {"boards-api.greenhouse.io": 10, "api.ashbyhq.com": 6, "apply.careers.microsoft.com": 1, "www.google.com": 2, "jpmc.fa.oraclecloud.com": 5, "jobs.apple.com": 4, "workday": 1}.items():
+for _h, _n in {"boards-api.greenhouse.io": 10, "api.ashbyhq.com": 6, "apply.careers.microsoft.com": 1, "www.google.com": 2, "jpmc.fa.oraclecloud.com": 5, "jobs.apple.com": 4, "workday": 1, "explore.jobs.netflix.net": 1}.items():
     _LIMITS[_h] = threading.Semaphore(_n)
-_PAUSE = {"apply.careers.microsoft.com": 1.0, "www.google.com": 0.3, "workday": 1.0}
+_PAUSE = {"apply.careers.microsoft.com": 1.0, "www.google.com": 0.3, "workday": 1.0, "explore.jobs.netflix.net": 0.8}
 
 
 class Partial(Exception):
@@ -195,7 +196,7 @@ def workday_detail(b, j):
 # --- companies with their own site ----------------------------------------
 def amazon(_):
     out = []
-    for c in ["IND", "GBR", "NLD", "CHE", "IRL", "DEU", "SGP", "AUS"]:
+    for c in ["IND", "GBR", "NLD", "CHE", "IRL", "DEU", "SGP", "AUS", "SWE", "POL", "ESP", "FRA", "PRT", "DNK", "MYS", "IDN", "THA", "VNM", "PHL"]:
         off = 0
         while off < 500:
             d = fetch("https://www.amazon.jobs/en/search.json?" + urllib.parse.urlencode(
@@ -230,7 +231,7 @@ def google(_):
 
 def microsoft(_):
     # Microsoft limits how fast we can read, so runs alternate: India, then two other countries.
-    out, others = [], COUNTRIES[1:]
+    out, others = [], CORE[1:]
     h = int(time.time() // 3600)
     for country in ["India"] if h % 2 == 0 else [others[h % 7], others[(h + 1) % 7]]:
         start = 0
@@ -310,6 +311,51 @@ def jpmorgan(_):
 def jpmorgan_detail(_, j):
     d = fetch(_JPM + "recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=" + urllib.parse.quote(f'ById;Id="{j["id"]}",siteNumber=CX_1001', safe=";=,"))["items"][0]
     return "\n".join(d.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")), None
+
+
+_GS = "https://api-higher.gs.com/gateway/api/v1/graphql"
+
+
+def goldman(_):
+    q = ("query GetRoles($searchQueryInput: RoleSearchQueryInput!) { roleSearch(searchQueryInput: $searchQueryInput) { totalCount items { "
+         "jobTitle locations { state country city } status externalSource { sourceId } } } }")
+    out, page = [], 0
+    while page < 15:
+        d = fetch(_GS, {"operationName": "GetRoles", "query": q, "variables": {"searchQueryInput": {
+            "page": {"pageSize": 20, "pageNumber": page}, "sort": {"sortStrategy": "POSTED_DATE", "sortOrder": "DESC"},
+            "filters": [], "experiences": ["PROFESSIONAL"], "searchTerm": "software engineer"}}})["data"]["roleSearch"]
+        for j in d["items"]:
+            n = j["externalSource"]["sourceId"]
+            out.append(_job(n, j["jobTitle"], f"https://higher.gs.com/roles/{n}", [", ".join(x for x in (l["city"], l["state"], l["country"]) if x) for l in j["locations"]]))
+        page += 1
+        if not d["items"] or page * 20 >= d["totalCount"]:
+            break
+    return out
+
+
+def goldman_detail(_, j):
+    q = "query GetRoleById($externalSourceId: String!, $externalSourceFetch: Boolean) { role(externalSourceId: $externalSourceId, externalSourceFetch: $externalSourceFetch) { descriptionHtml } }"
+    return fetch(_GS, {"operationName": "GetRoleById", "query": q, "variables": {"externalSourceId": j["id"], "externalSourceFetch": False}})["data"]["role"]["descriptionHtml"], None
+
+
+_NFLX = "https://explore.jobs.netflix.net/api/apply/v2/jobs"
+
+
+def netflix(_):
+    out = []
+    for country in ["India", "Netherlands", "Poland", "United Kingdom", "Singapore"]:
+        start = 0
+        while start < 50:
+            d = fetch(_NFLX + "?" + urllib.parse.urlencode({"domain": "netflix.com", "query": "software engineer", "location": country, "start": start, "num": 10, "sort_by": "new"}))
+            out += [_job(j["id"], j["name"], j["canonicalPositionUrl"], j["locations"], _ts(j["t_create"]), None, j.get("work_location_option") == "remote") for j in d["positions"]]
+            start += 10
+            if not d["positions"] or start >= d["count"]:
+                break
+    return out
+
+
+def netflix_detail(_, j):
+    return fetch(f"{_NFLX}/{j['id']}?domain=netflix.com", tries=2)["job_description"], None
 
 
 def lister(system, board):

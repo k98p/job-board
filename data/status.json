@@ -1,1064 +1,4233 @@
 {
-"ashby:airwallex": {
-"count": 518,
+"ashby:1password": {
+"count": 65,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Airwallex"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "1Password",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:airbyte": {
+"count": 8,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Airbyte",
+"regions": [
+"US"
+]
+},
+"ashby:airtasker": {
+"count": 5,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Airtasker",
+"regions": [
+"Remote",
+"SE Asia & Australia"
+]
+},
+"ashby:airwallex": {
+"count": 517,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Airwallex",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:alan": {
+"count": 121,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Alan",
+"regions": [
+"Europe",
+"Remote"
+]
+},
+"ashby:amo": {
+"count": 31,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "amo",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:amplitude": {
+"count": 49,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Amplitude",
+"regions": [
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:anyscale": {
 "count": 21,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Anyscale"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Anyscale",
+"regions": [
+"India",
+"Remote",
+"US"
+]
 },
 "ashby:atlan": {
 "count": 6,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Atlan"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Atlan",
+"regions": [
+"Remote",
+"US"
+]
+},
+"ashby:babbel": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Babbel",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:backmarket": {
+"count": 25,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Back Market",
+"regions": [
+"Europe"
+]
 },
 "ashby:baseten": {
 "count": 116,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Baseten"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Baseten",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:betterup": {
+"count": 8,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "BetterUp",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:camunda": {
+"count": 45,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Camunda",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "ashby:cartesia": {
 "count": 23,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Cartesia"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cartesia",
+"regions": [
+"Europe",
+"India",
+"US"
+]
+},
+"ashby:cerebras": {
+"count": 109,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cerebras",
+"regions": [
+"India",
+"US"
+]
 },
 "ashby:circle": {
 "count": 4,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Circle"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Circle",
+"regions": [
+"Remote",
+"US",
+"Work from anywhere"
+]
 },
 "ashby:clickhouse": {
 "count": 229,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "ClickHouse"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ClickHouse",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:clickup": {
+"count": 35,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ClickUp",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:cognition": {
+"count": 188,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cognition",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:cohere": {
 "count": 139,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Cohere"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cohere",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:column": {
+"count": 27,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Column",
+"regions": [
+"US"
+]
 },
 "ashby:composio": {
 "count": 18,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Composio"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Composio",
+"regions": [
+"US"
+]
+},
+"ashby:cribl": {
+"count": 64,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cribl",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:crusoe": {
 "count": 238,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Crusoe"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Crusoe",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:cyberhaven": {
+"count": 25,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cyberhaven",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"US"
+]
 },
 "ashby:decagon": {
 "count": 86,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Decagon"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Decagon",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:deepgram": {
 "count": 37,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Deepgram"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Deepgram",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:deepl": {
 "count": 6,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "DeepL"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "DeepL",
+"regions": [
+"Europe"
+]
+},
+"ashby:docker": {
+"count": 28,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Docker",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:doctolib": {
 "count": 117,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Doctolib"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Doctolib",
+"regions": [
+"Europe",
+"Remote"
+]
 },
 "ashby:dust": {
 "count": 29,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Dust"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Dust",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:e2b": {
+"count": 19,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "E2B",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:elevenlabs": {
 "count": 66,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "ElevenLabs"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ElevenLabs",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:eliseai": {
+"count": 119,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "EliseAI",
+"regions": [
+"US"
+]
+},
+"ashby:epidemic-sound": {
+"count": 29,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Epidemic Sound",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:etched": {
+"count": 129,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Etched",
+"regions": [
+"US"
+]
+},
+"ashby:exa": {
+"count": 67,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Exa",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:factory": {
+"count": 83,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Factory",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:faculty": {
+"count": 103,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Faculty",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia"
+]
+},
+"ashby:firecrawl": {
+"count": 15,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Firecrawl",
+"regions": [
+"US"
+]
 },
 "ashby:fireworks": {
 "count": 102,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Fireworks AI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Fireworks AI",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:fluidstack": {
+"count": 210,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Fluidstack",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:gamma": {
+"count": 18,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Gamma",
+"regions": [
+"US"
+]
+},
+"ashby:gen-digital": {
+"count": 74,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Gen Digital",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:getyourguide": {
 "count": 75,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "GetYourGuide"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "GetYourGuide",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:gigaml": {
+"count": 33,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Giga",
+"regions": [
+"Europe",
+"India",
+"US"
+]
+},
+"ashby:gigs": {
+"count": 20,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Gigs",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:gorgias": {
+"count": 21,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Gorgias",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:harvey": {
-"count": 325,
+"count": 324,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Harvey"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Harvey",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:helsing": {
 "count": 150,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Helsing"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Helsing",
+"regions": [
+"Europe",
+"US"
+]
 },
 "ashby:hex": {
 "count": 40,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Hex"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Hex",
+"regions": [
+"US"
+]
+},
+"ashby:hinge-health": {
+"count": 71,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Hinge Health",
+"regions": [
+"India",
+"US"
+]
+},
+"ashby:hopper": {
+"count": 65,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Hopper",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:incident": {
+"count": 24,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "incident.io",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:inovalon": {
+"count": 55,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Inovalon",
+"regions": [
+"India",
+"US"
+]
+},
+"ashby:kaluza": {
+"count": 48,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Kaluza",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia"
+]
+},
+"ashby:kong": {
+"count": 139,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Kong",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:kraken.com": {
+"count": 47,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Kraken",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:lambda": {
 "count": 116,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Lambda"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Lambda",
+"regions": [
+"US"
+]
 },
 "ashby:langchain": {
 "count": 100,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "LangChain"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "LangChain",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:ledger": {
+"count": 13,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Ledger",
+"regions": [
+"Europe"
+]
+},
+"ashby:legora": {
+"count": 323,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Legora",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:lemonade": {
+"count": 57,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Lemonade",
+"regions": [
+"Remote",
+"US"
+]
+},
+"ashby:level-ai": {
+"count": 12,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Level AI",
+"regions": [
+"India",
+"Remote",
+"US"
+]
 },
 "ashby:linear": {
 "count": 31,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Linear"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Linear",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:livekit": {
+"count": 28,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "LiveKit",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "ashby:lovable": {
 "count": 72,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Lovable"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Lovable",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:matter-labs": {
+"count": 3,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Matter Labs",
+"regions": [
+"Remote"
+]
+},
+"ashby:mercor": {
+"count": 98,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Mercor",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:mindbody": {
+"count": 19,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Mindbody",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:mistral.ai": {
+"count": 290,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Mistral AI",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:modal": {
 "count": 73,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Modal"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Modal",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:moderntreasury": {
+"count": 6,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Modern Treasury",
+"regions": [
+"US"
+]
+},
+"ashby:monday.com": {
+"count": 160,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "monday.com",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:motherduck": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "MotherDuck",
+"regions": [
+"Europe",
+"US"
+]
 },
 "ashby:n8n": {
 "count": 80,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "n8n"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "n8n",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "ashby:notion": {
 "count": 174,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Notion"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Notion",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:nubank": {
+"count": 92,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nubank",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:oaknorth": {
+"count": 33,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "OakNorth",
+"regions": [
+"Europe",
+"US"
+]
 },
 "ashby:openai": {
 "count": 875,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "OpenAI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "OpenAI",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:owkin": {
+"count": 8,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Owkin",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:paddle": {
+"count": 13,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Paddle",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia"
+]
 },
 "ashby:parloa": {
 "count": 25,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Parloa"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Parloa",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:patreon": {
+"count": 10,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Patreon",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:pennylane": {
+"count": 198,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Pennylane",
+"regions": [
+"Europe",
+"Remote"
+]
 },
 "ashby:perplexity": {
 "count": 152,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Perplexity"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Perplexity",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:phantom": {
+"count": 18,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Phantom",
+"regions": [
+"Remote",
+"US"
+]
+},
+"ashby:photoroom": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "PhotoRoom",
+"regions": [
+"Europe"
+]
 },
 "ashby:pinecone": {
 "count": 10,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Pinecone"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Pinecone",
+"regions": [
+"US"
+]
 },
 "ashby:plaid": {
 "count": 123,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Plaid"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Plaid",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:polymarket": {
+"count": 22,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Polymarket",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:poolside": {
 "count": 3,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Poolside"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Poolside",
+"regions": [
+"Europe",
+"Remote"
+]
 },
 "ashby:posthog": {
 "count": 7,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "PostHog"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "PostHog",
+"regions": [
+"Remote",
+"US"
+]
 },
-"ashby:quantcast": {
-"count": 17,
+"ashby:prosus": {
+"count": 13,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Quantcast"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Prosus",
+"regions": [
+"Europe"
+]
+},
+"ashby:qonto": {
+"count": 51,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Qonto",
+"regions": [
+"Europe"
+]
+},
+"ashby:quantexa": {
+"count": 66,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Quantexa",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:ramp": {
 "count": 175,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Ramp"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Ramp",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:redis": {
+"count": 26,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Redis",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:reflectionai": {
+"count": 41,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ReflectionAI",
+"regions": [
+"Europe",
+"US"
+]
 },
 "ashby:render": {
 "count": 48,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Render"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Render",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:replit": {
 "count": 31,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Replit"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Replit",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:rogo": {
+"count": 100,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Rogo",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:runpod": {
+"count": 15,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Runpod",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:runway": {
 "count": 3,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Runway"
-},
-"ashby:sardine": {
-"count": 34,
-"error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Sardine"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Runway",
+"regions": [
+"US"
+]
 },
 "ashby:sarvam": {
 "count": 48,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Sarvam AI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Sarvam AI",
+"regions": [
+"India"
+]
 },
 "ashby:sentry": {
 "count": 32,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Sentry"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Sentry",
+"regions": [
+"US"
+]
+},
+"ashby:servicetitan": {
+"count": 76,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ServiceTitan",
+"regions": [
+"India",
+"US"
+]
 },
 "ashby:sierra": {
 "count": 196,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Sierra"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Sierra",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:snowflake": {
 "count": 390,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Snowflake"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Snowflake",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "ashby:snyk": {
 "count": 31,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Snyk"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Snyk",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:socure": {
+"count": 72,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Socure",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "ashby:speechmatics": {
 "count": 8,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Speechmatics"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Speechmatics",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:stream": {
+"count": 8,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Stream",
+"regions": [
+"Europe",
+"Remote"
+]
+},
+"ashby:suno": {
+"count": 43,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Suno",
+"regions": [
+"US"
+]
 },
 "ashby:supabase": {
 "count": 76,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Supabase"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Supabase",
+"regions": [
+"Europe",
+"Remote",
+"US",
+"Work from anywhere"
+]
+},
+"ashby:surveymonkey": {
+"count": 31,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SurveyMonkey",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "ashby:synthesia": {
 "count": 14,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Synthesia"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Synthesia",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"ashby:tacto": {
+"count": 30,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tacto",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:tekion": {
+"count": 44,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tekion",
+"regions": [
+"India",
+"US"
+]
 },
 "ashby:temporal": {
 "count": 97,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Temporal"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Temporal",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:thought-machine": {
+"count": 26,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Thought Machine",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:thoughtworks": {
+"count": 46,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ThoughtWorks",
+"regions": [
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:tigerdata": {
+"count": 5,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tiger Data",
+"regions": [
+"Remote",
+"US"
+]
+},
+"ashby:trainline": {
+"count": 29,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Trainline",
+"regions": [
+"Europe"
+]
 },
 "ashby:truelayer": {
 "count": 5,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "TrueLayer"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "TrueLayer",
+"regions": [
+"Europe"
+]
+},
+"ashby:trustly": {
+"count": 38,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Trustly",
+"regions": [
+"Europe",
+"US"
+]
 },
 "ashby:uipath": {
 "count": 104,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "UiPath"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "UiPath",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"ashby:valon": {
+"count": 27,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Valon",
+"regions": [
+"Remote",
+"US"
+]
 },
 "ashby:vanta": {
 "count": 37,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Vanta"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Vanta",
+"regions": [
+"Europe",
+"SE Asia & Australia"
+]
+},
+"ashby:voodoo": {
+"count": 100,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Voodoo.io",
+"regions": [
+"Europe",
+"SE Asia & Australia"
+]
+},
+"ashby:wayflyer": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wayflyer",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia"
+]
 },
 "ashby:wayve": {
 "count": 136,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Wayve"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wayve",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
-"ashby:weaviate": {
-"count": 1,
+"ashby:wealthsimple": {
+"count": 28,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Weaviate"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wealthsimple",
+"regions": [
+"US"
+]
+},
+"ashby:webflow": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Webflow",
+"regions": [
+"US"
+]
+},
+"ashby:workos": {
+"count": 29,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "WorkOS",
+"regions": [
+"US"
+]
 },
 "ashby:writer": {
 "count": 46,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Writer"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Writer",
+"regions": [
+"Europe",
+"US"
+]
+},
+"ashby:xero": {
+"count": 117,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Xero",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "direct:amazon": {
-"count": 336,
+"count": 353,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Amazon"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Amazon",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia"
+]
 },
 "direct:apple": {
 "count": 400,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Apple"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Apple",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"direct:goldman": {
+"count": 119,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Goldman Sachs",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "direct:google": {
-"count": 228,
+"count": 258,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Google"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Google",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia"
+]
 },
 "direct:jpmorgan": {
-"count": 345,
+"count": 322,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "JPMorgan Chase"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "JPMorgan Chase",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia"
+]
 },
 "direct:microsoft": {
-"count": 4,
-"error": "too busy to read, will keep trying",
-"last_ok": "2026-12-30T11:56:05+00:00",
-"name": "Microsoft"
+"count": 16,
+"error": null,
+"last_ok": "2026-12-31T07:56:39+00:00",
+"name": "Microsoft",
+"regions": [
+"Europe"
+]
+},
+"direct:netflix": {
+"count": 20,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Netflix",
+"regions": [
+"Europe",
+"Remote"
+]
+},
+"greenhouse:6sense": {
+"count": 34,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "6sense",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:adyen": {
 "count": 190,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Adyen"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Adyen",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:affirm": {
 "count": 195,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Affirm"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Affirm",
+"regions": [
+"Remote",
+"US"
+]
 },
 "greenhouse:agoda": {
 "count": 286,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Agoda"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Agoda",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:airbnb": {
 "count": 197,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Airbnb"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Airbnb",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:airtable": {
 "count": 10,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Airtable"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Airtable",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:akunacapital": {
 "count": 31,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Akuna Capital"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Akuna Capital",
+"regions": [
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:algolia": {
+"count": 22,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Algolia",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"greenhouse:alloy": {
+"count": 26,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Alloy",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "greenhouse:alphagrepsecurities": {
 "count": 14,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "AlphaGrep"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "AlphaGrep",
+"regions": [
+"India"
+]
+},
+"greenhouse:amplemarket": {
+"count": 16,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Amplemarket",
+"regions": [
+"Remote",
+"US"
+]
 },
 "greenhouse:anthropic": {
 "count": 735,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Anthropic"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Anthropic",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:appian": {
+"count": 155,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Appian",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:applovin": {
 "count": 34,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "AppLovin"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "AppLovin",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:aqr": {
 "count": 42,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "AQR"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "AQR",
+"regions": [
+"Europe",
+"India"
+]
+},
+"greenhouse:arizeai": {
+"count": 16,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Arize AI",
+"regions": [
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:asana": {
 "count": 117,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Asana"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Asana",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:assemblyai": {
 "count": 22,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "AssemblyAI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "AssemblyAI",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:attentive": {
+"count": 35,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Attentive",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:axon": {
+"count": 441,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Axon",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:billcom": {
+"count": 39,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Bill.com",
+"regions": [
+"US"
+]
 },
 "greenhouse:binance": {
-"count": 244,
+"count": 245,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Binance"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Binance",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
-"greenhouse:bitgo": {
-"count": 53,
+"greenhouse:bitpanda": {
+"count": 19,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "BitGo"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Bitpanda",
+"regions": [
+"Europe"
+]
+},
+"greenhouse:blinkhealth": {
+"count": 74,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Blink Health",
+"regions": [
+"India",
+"Remote",
+"US"
+]
 },
 "greenhouse:block": {
 "count": 173,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Block"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Block",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:bloomreach": {
+"count": 51,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Bloomreach",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:braze": {
+"count": 379,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Braze",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:brex": {
 "count": 283,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Brex"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Brex",
+"regions": [
+"US"
+]
+},
+"greenhouse:bybit": {
+"count": 168,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Bybit",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia"
+]
+},
+"greenhouse:canonical": {
+"count": 319,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Canonical",
+"regions": [
+"Europe",
+"Remote",
+"US",
+"Work from anywhere"
+]
+},
+"greenhouse:capstoneinvestmentadvisors": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Capstone",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:careem": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Careem",
+"regions": []
 },
 "greenhouse:celonis": {
 "count": 238,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Celonis"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Celonis",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"US"
+]
+},
+"greenhouse:chainguard": {
+"count": 87,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Chainguard",
+"regions": [
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:chime": {
+"count": 75,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Chime",
+"regions": [
+"US"
+]
+},
+"greenhouse:circleci": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "CircleCI",
+"regions": [
+"US"
+]
 },
 "greenhouse:cloudflare": {
 "count": 534,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Cloudflare"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cloudflare",
+"regions": [
+"Remote",
+"SE Asia & Australia"
+]
 },
 "greenhouse:cockroachlabs": {
 "count": 7,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Cockroach Labs"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cockroach Labs",
+"regions": [
+"Europe",
+"US",
+"Work from anywhere"
+]
 },
 "greenhouse:coinbase": {
 "count": 211,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Coinbase"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Coinbase",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:commerceiq": {
+"count": 14,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "CommerceIQ",
+"regions": [
+"Europe",
+"India",
+"US"
+]
+},
+"greenhouse:commvault": {
+"count": 53,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Commvault",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:coreweave": {
+"count": 340,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "CoreWeave",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:coupang": {
-"count": 674,
+"count": 671,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Coupang"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Coupang",
+"regions": [
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:cresta": {
+"count": 57,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Cresta",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"greenhouse:crunchyroll": {
+"count": 85,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Crunchyroll",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:dashlane": {
+"count": 18,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Dashlane",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:databento": {
+"count": 22,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Databento",
+"regions": [
+"Remote",
+"US"
+]
 },
 "greenhouse:databricks": {
-"count": 683,
+"count": 684,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Databricks"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Databricks",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:datadog": {
 "count": 373,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Datadog"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Datadog",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:dataiku": {
+"count": 32,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Dataiku",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:davinciderivatives": {
+"count": 20,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Da Vinci",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:deliveroo": {
+"count": 180,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Deliveroo",
+"regions": [
+"Europe",
+"India"
+]
 },
 "greenhouse:discord": {
 "count": 26,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Discord"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Discord",
+"regions": [
+"US"
+]
 },
 "greenhouse:doordashusa": {
 "count": 393,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "DoorDash"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "DoorDash",
+"regions": [
+"US"
+]
+},
+"greenhouse:dremio": {
+"count": 9,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Dremio",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "greenhouse:dropbox": {
 "count": 87,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Dropbox"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Dropbox",
+"regions": [
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:druva": {
 "count": 19,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Druva"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Druva",
+"regions": [
+"Europe",
+"Remote",
+"US",
+"Work from anywhere"
+]
 },
 "greenhouse:drweng": {
 "count": 137,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "DRW"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "DRW",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:duolingo": {
+"count": 61,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Duolingo",
+"regions": [
+"India",
+"US"
+]
 },
 "greenhouse:elastic": {
 "count": 295,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Elastic"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Elastic",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:endorlabs": {
+"count": 29,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Endor Labs",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:epicgames": {
 "count": 105,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Epic Games"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Epic Games",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:equalexperts": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Equal Experts",
+"regions": [
+"India",
+"SE Asia & Australia"
+]
+},
+"greenhouse:faire": {
+"count": 70,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Faire",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:falconx": {
+"count": 16,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "FalconX",
+"regions": [
+"India",
+"US"
+]
+},
+"greenhouse:fastly": {
+"count": 49,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Fastly",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:feedzai": {
+"count": 9,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Feedzai",
+"regions": [
+"Europe",
+"Remote",
+"US",
+"Work from anywhere"
+]
 },
 "greenhouse:figma": {
 "count": 152,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Figma"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Figma",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:fireblocks": {
 "count": 37,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Fireblocks"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Fireblocks",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:five9": {
+"count": 98,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Five9",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:fivetran": {
+"count": 170,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Fivetran",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"US"
+]
+},
+"greenhouse:flexport": {
+"count": 236,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Flexport",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:flix": {
+"count": 159,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Flix",
+"regions": [
+"Europe",
+"India",
+"US"
+]
+},
+"greenhouse:flohealth": {
+"count": 34,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Flo Health",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:flowdesk": {
+"count": 8,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Flowdesk",
+"regions": [
+"Europe",
+"SE Asia & Australia"
+]
 },
 "greenhouse:flowtraders": {
 "count": 42,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Flow Traders"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Flow Traders",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:form3": {
 "count": 6,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Form3"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Form3",
+"regions": [
+"Remote"
+]
 },
 "greenhouse:gitlab": {
 "count": 243,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "GitLab"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "GitLab",
+"regions": [
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:glance": {
+"count": 24,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Glance",
+"regions": [
+"India",
+"US"
+]
 },
 "greenhouse:gleanwork": {
 "count": 112,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Glean"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Glean",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:gocardless": {
 "count": 25,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "GoCardless"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "GoCardless",
+"regions": [
+"Europe"
+]
+},
+"greenhouse:godaddy": {
+"count": 16,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "GoDaddy",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:grafanalabs": {
 "count": 92,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Grafana Labs"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Grafana Labs",
+"regions": [
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:graphcore": {
 "count": 135,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Graphcore"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Graphcore",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:gravitonresearchcapital": {
 "count": 16,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Graviton"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Graviton",
+"regions": [
+"Europe",
+"SE Asia & Australia"
+]
 },
 "greenhouse:groww": {
 "count": 9,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Groww"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Groww",
+"regions": [
+"India"
+]
+},
+"greenhouse:gsacapital": {
+"count": 10,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "GSA Capital",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:gusto": {
+"count": 85,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Gusto",
+"regions": [
+"US"
+]
+},
+"greenhouse:gympass": {
+"count": 67,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Gympass",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "greenhouse:hackerrank": {
 "count": 30,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "HackerRank"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "HackerRank",
+"regions": [
+"Europe",
+"India",
+"US",
+"Work from anywhere"
+]
 },
 "greenhouse:harnessinc": {
 "count": 56,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Harness"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Harness",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:hellofresh": {
 "count": 326,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "HelloFresh"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "HelloFresh",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:heygen": {
+"count": 21,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "HeyGen",
+"regions": [
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:honeycomb": {
+"count": 13,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Honeycomb",
+"regions": [
+"Remote",
+"US"
+]
 },
 "greenhouse:hubspotjobs": {
 "count": 32,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "HubSpot"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "HubSpot",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:imc": {
 "count": 141,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "IMC Trading"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "IMC Trading",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:inmobi": {
 "count": 55,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "InMobi"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "InMobi",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:instacart": {
 "count": 69,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Instacart"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Instacart",
+"regions": [
+"US"
+]
 },
 "greenhouse:intercom": {
 "count": 187,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Intercom"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Intercom",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:isomorphiclabs": {
 "count": 41,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Isomorphic Labs"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Isomorphic Labs",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:janestreet": {
-"count": 212,
+"count": 213,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Jane Street"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Jane Street",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:jetbrains": {
+"count": 6,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "JetBrains",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "greenhouse:jumptrading": {
 "count": 58,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Jump Trading"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Jump Trading",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:kalshi": {
+"count": 28,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Kalshi",
+"regions": [
+"US"
+]
+},
+"greenhouse:klaviyo": {
+"count": 111,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Klaviyo",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:labelbox": {
+"count": 14,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Labelbox",
+"regions": [
+"Remote",
+"US"
+]
+},
+"greenhouse:lithic": {
+"count": 14,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Lithic",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
 },
 "greenhouse:lyft": {
-"count": 156,
+"count": 155,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Lyft"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Lyft",
+"regions": [
+"Europe",
+"US",
+"Work from anywhere"
+]
 },
 "greenhouse:mangroup": {
 "count": 55,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Man Group"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Man Group",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:mentimeter": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Mentimeter",
+"regions": [
+"Europe",
+"SE Asia & Australia"
+]
+},
+"greenhouse:mixpanel": {
+"count": 42,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Mixpanel",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:moloco": {
 "count": 45,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Moloco"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Moloco",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:mongodb": {
-"count": 432,
+"count": 430,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "MongoDB"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "MongoDB",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:monzo": {
 "count": 60,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Monzo"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Monzo",
+"regions": [
+"Europe",
+"Remote"
+]
+},
+"greenhouse:motional": {
+"count": 77,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Motional",
+"regions": [
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:mozilla": {
+"count": 119,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Mozilla",
+"regions": [
+"Remote",
+"US"
+]
 },
 "greenhouse:n26": {
 "count": 16,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "N26"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "N26",
+"regions": [
+"Europe"
+]
+},
+"greenhouse:navvis": {
+"count": 28,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "NavVis",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:nebius": {
 "count": 310,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Nebius"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nebius",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:neo4j": {
+"count": 54,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Neo4j",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:netradyne": {
+"count": 26,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Netradyne",
+"regions": [
+"Europe",
+"India",
+"US"
+]
+},
+"greenhouse:netskope": {
+"count": 127,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Netskope",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:newrelic": {
 "count": 34,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "New Relic"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "New Relic",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
-"greenhouse:observeai": {
-"count": 6,
+"greenhouse:nextdoor": {
+"count": 34,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Observe.AI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nextdoor",
+"regions": [
+"US"
+]
+},
+"greenhouse:nice": {
+"count": 149,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "NICE",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:nintex": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nintex",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:nuro": {
+"count": 99,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nuro",
+"regions": [
+"US"
+]
 },
 "greenhouse:okta": {
-"count": 308,
+"count": 307,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Okta"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Okta",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:okx": {
 "count": 420,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "OKX"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "OKX",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:optiverus": {
-"count": 130,
+"count": 127,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Optiver"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Optiver",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:pagerduty": {
+"count": 47,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "PagerDuty",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:paypay": {
+"count": 87,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "PayPay",
+"regions": [
+"Remote"
+]
+},
+"greenhouse:pdtpartners": {
+"count": 16,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "PDT Partners",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:physicsx": {
+"count": 42,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "PhysicsX",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:pinterest": {
 "count": 135,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Pinterest"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Pinterest",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:planetlabs": {
+"count": 114,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Planet",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:point72": {
 "count": 200,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Point72"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Point72",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:project44": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "project44",
+"regions": [
+"Europe",
+"India",
+"US"
+]
+},
+"greenhouse:proton": {
+"count": 43,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Proton",
+"regions": [
+"Europe",
+"Remote"
+]
 },
 "greenhouse:purestorage": {
 "count": 451,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Pure Storage"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Pure Storage",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:quberesearchandtechnologies": {
+"count": 205,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Qube Research & Technologies",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US",
+"Work from anywhere"
+]
+},
+"greenhouse:quintoandar": {
+"count": 75,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Quinto Andar",
+"regions": [
+"Europe"
+]
 },
 "greenhouse:razorpaysoftwareprivatelimited": {
 "count": 18,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Razorpay"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Razorpay",
+"regions": [
+"India",
+"SE Asia & Australia"
+]
 },
 "greenhouse:reddit": {
 "count": 167,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Reddit"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Reddit",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:riotgames": {
+"count": 189,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Riot Games",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:ripple": {
 "count": 101,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Ripple"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Ripple",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:riskified": {
+"count": 48,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Riskified",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:robinhood": {
 "count": 217,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Robinhood"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Robinhood",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:roblox": {
 "count": 251,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Roblox"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Roblox",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"greenhouse:roku": {
+"count": 89,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Roku",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:rubrik": {
-"count": 234,
+"count": 235,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Rubrik"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Rubrik",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:sambanovasystems": {
+"count": 98,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SambaNova",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:samsara": {
-"count": 307,
+"count": 306,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Samsara"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Samsara",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"US"
+]
 },
 "greenhouse:scaleai": {
 "count": 152,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Scale AI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Scale AI",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:scandit": {
+"count": 12,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Scandit",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:schonfeld": {
 "count": 61,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Schonfeld"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Schonfeld",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:seatgeek": {
+"count": 34,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SeatGeek",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"greenhouse:singlestore": {
+"count": 34,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SingleStore",
+"regions": [
+"Europe",
+"India",
+"US",
+"Work from anywhere"
+]
+},
+"greenhouse:snorkelai": {
+"count": 41,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Snorkel AI",
+"regions": [
+"US"
+]
+},
+"greenhouse:sofi": {
+"count": 78,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SoFi",
+"regions": [
+"US"
+]
 },
 "greenhouse:squarepointcapital": {
 "count": 84,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Squarepoint"
-},
-"greenhouse:squarespace": {
-"count": 28,
-"error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Squarespace"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Squarepoint",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:stabilityai": {
 "count": 5,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Stability AI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Stability AI",
+"regions": [
+"Remote",
+"US"
+]
+},
+"greenhouse:stackav": {
+"count": 12,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Stack AV",
+"regions": [
+"US"
+]
+},
+"greenhouse:starburst": {
+"count": 27,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Starburst",
+"regions": [
+"Europe",
+"India",
+"US"
+]
 },
 "greenhouse:stripe": {
-"count": 718,
+"count": 717,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Stripe"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Stripe",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:sumologic": {
+"count": 27,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Sumo Logic",
+"regions": [
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:sumup": {
 "count": 308,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "SumUp"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SumUp",
+"regions": [
+"Europe"
+]
+},
+"greenhouse:tanium": {
+"count": 71,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tanium",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:tavily": {
+"count": 13,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tavily",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"greenhouse:tenstorrent": {
+"count": 140,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tenstorrent",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:thetradedesk": {
+"count": 157,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "The Trade Desk",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:thunes": {
+"count": 40,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Thunes",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:tide": {
+"count": 76,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tide",
+"regions": [
+"Europe",
+"India"
+]
 },
 "greenhouse:tines": {
 "count": 28,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Tines"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tines",
+"regions": [
+"Europe",
+"US"
+]
 },
 "greenhouse:toast": {
 "count": 289,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Toast"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Toast",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:togetherai": {
 "count": 84,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Together AI"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Together AI",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"US"
+]
 },
 "greenhouse:towerresearchcapital": {
 "count": 87,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Tower Research"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Tower Research",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
-"greenhouse:trivago": {
-"count": 14,
+"greenhouse:traderepublicbank": {
+"count": 37,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "trivago"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Trade Republic",
+"regions": [
+"Europe"
+]
+},
+"greenhouse:tripadvisor": {
+"count": 25,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "TripAdvisor",
+"regions": [
+"Europe"
+]
+},
+"greenhouse:truecaller": {
+"count": 38,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Truecaller",
+"regions": [
+"Europe",
+"India"
+]
 },
 "greenhouse:twilio": {
 "count": 111,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Twilio"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Twilio",
+"regions": [
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:twitch": {
 "count": 46,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Twitch"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Twitch",
+"regions": [
+"US"
+]
+},
+"greenhouse:uberfreight": {
+"count": 88,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Uber Freight",
+"regions": [
+"Europe",
+"US"
+]
+},
+"greenhouse:upstart": {
+"count": 55,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Upstart",
+"regions": [
+"US"
+]
+},
+"greenhouse:veeamsoftware": {
+"count": 232,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Veeam Software",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:vercel": {
 "count": 81,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Vercel"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Vercel",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:virtu": {
 "count": 40,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Virtu"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Virtu",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:waymo": {
+"count": 292,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Waymo",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:wehrtyou": {
 "count": 76,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Hudson River Trading"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Hudson River Trading",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:wikimedia": {
+"count": 17,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wikimedia",
+"regions": [
+"Remote"
+]
+},
+"greenhouse:winton": {
+"count": 9,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Winton",
+"regions": [
+"Europe"
+]
 },
 "greenhouse:wizinc": {
 "count": 79,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Wiz"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wiz",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:wolt": {
+"count": 193,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wolt",
+"regions": [
+"Europe",
+"Remote"
+]
 },
 "greenhouse:workato": {
 "count": 37,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Workato"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Workato",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
 },
 "greenhouse:worldquant": {
 "count": 79,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "WorldQuant"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "WorldQuant",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:youcom": {
+"count": 10,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "You.com",
+"regions": [
+"US"
+]
+},
+"greenhouse:yugabyte": {
+"count": 21,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "YugabyteDB",
+"regions": [
+"India",
+"US"
+]
+},
+"greenhouse:zocdoc": {
+"count": 64,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Zocdoc",
+"regions": [
+"US"
+]
+},
+"greenhouse:zoominfo": {
+"count": 69,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "ZoomInfo",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"US"
+]
 },
 "greenhouse:zscaler": {
-"count": 305,
+"count": 303,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Zscaler"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Zscaler",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"greenhouse:zuora": {
+"count": 42,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Zuora",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:angellist": {
+"count": 31,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "AngelList",
+"regions": [
+"US"
+]
+},
+"lever:brevo": {
+"count": 11,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Brevo",
+"regions": [
+"Europe"
+]
 },
 "lever:cred": {
 "count": 12,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "CRED"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "CRED",
+"regions": [
+"India"
+]
+},
+"lever:crypto": {
+"count": 114,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Crypto.com",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:extremenetworks": {
+"count": 68,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Extreme Networks",
+"regions": [
+"India",
+"US"
+]
+},
+"lever:fampay": {
+"count": 9,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Fam",
+"regions": [
+"India"
+]
+},
+"lever:greenlight": {
+"count": 9,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Greenlight",
+"regions": [
+"India",
+"US"
+]
+},
+"lever:hevodata": {
+"count": 38,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Hevo Data",
+"regions": [
+"India"
+]
+},
+"lever:kasada": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Kasada",
+"regions": [
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:levelai": {
+"count": 19,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Level AI",
+"regions": [
+"India",
+"Remote",
+"US"
+]
 },
 "lever:meesho": {
 "count": 61,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Meesho"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Meesho",
+"regions": [
+"India"
+]
+},
+"lever:metabase": {
+"count": 21,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Metabase",
+"regions": [
+"Remote",
+"US",
+"Work from anywhere"
+]
+},
+"lever:nium": {
+"count": 40,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nium",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:outreach": {
+"count": 14,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Outreach",
+"regions": [
+"India",
+"US"
+]
 },
 "lever:palantir": {
 "count": 315,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Palantir"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Palantir",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:pigment": {
+"count": 117,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Pigment",
+"regions": [
+"Europe",
+"Remote",
+"US"
+]
+},
+"lever:sonarsource": {
+"count": 106,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SonarSource",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:swissborg": {
+"count": 6,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SwissBorg",
+"regions": [
+"Europe",
+"Remote"
+]
+},
+"lever:veeva": {
+"count": 869,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Veeva",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:wintermute-trading": {
+"count": 20,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wintermute",
+"regions": [
+"Europe",
+"SE Asia & Australia",
+"US"
+]
+},
+"lever:woven-by-toyota": {
+"count": 194,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Woven by Toyota",
+"regions": [
+"Europe",
+"US"
+]
 },
 "lever:zeta": {
 "count": 31,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Zeta"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Zeta",
+"regions": [
+"India"
+]
+},
+"lever:zoox": {
+"count": 284,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Zoox",
+"regions": [
+"Europe",
+"US"
+]
+},
+"lever:zopa": {
+"count": 32,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Zopa",
+"regions": [
+"Europe"
+]
+},
+"smartrecruiters:aristanetworks": {
+"count": 189,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Arista Networks",
+"regions": [
+"Europe",
+"India",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
 },
 "smartrecruiters:canva": {
 "count": 30,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Canva"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Canva",
+"regions": [
+"Europe",
+"Remote",
+"SE Asia & Australia",
+"US"
+]
+},
+"smartrecruiters:carousellgroup": {
+"count": 77,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Carousell Group",
+"regions": [
+"India",
+"SE Asia & Australia"
+]
 },
 "smartrecruiters:freshworks": {
 "count": 116,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Freshworks"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Freshworks",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "smartrecruiters:grab": {
-"count": 404,
+"count": 405,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Grab"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Grab",
+"regions": [
+"India",
+"Remote",
+"SE Asia & Australia"
+]
+},
+"smartrecruiters:nexthink": {
+"count": 62,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Nexthink",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
+},
+"smartrecruiters:scalablegmbh": {
+"count": 108,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Scalable Capital",
+"regions": [
+"Europe",
+"SE Asia & Australia"
+]
+},
+"smartrecruiters:seek": {
+"count": 53,
+"error": null,
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "SEEK",
+"regions": [
+"SE Asia & Australia"
+]
 },
 "smartrecruiters:swiggy": {
-"count": 120,
+"count": 122,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Swiggy"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Swiggy",
+"regions": [
+"India"
+]
 },
 "smartrecruiters:wise": {
-"count": 261,
+"count": 259,
 "error": null,
-"last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Wise"
+"last_ok": "2026-12-31T08:01:10+00:00",
+"name": "Wise",
+"regions": [
+"Europe",
+"India",
+"SE Asia & Australia",
+"US"
+]
 },
 "workday:adobe.wd5/adobe/external_experienced": {
 "count": 30,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Adobe"
+"name": "Adobe",
+"regions": []
+},
+"workday:autodesk.wd1/autodesk/Ext": {
+"count": 1,
+"error": null,
+"last_ok": "2026-12-31T07:56:39+00:00",
+"name": "Autodesk",
+"regions": []
+},
+"workday:barclays.wd3/barclays/External_Career_Site_Barclays": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Barclays",
+"regions": []
+},
+"workday:blackrock.wd1/blackrock/BlackRock_Professional": {
+"count": 10,
+"error": null,
+"last_ok": "2026-12-31T07:54:33+00:00",
+"name": "BlackRock",
+"regions": [
+"Europe"
+]
 },
 "workday:broadcom.wd1/broadcom/External_Career": {
 "count": 29,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Broadcom"
+"name": "Broadcom",
+"regions": []
+},
+"workday:capitalone.wd12/capitalone/Capital_One": {
+"count": 12,
+"error": null,
+"last_ok": "2026-12-31T07:54:33+00:00",
+"name": "Capital One",
+"regions": [
+"Europe",
+"India"
+]
+},
+"workday:cisco.wd5/cisco/Cisco_Careers": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Cisco",
+"regions": []
+},
+"workday:citi.wd5/citi/2": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Citi",
+"regions": []
+},
+"workday:crowdstrike.wd5/crowdstrike/crowdstrikecareers": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "CrowdStrike",
+"regions": []
+},
+"workday:db.wd3/db/DBWebsite": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Deutsche Bank",
+"regions": []
+},
+"workday:expedia.wd108/expedia/search": {
+"count": 7,
+"error": null,
+"last_ok": "2026-12-31T07:54:33+00:00",
+"name": "Expedia Group",
+"regions": [
+"Europe"
+]
 },
 "workday:intel.wd1/intel/External": {
 "count": 34,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Intel"
+"name": "Intel",
+"regions": []
 },
-"workday:lowes.wd5/lowes/LWS_External_CS": {
-"count": 4,
+"workday:lseg.wd3/lseg/Careers": {
+"count": 0,
 "error": "too busy to read, will keep trying",
-"last_ok": "2026-12-30T11:56:05+00:00",
-"name": "Lowe's"
+"last_ok": null,
+"name": "LSEG",
+"regions": []
 },
 "workday:mastercard.wd1/mastercard/CorporateCareers": {
 "count": 9,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Mastercard"
+"name": "Mastercard",
+"regions": []
 },
 "workday:ms.wd5/ms/External": {
 "count": 19,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Morgan Stanley"
+"name": "Morgan Stanley",
+"regions": []
 },
 "workday:nvidia.wd5/nvidia/NVIDIAExternalCareerSite": {
 "count": 20,
-"error": null,
+"error": "too busy to read, will keep trying",
 "last_ok": "2026-12-30T19:36:50+00:00",
-"name": "NVIDIA"
+"name": "NVIDIA",
+"regions": []
 },
 "workday:paypal.wd1/paypal/jobs": {
 "count": 20,
-"error": null,
+"error": "too busy to read, will keep trying",
 "last_ok": "2026-12-30T19:36:50+00:00",
-"name": "PayPal"
+"name": "PayPal",
+"regions": []
+},
+"workday:redhat.wd5/redhat/jobs": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Red Hat",
+"regions": []
 },
 "workday:salesforce.wd12/salesforce/External_Career_Site": {
 "count": 97,
-"error": null,
+"error": "too busy to read, will keep trying",
 "last_ok": "2026-12-30T19:36:50+00:00",
-"name": "Salesforce"
+"name": "Salesforce",
+"regions": []
 },
 "workday:target.wd5/target/targetcareers": {
 "count": 30,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Target"
+"name": "Target",
+"regions": []
+},
+"workday:thomsonreuters.wd5/thomsonreuters/External_Career_Site": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Thomson Reuters",
+"regions": []
 },
 "workday:wf.wd1/wf/WellsFargoJobs": {
 "count": 31,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Wells Fargo"
+"name": "Wells Fargo",
+"regions": []
 },
 "workday:workday.wd5/workday/Workday": {
 "count": 22,
 "error": null,
 "last_ok": "2026-12-31T01:04:55+00:00",
-"name": "Workday"
+"name": "Workday",
+"regions": []
+},
+"workday:zoom.wd5/zoom/Zoom": {
+"count": 0,
+"error": "too busy to read, will keep trying",
+"last_ok": null,
+"name": "Zoom",
+"regions": []
 }
 }

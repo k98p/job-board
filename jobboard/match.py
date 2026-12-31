@@ -3,7 +3,7 @@ import html
 import re
 
 YEARS = 5.5          # your experience
-HOME = {"Bengaluru", "Hyderabad", "India", "Remote (India)"}  # no visa needed
+HOME = {"Bengaluru", "Hyderabad", "India", "Remote (India)", "Anywhere"}  # no visa needed
 
 I = re.I
 FDE = re.compile(r"forward[\s-]+deployed|\bfde\b|deployment engineer", I)
@@ -15,7 +15,7 @@ WRONG_LEVEL = re.compile(r"\bintern(ship)?s?\b|new grad|graduate|campus|universi
                          r"entry[\s-]level|principal|director|\bmanager|\bmanagement\b|distinguished|\bhead of|\bvp\b|vice president|architect\b|\bfellow\b|contract(or)?\b", I)
 WRONG_FIELD = re.compile(r"front[\s-]?end|\bios\b|android|\bmobile\b|embedded|firmware|silicon|hardware|\basic\b|\bfpga\b|\brtl\b|"
                          r"in test\b|\bsdet\b|\bqa\b|\btest(ing)? (engineer|automation)|quality|sales|support engineer|\bui\b|robotics|"
-                         r"\bgraphics|\bgpu\b|compiler|kernel|\bbios\b|mainframe|salesforce developer|\bsap\b|autonom|simulation|game(play)? |consultant|trainer|\b\w+[\s-]speaking", I)
+                         r"\bgraphics|\bgpu\b|compiler|kernel|\bbios\b|mainframe|salesforce developer|\bsap\b|autonom|simulation|game(play)? |consultant|trainer|counsel|recruit|marketing|\bIT engineer|engineer\W+test\b|enablement|\b\w+[\s-]speaking", I)
 STAFFISH = re.compile(r"(?<!technical )\bstaff\b|\blead\b", I)
 
 
@@ -37,27 +37,47 @@ def role(title):
 # --- places ---------------------------------------------------------------
 _NOT_THERE = (r"(?![\s,(\-]+(CA|OH|FL|NY|NH|CT|ON|KY|GA|TX|NJ|WI|MA|NS|VA|PA|California|Ohio|Florida|New York|New Hampshire|"
               r"Connecticut|Ontario|Kentucky|Canada|Nova Scotia|Sindh|Pakistan)\b)")
-CITIES = [(n, re.compile(rf"\b({p})\b{_NOT_THERE}", I)) for n, p in [
-    ("Bengaluru", "bengaluru|bangalore|blr"), ("Hyderabad", "hyderabad"), ("London", "london"), ("Amsterdam", "amsterdam"),
-    ("Zurich", "z[uü]rich"), ("Dublin", "dublin"), ("Berlin", "berlin"), ("Munich", "munich|m[uü]nchen"),
-    ("Singapore", "singapore"), ("Melbourne", "melbourne"), ("Sydney", "sydney")]]
+REGIONS = ["India", "SE Asia & Australia", "Europe", "US", "Remote", "Work from anywhere"]
+_P = {
+    "India": {"Bengaluru": "bengaluru|bangalore|blr", "Hyderabad": "hyderabad"},
+    "SE Asia & Australia": {"Singapore": "singapore", "Kuala Lumpur": "kuala lumpur|petaling jaya", "Jakarta": "jakarta", "Bangkok": "bangkok",
+                            "Ho Chi Minh City": "ho chi minh|saigon", "Hanoi": "ha ?noi", "Manila": "manila|taguig|makati",
+                            "Melbourne": "melbourne|cremorne", "Sydney": "sydney"},
+    "Europe": {"London": "london", "Amsterdam": "amsterdam", "Zurich": "z[uü]rich", "Geneva": "geneva|lausanne", "Dublin": "dublin", "Berlin": "berlin",
+               "Munich": "munich|m[uü]nchen", "Hamburg": "hamburg", "Stockholm": "stockholm", "Paris": "paris", "Barcelona": "barcelona", "Madrid": "madrid",
+               "Lisbon": "lisbon|lisboa", "Porto": "porto", "Warsaw": "warsaw|warszawa", "Krakow": "krak[oó]w", "Copenhagen": "copenhagen|københavn",
+               "Edinburgh": "edinburgh", "Manchester": "manchester", "Cambridge": "cambridge(?=,? *(uk|united kingdom|england))"}}
+# A target country named without one of the cities above still counts.
+_C = {
+    "SE Asia & Australia": {"Malaysia": "malaysia", "Indonesia": "indonesia", "Thailand": "thailand", "Vietnam": "viet ?nam", "Philippines": "philippines", "Australia": "australia"},
+    "Europe": {"UK": "uk|united kingdom|england|scotland", "Netherlands": "netherlands", "Switzerland": "switzerland", "Ireland": "ireland", "Germany": "germany",
+               "Sweden": "sweden", "Poland": "poland", "Spain": "spain", "France": "france", "Portugal": "portugal", "Denmark": "denmark"}}
+CITIES = [(n, re.compile(rf"\b({p})\b{_NOT_THERE}", I)) for d in _P.values() for n, p in d.items()]
+LANDS = [(n, r, re.compile(rf"\b({p})\b", I)) for r, d in _C.items() for n, p in d.items()]
+REGION = {n: r for t in (_P, _C) for r, d in t.items() for n in d}
+REGION.update({"India": "India", "US": "US", "Remote (India)": "Remote", "Remote (Europe)": "Remote", "Remote (SE Asia & Australia)": "Remote",
+               "Remote (country not stated)": "Remote", "Anywhere": "Work from anywhere"})
 INDIA = re.compile(r"\bindia\b", I)
-REMOTE = re.compile(r"\bremote\b|\banywhere\b|\bworldwide\b|work from home", I)
-OK_REMOTE = re.compile(r"\b(emea|europe|eu|uk|united kingdom|netherlands|ireland|germany|switzerland|apac|asia|australia|global(ly)?|worldwide|anywhere)\b", I)
-US = re.compile(r"\b(united states|usa|u\.s\.|us|america|san francisco|new york|nyc|seattle|austin|boston|chicago|denver|palo alto|mountain view|"
+REMOTE = re.compile(r"\bremote\b|work from home|home[\s-]based", I)
+ANYWHERE = re.compile(r"\banywhere\b(?! in (?!the world))|\bworldwide\b|\bglobal(ly)?\b|remote\W+international", I)
+_EU = re.compile(r"\b(emea|europe|eu|european union)\b", I)
+_APAC = re.compile(r"\b(apac|asia|asia[\s-]pacific|sea)\b", I)
+US = re.compile(r"\b(united states|usa|u\.s\.|us|america|americas|namer|amer|san francisco|new york|nyc|seattle|austin|boston|chicago|denver|palo alto|mountain view|"
                 r"menlo park|sunnyvale|san jose|los angeles|atlanta|washington|dallas|san mateo|redmond|bellevue|miami|santa clara)\b|"
                 r",\s*(CA|NY|WA|TX|MA|IL|CO|GA|NC|VA|NJ|PA|OR|AZ|FL|UT|DC)\b", I)
 # A bare "Remote" gives no country. Anything left over names a place we don't target.
-_BARE = re.compile(r"remote|hybrid|friendly|first|only|fully|100%|work|from|home|distributed|virtual|[\W\d_]", I)
+_BARE = re.compile(r"remote|hybrid|friendly|first|only|fully|100%|work|from|home|based|distributed|virtual|multiple|locations?|[\W\d_]", I)
 
 
 def places(locations, remote=False):
-    """Target places named in a job's locations, best first. Empty = not a target."""
+    """Target places named in a job's locations. Empty = not a target."""
     found, us = [], False
     for loc in locations:
         for part in re.split(r"[;|•]|\bor\b", loc or ""):
             hits = [n for n, rx in CITIES if rx.search(part)]
+            lands = [(n, r) for n, r, rx in LANDS if rx.search(part)]
             is_remote = bool(REMOTE.search(part))
+            in_us = bool(US.search(part))
             if hits:
                 found += hits
             elif INDIA.search(part):
@@ -66,20 +86,27 @@ def places(locations, remote=False):
                     found.append("Remote (India)")
                 elif not rest:
                     found.append("India")
-            elif (is_remote or remote) and OK_REMOTE.search(part) and not US.search(part):
-                found.append("Remote")
+            elif lands and not in_us:
+                found += [f"Remote ({r})" if is_remote or remote else n for n, r in lands]
+            elif ANYWHERE.search(part) and not in_us:
+                found.append("Anywhere")
+            elif (is_remote or remote) and _EU.search(part) and not in_us:
+                found.append("Remote (Europe)")
+            elif (is_remote or remote) and _APAC.search(part) and not in_us:
+                found.append("Remote (SE Asia & Australia)")
             elif is_remote and not _BARE.sub("", part):
                 found.append("Remote (country not stated)")
-            if US.search(part):
-                us = True
+            us = us or in_us
     if remote and not any(l and l.strip() for l in locations):
         found.append("Remote (country not stated)")
     found = list(dict.fromkeys(found))
-    if us and not found:
-        return ["US"]
-    if us:  # "Remote" next to US offices means US remote
+    if us:  # a bare "Remote" next to US offices means US remote
         found = [f for f in found if f != "Remote (country not stated)"] or ["US"]
     return found
+
+
+def regions(where):
+    return sorted({REGION[p] for p in where}, key=REGIONS.index)
 
 
 # --- description ----------------------------------------------------------
@@ -142,6 +169,24 @@ def sponsorship(desc):
     return "yes" if _SPONSOR_YES.search(desc) else "unknown"
 
 
+_LANG = "german|french|dutch|spanish|italian|portuguese|polish|swedish|danish|norwegian|finnish|japanese|mandarin|chinese|korean|cantonese|vietnamese|thai|bahasa|hebrew|arabic|turkish"
+_NEEDS_LANG = re.compile(rf"(fluen\w*|native|proficien\w*|business[\s-]level|\b[bc][12]\b|professional)[^.\n]{{0,40}}\b({_LANG})\b|\b({_LANG})\b[^.\n]{{0,25}}(fluen|native|proficien|required|mandatory|\b[bc][12]\b)", I)
+_LANG_OPTIONAL = re.compile(r"plus|bonus|nice|advantage|asset|benefi|prefer|desir|optional|not (required|necessary|needed)|don't|or english|english or|helpful|welcome", I)
+_WORLD = re.compile(r"work (from|remotely from) anywhere( in the world)?(?! (with)?in (the )?(us|u\.s|united|canada|europe))|anywhere in the world|hire (people )?(globally|worldwide|anywhere)|fully distributed (across|around) the world", I)
+
+
+def other_language(desc):
+    """True when the job is written in, or requires, a language other than English."""
+    words = re.findall(r"[a-zà-ÿ]+", desc.lower())
+    if len(words) > 60 and sum(w in ("the", "and", "of", "to", "with") for w in words) < len(words) * 0.05:
+        return True
+    for m in _NEEDS_LANG.finditer(desc):
+        a, b = desc.rfind("\n", 0, m.start()) + 1, desc.find("\n", m.end())
+        if not _LANG_OPTIONAL.search(desc[a:b if b > 0 else None]):
+            return True
+    return False
+
+
 def judge(job, desc):
     """Second look, once we have the description. Returns (fields, None) or (None, why not)."""
     where = places(job["locations"], job.get("remote", False))
@@ -152,6 +197,10 @@ def judge(job, desc):
         return None, "experience"
     if STAFFISH.search(job["title"]) and y is None:
         return None, "staff or lead with no experience stated"
+    if other_language(desc):
+        return None, "needs another language"
+    if where == ["Remote (country not stated)"] and _WORLD.search(desc):
+        where = ["Anywhere"]
     visa = "not needed" if set(where) & HOME else sponsorship(desc)
     if where == ["US"] and visa != "yes":
         return None, "US without sponsorship"

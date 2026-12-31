@@ -50,8 +50,7 @@ def summary(jobs, status, now, waiting):
     if waiting:
         out += [f"{waiting} jobs are waiting to be read in the next runs.", ""]
     out += ["## Sources with problems", ""] + ([f"- {n}: {e}" for n, e in bad] or ["None."])
-    out += ["", "## Changing it", "", "- Companies: `companies.json`", "- Roles, places, experience: `jobboard/match.py`", "- Scoring: `jobboard/score.py`",
-            "- Google Sheet connection: `sheet/SETUP.md`", ""]
+    out += ["", "## Changing it", "", "- Companies: `companies.json`", "- Roles, places, experience: `jobboard/match.py`", "- Scoring: `jobboard/score.py`, pay data `data/pay.json`, work-life estimates `data/worklife.json`", ""]
     return "\n".join(out)
 
 

@@ -15,7 +15,8 @@ class Titles(unittest.TestCase):
     def test_drop(self):
         for t in ["Software Engineer Intern", "Principal Software Engineer", "Engineering Manager", "Frontend Engineer", "Software Engineer, iOS",
                   "Account Executive", "New Grad Software Engineer", "Software Development Engineer in Test", "Embedded Software Engineer",
-                  "Forward Deployed Engineer - German Speaking", "Forward Deployed Consultant"]:
+                  "Forward Deployed Engineer - German Speaking", "Forward Deployed Consultant",
+                  "Commercial Counsel, Forward Deployed Engineering", "Software Development Engineer - Test"]:
             self.assertIsNone(m.role(t), t)
 
     def test_member_of_technical_staff_is_not_staff_level(self):
@@ -41,7 +42,10 @@ class Places(unittest.TestCase):
     def test_remote(self):
         self.check(["Remote - India"], ["Remote (India)"])
         self.check(["India"], ["Remote (India)"], True)
-        self.check(["Remote - EMEA"], ["Remote"])
+        self.check(["Remote - EMEA"], ["Remote (Europe)"])
+        self.check(["Germany"], ["Remote (Europe)"], True)
+        self.check(["Home based - Worldwide"], ["Anywhere"])
+        self.check(["Anywhere in France"], ["France"])
         self.check(["Remote - US"], ["US"])
         self.check(["Remote"], ["Remote (country not stated)"])
         self.check(["Remote - Canada"], [])
@@ -50,6 +54,13 @@ class Places(unittest.TestCase):
     def test_other(self):
         self.check(["Mumbai, India"], [])
         self.check(["Tokyo"], [])
+        self.check(["Bristol, UK"], ["UK"])
+        self.check(["Cambridge, MA"], ["US"])
+        self.check(["Cambridge, UK"], ["Cambridge"])
+        self.check(["Kuala Lumpur, Malaysia"], ["Kuala Lumpur"])
+
+    def test_regions(self):
+        self.assertEqual(m.regions(["London", "Bengaluru", "Remote (India)", "Anywhere"]), ["India", "Europe", "Remote", "Work from anywhere"])
 
 
 class Years(unittest.TestCase):
@@ -76,6 +87,14 @@ class Years(unittest.TestCase):
     def test_fit(self):
         for y, ok in [((3, None), True), ((3, 5), True), ((5, 8), True), ((6, None), False), ((2, 4), False), (None, True)]:
             self.assertEqual(m.years_ok(y and (*y, "")), ok, y)
+
+
+class Language(unittest.TestCase):
+    def test_required(self):
+        self.assertTrue(m.other_language("Fluent German and English are required."))
+        self.assertFalse(m.other_language("Fluent German is a plus."))
+        self.assertFalse(m.other_language("Fluent English required."))
+        self.assertTrue(m.other_language("wir suchen einen entwickler der mit uns die plattform baut und " * 10))
 
 
 class Visa(unittest.TestCase):

@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "17 * * * *"   # every hour, away from the busy top of the hour
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["jobboard/**", "companies.json", ".github/workflows/hourly.yml"]
 
 permissions:
   contents: write
@@ -37,11 +34,6 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Update board"
           git push || (git pull -q --rebase && git push)
-      - name: Update the Google Sheet
-        run: python3 -m jobboard.sheet
-        env:
-          SHEET_URL: ${{ secrets.SHEET_URL }}
-          SHEET_KEY: ${{ secrets.SHEET_KEY }}
       - name: Alert on strong new matches
         if: always() && steps.read.outcome == 'success'
         env:

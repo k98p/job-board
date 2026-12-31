@@ -1,3 +1,4 @@
+import re
 import unittest
 from datetime import datetime, timezone
 
@@ -9,16 +10,31 @@ JOB = {"company": "Acme", "title": "Backend Engineer", "url": "https://x", "tier
 
 
 class Score(unittest.TestCase):
-    def test_best_job_is_100_and_reason_adds_up(self):
-        self.assertEqual(score.score(JOB, NOW), 100)
-        self.assertEqual(score.reason(JOB, NOW), "top-target company (+30); backend role (+25); Bengaluru (+20); no visa needed (+10); posted today (+10); asks 3+ years, a good fit (+5)")
+    def test_reason_adds_up(self):
+        for co, tier in [("Stripe", 1), ("Amazon", 1), ("Acme", 2)]:
+            j = {**JOB, "company": co, "tier": tier}
+            self.assertEqual(score.score(j, NOW), sum(int(x) for x in re.findall(r"\(([+-]\d+)\)", score.reason(j, NOW))))
+        self.assertIn("for pay in India (+20)", score.reason({**JOB, "company": "Stripe", "places": ["Bengaluru"]}, NOW))
+        self.assertIn("not in the pay lists (+12)", score.reason(JOB, NOW))
+
+    def test_one_company_cannot_fill_the_top(self):
+        row = lambda s, c, k: [s, c, "t"] + [""] * 10 + [k]
+        got = sheet.spread([row(90, "Big", "1"), row(90, "Big", "2"), row(90, "Big", "3"), row(87, "Small", "4")])
+        self.assertEqual([r[-1] for r in got], ["1", "2", "4", "3"])
+
+    def test_company_lists(self):
+        for region, least in [("India", 250), ("Europe", 250), ("US", 250), ("SE Asia & Australia", 200)]:
+            rows = sheet.companies({}, {}, region)
+            self.assertGreaterEqual(len(rows), least)
+            self.assertEqual(len({r[2] for r in rows}), len(rows))
 
     def test_posting_time(self):
         self.assertEqual(sheet.when("2026-12-31T20:00:00+00:00"), "2027-01-01 01:30")
         self.assertEqual(sheet.when("2026-12-31"), "2026-12-31")
 
-    def test_rows_skip_closed_jobs(self):
-        self.assertEqual([r["key"] for r in sheet.rows({"a": JOB, "b": {**JOB, "closed": "x"}}, NOW)], ["a"])
+    def test_tabs(self):
+        t = sheet.tabs({"a": JOB, "b": {**JOB, "closed": "x"}}, {}, NOW)
+        self.assertEqual([len(t["India"]), len(t["Europe"]), len(t["US"])], [2, 2, 1])
 
 
 if __name__ == "__main__":
