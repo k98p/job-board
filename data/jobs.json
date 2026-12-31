@@ -7240,7 +7240,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 20,
+"misses": 21,
 "places": [
 "Sydney"
 ],
@@ -7928,7 +7928,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Hyderabad"
 ],
@@ -8739,7 +8739,7 @@
 "closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 12,
+"misses": 13,
 "places": [
 "Bengaluru"
 ],
@@ -9051,7 +9051,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Bengaluru"
 ],
@@ -9881,7 +9881,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 22,
+"misses": 23,
 "places": [
 "Bengaluru"
 ],
@@ -10800,7 +10800,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Bengaluru"
 ],
@@ -12098,7 +12098,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Munich"
 ],
@@ -12909,7 +12909,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -13362,7 +13362,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -13453,7 +13453,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Bengaluru"
 ],
@@ -13617,7 +13617,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Dublin"
 ],
@@ -13853,7 +13853,7 @@
 "closed": "2026-12-31T19:04:57+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru"
 ],
@@ -13980,7 +13980,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "London"
 ],
@@ -14341,7 +14341,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Hyderabad"
 ],
@@ -14540,7 +14540,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -14865,7 +14865,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Bengaluru"
 ],
@@ -14956,7 +14956,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -15029,7 +15029,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -15066,7 +15066,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Hyderabad"
 ],
@@ -15085,7 +15085,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Hyderabad"
 ],
@@ -15194,7 +15194,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -15267,7 +15267,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -15412,7 +15412,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -15431,7 +15431,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -15450,7 +15450,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -15469,7 +15469,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -15722,7 +15722,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -15778,7 +15778,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -15834,7 +15834,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -15853,7 +15853,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Bengaluru"
 ],
@@ -15888,6 +15888,7 @@
 "years_text": "on on software engineering concepts and 5+ years applied experience"
 },
 "direct:microsoft:1970393556919643": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -15926,6 +15927,7 @@
 "years_text": null
 },
 "direct:microsoft:1970393556943574": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -15964,6 +15966,7 @@
 "years_text": null
 },
 "direct:microsoft:1970393556978214": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -15983,6 +15986,7 @@
 "years_text": null
 },
 "direct:microsoft:1970393556994919": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16022,6 +16026,7 @@
 "years_text": "Science or related technical field AND 3+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
 },
 "direct:microsoft:1970393557043583": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16063,6 +16068,7 @@
 "years_text": null
 },
 "direct:microsoft:1970393557050388": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16120,6 +16126,7 @@
 "years_text": "n computer science or related areas and 5+ years of experience. Or a Master's degree with 3+ years of experience. Or a PhD in computer science or rela"
 },
 "direct:microsoft:1970393557079314": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16139,6 +16146,7 @@
 "years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
 },
 "direct:microsoft:1970393557113347": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16160,6 +16168,7 @@
 "years_text": "2+ years of experience building production software using one or more modern programming languages such as C#,"
 },
 "direct:microsoft:1970393557114195": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16198,6 +16207,7 @@
 "years_text": "3+ years of software development with demonstrated experience shipping products or services"
 },
 "direct:microsoft:1970393557114738": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16217,6 +16227,7 @@
 "years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C#, Java, or"
 },
 "direct:microsoft:1970393557114797": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16236,6 +16247,7 @@
 "years_text": null
 },
 "direct:microsoft:1970393557130950": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16332,6 +16344,7 @@
 "years_text": "cience or a related technical field and 4+ years of technical engineering experience coding in one or more languages such as C, C++, C#, Java, JavaScr"
 },
 "direct:microsoft:1970393557139576": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -16351,6 +16364,7 @@
 "years_text": "Bachelor's Degree AND 4+ years experience in low-code application development, engineering product/technical program management, dat"
 },
 "direct:microsoft:1970393557139697": {
+"closed": "2026-12-31T23:04:56+00:00",
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
 "last_seen": "2026-12-29T22:43:23+00:00",
@@ -17406,7 +17420,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Singapore"
 ],
@@ -18435,7 +18449,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "London"
 ],
@@ -23758,7 +23772,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -25020,7 +25034,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Bengaluru"
 ],
@@ -28707,7 +28721,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Sydney"
 ],
@@ -28726,7 +28740,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 10,
+"misses": 11,
 "places": [
 "Sydney"
 ],
@@ -29321,7 +29335,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 19,
+"misses": 20,
 "places": [
 "Singapore"
 ],
@@ -30132,7 +30146,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Singapore"
 ],
