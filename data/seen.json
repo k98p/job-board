@@ -7716,6 +7716,10 @@
 "staff or lead with no experience stated",
 "2026-12-31"
 ],
+"smartrecruiters:swiggy:6000000001676492": [
+"experience",
+"2026-12-31"
+],
 "smartrecruiters:wise:744000158567420": [
 "experience",
 "2026-12-31"
@@ -7762,7 +7766,7 @@
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:Lead-Software-Engineer---Database-Systems--Databasecom-Hyper_JR368927": [
 "experience",
-"2026-12-30"
+"2026-12-31"
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:MTS-SMTS-LMTS--Software-Engineer_JR345413": [
 "experience",
@@ -7770,11 +7774,11 @@
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-LMTS_JR338174": [
 "experience",
-"2026-12-30"
+"2026-12-31"
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-SMTS_JR365866": [
 "experience",
-"2026-12-30"
+"2026-12-31"
 ],
 "workday:wf.wd1/wf/WellsFargoJobs:Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758": [
 "experience",

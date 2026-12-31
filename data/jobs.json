@@ -1308,7 +1308,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "Decagon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "London"
 ],
@@ -1919,7 +1919,7 @@
 "closed": "2026-12-29T07:47:25+00:00",
 "company": "n8n",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Remote"
 ],
@@ -3632,7 +3632,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "Sydney"
 ],
@@ -4320,7 +4320,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Hyderabad"
 ],
@@ -5420,7 +5420,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Bengaluru"
 ],
@@ -6213,7 +6213,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Bengaluru"
 ],
@@ -7096,7 +7096,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Bengaluru"
 ],
@@ -8375,7 +8375,7 @@
 "direct:apple:200688192": {
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Munich"
 ],
@@ -8893,6 +8893,24 @@
 "years": "3+",
 "years_min": 3,
 "years_text": "3+ years of professional software engineering experience and a Bachelor's degree in Computer Science, Computer"
+},
+"direct:apple:200703379": {
+"company": "Apple",
+"first_seen": "2026-12-31T07:58:39+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-12-31T06:52:56+00:00",
+"role": "Backend",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Full Stack Java Engineer",
+"url": "https://jobs.apple.com/en-in/details/200703379",
+"visa": "unknown",
+"years": "4+",
+"years_min": 4,
+"years_text": "Minimum 4+ years of professional experience of designing and developing large scale distributed cloud applications usi"
 },
 "direct:google:101212497425375942": {
 "company": "Google",
@@ -9545,6 +9563,24 @@
 "years_min": 2,
 "years_text": "2 years of experience with software development in one or more programming languages, or 1 year of experience"
 },
+"direct:google:72695325063553734": {
+"company": "Google",
+"first_seen": "2026-12-31T07:58:39+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-12-31T06:07:00+00:00",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Senior Software Engineer, Google Pay, Growth and Communications",
+"url": "https://www.google.com/about/careers/applications/jobs/results/72695325063553734",
+"visa": "unknown",
+"years": "5+",
+"years_min": 5,
+"years_text": "5 year of experience with software programming in C++, Java, Python or Go."
+},
 "direct:google:73626538397835974": {
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
@@ -9800,7 +9836,7 @@
 "direct:jpmorgan:210588623": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "London"
 ],
@@ -10035,7 +10071,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Hyderabad"
 ],
@@ -10179,7 +10215,7 @@
 "direct:jpmorgan:210789752": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -10432,7 +10468,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Bengaluru"
 ],
@@ -10504,7 +10540,7 @@
 "direct:jpmorgan:210806679": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -10540,7 +10576,7 @@
 "direct:jpmorgan:210807854": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -10577,7 +10613,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Hyderabad"
 ],
@@ -10596,7 +10632,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Hyderabad"
 ],
@@ -10686,7 +10722,7 @@
 "direct:jpmorgan:210810386": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -10700,6 +10736,24 @@
 "years": "3+",
 "years_min": 3,
 "years_text": "on on software engineering concepts and 3+ years applied experience"
+},
+"direct:jpmorgan:210810470": {
+"company": "JPMorgan Chase",
+"first_seen": "2026-12-31T07:58:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Lead Software Engineer - Java, React, Cloud",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810470",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "on on software engineering concepts and 5+ years applied experience"
 },
 "direct:jpmorgan:210810775": {
 "company": "JPMorgan Chase",
@@ -10722,7 +10776,7 @@
 "direct:jpmorgan:210811556": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -10773,6 +10827,24 @@
 "years_min": 4,
 "years_text": "Minimum 4+ years of applied experience in software development"
 },
+"direct:jpmorgan:210812635": {
+"company": "JPMorgan Chase",
+"first_seen": "2026-12-31T07:58:39+00:00",
+"misses": 0,
+"places": [
+"Hyderabad"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "bc609ff2302e",
+"tier": 1,
+"title": "Software Engineer III - Java, Kafka",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812635",
+"visa": "not needed",
+"years": "3+",
+"years_min": 3,
+"years_text": "on on software engineering concepts and 3+ years applied experience"
+},
 "direct:jpmorgan:210814709": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
@@ -10812,7 +10884,7 @@
 "direct:jpmorgan:210815621": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -10830,7 +10902,7 @@
 "direct:jpmorgan:210815703": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -10848,7 +10920,7 @@
 "direct:jpmorgan:210816539": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -10866,7 +10938,7 @@
 "direct:jpmorgan:210816541": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -11082,7 +11154,7 @@
 "direct:jpmorgan:210819010": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Hyderabad"
 ],
@@ -11137,7 +11209,7 @@
 "direct:jpmorgan:210819225": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -11192,7 +11264,7 @@
 "direct:jpmorgan:210819378": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -11210,7 +11282,7 @@
 "direct:jpmorgan:210819748": {
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -11342,7 +11414,7 @@
 "direct:microsoft:1970393557050071": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"last_seen": "2026-12-30T11:56:05+00:00",
+"last_seen": "2026-12-31T07:58:39+00:00",
 "misses": 0,
 "places": [
 "Berlin",
@@ -11536,7 +11608,7 @@
 "direct:microsoft:1970393557132234": {
 "company": "Microsoft",
 "first_seen": "2026-12-30T03:32:49+00:00",
-"last_seen": "2026-12-30T03:32:49+00:00",
+"last_seen": "2026-12-31T07:58:39+00:00",
 "misses": 0,
 "places": [
 "London"
@@ -11555,7 +11627,7 @@
 "direct:microsoft:1970393557138190": {
 "company": "Microsoft",
 "first_seen": "2026-12-30T03:32:49+00:00",
-"last_seen": "2026-12-30T03:32:49+00:00",
+"last_seen": "2026-12-31T07:58:39+00:00",
 "misses": 0,
 "places": [
 "London"
@@ -12044,6 +12116,24 @@
 "years_min": 4,
 "years_text": "Minimum 4 years of professional experience in building high-throughput distributed applications."
 },
+"greenhouse:binance:5002387101": {
+"company": "Binance",
+"first_seen": "2026-12-31T07:58:39+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-10-13T21:32:53-04:00",
+"role": "Backend",
+"rules": "bc609ff2302e",
+"tier": 2,
+"title": "Backend Engineer (Java) - KYC Tech",
+"url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002387101",
+"visa": "unknown",
+"years": "4+",
+"years_min": 4,
+"years_text": "Minimum 4 years of professional experience in building high-throughput distributed applications."
+},
 "greenhouse:binance:5002673101": {
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
@@ -12171,9 +12261,10 @@
 "years_text": "Minimum 4 years of professional experience in building high-throughput distributed applications."
 },
 "greenhouse:binance:5073128101": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Singapore"
 ],
@@ -12369,9 +12460,10 @@
 "years_text": "5+ years of professional experience building Java applications that are scalable, reliable and testable, inclu"
 },
 "greenhouse:celonis:8037503003": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "London"
 ],
@@ -14838,9 +14930,10 @@
 "years_text": "5+ years of software development experience."
 },
 "greenhouse:okta:8505863": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Bengaluru"
 ],
@@ -15453,7 +15546,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Bengaluru"
 ],
@@ -17322,7 +17415,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Singapore"
 ],
@@ -17538,7 +17631,7 @@
 "smartrecruiters:wise:744000163856530": {
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Singapore"
 ],
@@ -18167,7 +18260,7 @@
 "workday:salesforce.wd12/salesforce/External_Career_Site:Data-Engineering-SMTS_JR373946-1": {
 "company": "Salesforce",
 "first_seen": "2026-12-30T11:56:05+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru",
 "Hyderabad"
@@ -18187,7 +18280,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 4,
+"misses": 5,
 "places": [
 "London"
 ],
@@ -18221,9 +18314,10 @@
 "years_text": "You have 3+ years of software engineering or technical delivery experience, with at least one production system you'd b"
 },
 "workday:salesforce.wd12/salesforce/External_Career_Site:Forward-Deployed-Engineer_JR349216-1": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Zurich"
 ],
@@ -18293,9 +18387,10 @@
 "years_text": null
 },
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering--MTS--Backend---Infra-_JR350272": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Hyderabad"
 ],
