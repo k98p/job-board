@@ -1,6 +1,6 @@
 # Job board
 
-Last checked 31 Dec 2026, 15:34 IST. 1687 open jobs from 404 companies, 42 new in the last 24 hours. The jobs are in the Google Sheet.
+Last checked 31 Dec 2026, 18:34 IST. 1688 open jobs from 404 companies, 38 new in the last 24 hours. The jobs are in the Google Sheet.
 
 ## Sources with problems
 
