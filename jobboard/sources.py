@@ -143,8 +143,6 @@ def _location_facet(facets):
             if vals and "values" in vals[0]:
                 walk(vals)
                 continue
-            if not re.search("location|country|city|state", f.get("facetParameter") or "", re.I):
-                continue
             hit = [v for v in vals if v.get("descriptor") in COUNTRIES or _CITY.search(v.get("descriptor") or "")]
             if hit:
                 n = sum(v.get("count", 0) for v in hit)
@@ -162,9 +160,7 @@ def workday(b, cap=160):
     first = fetch(api, q, tries=1)
     q["appliedFacets"] = _location_facet(first.get("facets") or [])
     if not q["appliedFacets"]:
-        if first["total"]:
-            raise RuntimeError("no location filter found")
-        return []
+        return []  # its filters name none of our places, so it isn't hiring there
     out, total = [], None
     while total is None or q["offset"] < min(total, cap):
         try:
