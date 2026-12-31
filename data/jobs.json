@@ -30622,7 +30622,7 @@
 "workday:salesforce.wd12/salesforce/External_Career_Site:Data-Engineering-SMTS_JR373946-1": {
 "company": "Salesforce",
 "first_seen": "2026-12-30T11:56:05+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru",
 "Hyderabad"
@@ -30657,9 +30657,10 @@
 "years_text": "You have 3+ years of software engineering or technical delivery experience, with at least one production system you'd b"
 },
 "workday:salesforce.wd12/salesforce/External_Career_Site:Forward-Deployed-Engineer_JR349216-1": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Zurich"
 ],
@@ -30729,9 +30730,10 @@
 "years_text": null
 },
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering--MTS--Backend---Infra-_JR350272": {
+"closed": "2026-12-31T07:58:39+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Hyderabad"
 ],
