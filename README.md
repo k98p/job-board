@@ -1,6 +1,6 @@
 # Job board
 
-Last checked 31 Dec 2026, 22:34 IST. 1690 open jobs from 404 companies, 39 new in the last 24 hours. The jobs are in the Google Sheet.
+Last checked 31 Dec 2026, 23:34 IST. 1686 open jobs from 404 companies, 39 new in the last 24 hours. The jobs are in the Google Sheet.
 
 ## Sources with problems
 
@@ -9,6 +9,8 @@ Last checked 31 Dec 2026, 22:34 IST. 1690 open jobs from 404 companies, 39 new i
 - BlackRock: too busy to read, will keep trying
 - Broadcom: too busy to read, will keep trying
 - Capital One: too busy to read, will keep trying
+- Cisco: too busy to read, will keep trying
+- Citi: too busy to read, will keep trying
 - CrowdStrike: too busy to read, will keep trying
 - Expedia Group: too busy to read, will keep trying
 - Intel: too busy to read, will keep trying
@@ -16,7 +18,6 @@ Last checked 31 Dec 2026, 22:34 IST. 1690 open jobs from 404 companies, 39 new i
 - Morgan Stanley: too busy to read, will keep trying
 - Red Hat: too busy to read, will keep trying
 - Target: too busy to read, will keep trying
-- Wells Fargo: too busy to read, will keep trying
 - Workday: too busy to read, will keep trying
 
 ## Changing it

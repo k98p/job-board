@@ -7240,7 +7240,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 15,
+"misses": 16,
 "places": [
 "Sydney"
 ],
@@ -7928,7 +7928,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Hyderabad"
 ],
@@ -8739,7 +8739,7 @@
 "closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -9051,7 +9051,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Bengaluru"
 ],
@@ -9881,7 +9881,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 17,
+"misses": 18,
 "places": [
 "Bengaluru"
 ],
@@ -10800,7 +10800,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Bengaluru"
 ],
@@ -12098,7 +12098,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Munich"
 ],
@@ -13848,7 +13848,7 @@
 "direct:google:88871666280473286": {
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 0,
+"misses": 1,
 "places": [
 "Bengaluru"
 ],
@@ -13975,7 +13975,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "London"
 ],
@@ -14336,7 +14336,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Hyderabad"
 ],
@@ -14535,7 +14535,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -14860,7 +14860,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Bengaluru"
 ],
@@ -14951,7 +14951,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -15024,7 +15024,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -15061,7 +15061,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Hyderabad"
 ],
@@ -15080,7 +15080,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Hyderabad"
 ],
@@ -15189,7 +15189,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -15262,7 +15262,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -15407,7 +15407,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -15426,7 +15426,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -15445,7 +15445,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -15464,7 +15464,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -15717,7 +15717,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Hyderabad"
 ],
@@ -15773,7 +15773,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -15829,7 +15829,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -15848,7 +15848,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Bengaluru"
 ],
@@ -17401,7 +17401,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Singapore"
 ],
@@ -18430,7 +18430,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "London"
 ],
@@ -23753,7 +23753,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 13,
+"misses": 14,
 "places": [
 "Bengaluru"
 ],
@@ -25015,7 +25015,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Bengaluru"
 ],
@@ -26341,6 +26341,24 @@
 "tier": 1,
 "title": "Software Engineer II, Observability",
 "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5302971007",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"greenhouse:thetradedesk:5332999007": {
+"company": "The Trade Desk",
+"first_seen": "2026-12-31T18:04:46+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-23T05:33:28-05:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer II, API / AI",
+"url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332999007",
 "visa": "unknown",
 "years": null,
 "years_min": null,
@@ -28684,7 +28702,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Sydney"
 ],
@@ -28703,7 +28721,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Sydney"
 ],
@@ -29298,7 +29316,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Singapore"
 ],
@@ -30109,7 +30127,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 11,
+"misses": 12,
 "places": [
 "Singapore"
 ],
@@ -31087,9 +31105,10 @@
 "years_text": null
 },
 "workday:wf.wd1/wf/WellsFargoJobs:Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633": {
+"closed": "2026-12-31T18:04:46+00:00",
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 2,
+"misses": 3,
 "places": [
 "Hyderabad"
 ],
@@ -31179,9 +31198,10 @@
 "years_text": "5+ years of software engineering experience, or equivalent demonstrated through one or a combination of the fo"
 },
 "workday:wf.wd1/wf/WellsFargoJobs:Lead-Software-Engineer_R-593704": {
+"closed": "2026-12-31T18:04:46+00:00",
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
@@ -31215,9 +31235,10 @@
 "years_text": "5+ years of Specialty Software Engineering experience, or equivalent demonstrated through one or a combination"
 },
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Infrastructure-Engineer_R-564802-1": {
+"closed": "2026-12-31T18:04:46+00:00",
 "company": "Wells Fargo",
 "first_seen": "2026-12-30T11:56:05+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru",
 "Hyderabad"
@@ -31270,9 +31291,10 @@
 "years_text": "4+ years of software engineering experience, or equivalent demonstrated through one or a combination of the fo"
 },
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Software-Engineer_R-593707": {
+"closed": "2026-12-31T18:04:46+00:00",
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Bengaluru"
 ],
@@ -31288,9 +31310,10 @@
 "years_text": "4+ years of software engineering experience, or equivalent demonstrated through one or a combination of the fo"
 },
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Software-Engineer_R-593714": {
+"closed": "2026-12-31T18:04:46+00:00",
 "company": "Wells Fargo",
 "first_seen": "2026-12-29T07:41:51+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Hyderabad"
 ],
