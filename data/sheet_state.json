@@ -1171,7 +1171,6 @@
 "greenhouse:flix:8988040002",
 "greenhouse:flix:9001996002",
 "greenhouse:flowdesk:5088757101",
-"greenhouse:flowtraders:8195974",
 "greenhouse:flowtraders:8324146",
 "greenhouse:flowtraders:8327098",
 "greenhouse:graphcore:8755483002",
@@ -1494,7 +1493,8 @@
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-LMTS_JR372557",
 "workday:wf.wd1/wf/WellsFargoJobs:Java-Full-Stack-Developer_R-594262-1",
 "workday:wf.wd1/wf/WellsFargoJobs:Senior-Software-Engineer--Credit-Trading---Pricing--Backend-Engineering_R-592489",
-"workday:workday.wd5/workday/Workday:Fullstack-Software-Engineer---Workday-Orchestrate_JR-0112032"
+"workday:workday.wd5/workday/Workday:Fullstack-Software-Engineer---Workday-Orchestrate_JR-0112032",
+"workday:workday.wd5/workday/Workday:Software-Development-Engineer--Ai-Security-_JR-0111664"
 ],
 "US": [
 "ashby:cartesia:5153bede-5f1c-4db3-98c7-45d18bb68a84",
