@@ -11968,6 +11968,10 @@
 "experience",
 "2027-01-01"
 ],
+"workday:broadcom.wd1/broadcom/External_Career:Staff-Software-Engineer_R028472": [
+"experience",
+"2027-01-01"
+],
 "workday:capitalone.wd12/capitalone/Capital_One:Lead-Software-Development-Engineer_R1006571-1": [
 "staff or lead with no experience stated",
 "2027-01-01"
@@ -11992,7 +11996,15 @@
 "experience",
 "2027-01-01"
 ],
+"workday:mastercard.wd1/mastercard/CorporateCareers:Lead-Software-Engineer_R-287186": [
+"staff or lead with no experience stated",
+"2027-01-01"
+],
 "workday:mastercard.wd1/mastercard/CorporateCareers:Lead-Software-Engineer_R-289680": [
+"experience",
+"2027-01-01"
+],
+"workday:mastercard.wd1/mastercard/CorporateCareers:Senior-Software-Engineer_R-279224": [
 "experience",
 "2027-01-01"
 ],
@@ -12029,6 +12041,10 @@
 "2027-01-01"
 ],
 "workday:salesforce.wd12/salesforce/External_Career_Site:Software-Engineering-SMTS_JR365866": [
+"experience",
+"2027-01-01"
+],
+"workday:workday.wd5/workday/Workday:Senior-Software-Engineer--Orchestrate-AI-Engineering_JR-0112617": [
 "experience",
 "2027-01-01"
 ],
