@@ -1,6 +1,6 @@
 # Job board
 
-Last checked 01 Jan 2027, 13:35 IST. 1671 open jobs from 404 companies, 13 new in the last 24 hours. The jobs are in the Google Sheet.
+Last checked 01 Jan 2027, 14:35 IST. 1672 open jobs from 404 companies, 15 new in the last 24 hours. The jobs are in the Google Sheet.
 
 ## Sources with problems
 
@@ -8,7 +8,10 @@ Last checked 01 Jan 2027, 13:35 IST. 1671 open jobs from 404 companies, 13 new i
 - Autodesk: too busy to read, will keep trying
 - Barclays: too busy to read, will keep trying
 - BlackRock: too busy to read, will keep trying
+- Capital One: too busy to read, will keep trying
+- CrowdStrike: too busy to read, will keep trying
 - Deutsche Bank: too busy to read, will keep trying
+- Expedia Group: too busy to read, will keep trying
 - Intel: too busy to read, will keep trying
 - Kalshi: HTTPError: HTTP Error 404: Not Found
 - LSEG: too busy to read, will keep trying
