@@ -2,3 +2,4 @@ alert.md
 __pycache__/
 sheet.json
 sheet_pending.json
+packs/

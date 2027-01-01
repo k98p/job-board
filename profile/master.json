@@ -1,0 +1,199 @@
+{
+ "approved": false,
+ "_note": "Every tailored resume is built only from this file. Set approved to true once the person has confirmed it.",
+ "name": "Kaustav Paul",
+ "headline": "Software Engineer | Backend, Distributed Systems and Applied AI",
+ "contact": {
+  "phone": "+91-9830843664",
+  "email": "kaustavpaul2018@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/kpaul98",
+  "github": "https://github.com/k98p"
+ },
+ "skills": {
+  "Languages": [
+   "Java",
+   "Scala",
+   "Python",
+   "Go",
+   "TypeScript",
+   "C++",
+   "SQL",
+   "Shell"
+  ],
+  "Backend": [
+   "Spring Boot",
+   "Akka",
+   "FastAPI",
+   "Flask",
+   "Node.js",
+   "REST APIs",
+   "WebSockets",
+   "JWT"
+  ],
+  "Data and streaming": [
+   "Apache Spark",
+   "Hadoop",
+   "YARN",
+   "Kafka",
+   "PubSub",
+   "Apache Airflow",
+   "ETL/ELT"
+  ],
+  "Databases": [
+   "Oracle",
+   "PostgreSQL",
+   "Redis",
+   "BigQuery",
+   "Cloud SQL",
+   "HDFS",
+   "Qdrant"
+  ],
+  "AI": [
+   "Retrieval-augmented generation (RAG)",
+   "Google Agent Development Kit (ADK)",
+   "Vertex AI",
+   "Vector search",
+   "Prompt design"
+  ],
+  "Cloud and DevOps": [
+   "Google Cloud (GCP)",
+   "Kubernetes",
+   "GKE",
+   "Docker",
+   "Helm",
+   "Terraform",
+   "Jenkins",
+   "GitHub Actions",
+   "Red Hat OpenShift"
+  ],
+  "Monitoring": [
+   "Grafana",
+   "Prometheus",
+   "Splunk"
+  ]
+ },
+ "experience": [
+  {
+   "company": "Deutsche Bank",
+   "title": "Associate Engineer",
+   "dates": "Oct 2023 – Present",
+   "place": "India",
+   "bullets": [
+    {
+     "id": "nl2sql",
+     "text": "Designed and built an AI engine that turns natural-language questions into SQL, using Google Agent Development Kit (ADK), for conversational analytics over BigQuery and Cloud SQL data in credit risk stress testing"
+    },
+    {
+     "id": "rag",
+     "text": "Built retrieval-augmented generation (RAG) pipelines with Vertex AI embeddings and the Qdrant vector database to provide semantic search over complex regulatory methodology documents"
+    },
+    {
+     "id": "fastapi",
+     "text": "Developed the FastAPI backend that exposes agent workflows, including session memory that keeps conversation state across multi-step analysis"
+    },
+    {
+     "id": "agents",
+     "text": "Led experiments in multi-agent orchestration and prompt design to improve intent routing, query accuracy and production reliability"
+    },
+    {
+     "id": "ownership",
+     "text": "Owned design, implementation and validation of AI-assisted risk analysis workflows end to end, working with credit risk analysts and product managers"
+    },
+    {
+     "id": "redis",
+     "text": "Implemented a Redis-based queueing system to replace FIFO YARN scheduling, so time-sensitive jobs run first and stress-run results reach users with minimal delay"
+    },
+    {
+     "id": "realtime",
+     "text": "Designed and developed a high-performance REST API and WebSocket service in Scala, Akka, Java and Spring that gives users real-time access to stress-run summaries"
+    },
+    {
+     "id": "segregation",
+     "text": "Developed a scalable data segregation service in Java, Spring Boot and Spark that organises trade data by country, enforcing data governance and enabling a compliant cloud migration"
+    },
+    {
+     "id": "composer",
+     "text": "Built data orchestration on GCP Cloud Composer to automate transfers from on-premises HDFS to Google Cloud Storage, reducing operational storage costs by 85%"
+    },
+    {
+     "id": "jupyter",
+     "text": "Deployed JupyterHub on GKE with Terraform and GitHub Actions, giving users GPU-accelerated notebooks to analyse data hosted on GCP"
+    },
+    {
+     "id": "bigquery",
+     "text": "Migrated a PySpark aggregation script to BigQuery, cutting processing time from 40 minutes to 10 minutes"
+    },
+    {
+     "id": "parquet",
+     "text": "Orchestrated a Cloud Composer pipeline that detects Parquet files in Google Cloud Storage and loads them into BigQuery, removing 10+ hours of manual work a week"
+    }
+   ]
+  },
+  {
+   "company": "Deutsche Bank",
+   "title": "Technology Analyst",
+   "dates": "Jul 2021 – Sep 2023",
+   "place": "India",
+   "bullets": [
+    {
+     "id": "dq",
+     "text": "Designed and developed a scalable data quality framework in Java, Spring Boot and Spark that validates large datasets so users can sign off stress runs with confidence"
+    },
+    {
+     "id": "airflow",
+     "text": "Automated loading of JIRA, ServiceNow and incident data into a metrics dashboard with Apache Airflow, moving updates from monthly to daily"
+    },
+    {
+     "id": "tdd",
+     "text": "Introduced test-driven development for the stress testing UI with Jasmine and Protractor, reaching 80%+ test coverage"
+    },
+    {
+     "id": "hdfs",
+     "text": "Built a Scala and Akka service that removes redundant HDFS files based on job status, preventing weekly storage quota problems"
+    }
+   ]
+  },
+  {
+   "company": "SkyBits Technologies",
+   "title": "Full-stack Developer Intern",
+   "dates": "Apr 2020 – Jun 2020",
+   "place": "Kolkata",
+   "bullets": [
+    {
+     "id": "skybits",
+     "text": "Built a data pipeline and dashboard for business KPIs using Node.js, MySQL, React and Chart.js"
+    }
+   ]
+  },
+  {
+   "company": "Itobuz Technologies",
+   "title": "MERN Stack Developer Intern",
+   "dates": "Dec 2019 – Jan 2020",
+   "place": "Kolkata",
+   "bullets": [
+    {
+     "id": "itobuz",
+     "text": "Developed an invoice management system with role-based access control using MongoDB, Express.js, React, Node.js and JWT"
+    }
+   ]
+  }
+ ],
+ "achievements": [
+  {
+   "id": "award",
+   "text": "Received an Excellence Award for leading a trade data migration to GCP in full compliance with data governance rules"
+  },
+  {
+   "id": "hackathon",
+   "text": "Ranked in the top 4 of 60 entries in the Deutsche Bank Global Tech Hackathon 2023 with a money-laundering screening solution built on BigQuery ML"
+  }
+ ],
+ "education": [
+  {
+   "school": "Indian Institute of Engineering Science and Technology, Shibpur",
+   "degree": "BTech, Computer Science and Engineering",
+   "dates": "Jul 2017 – Jun 2021",
+   "note": "CGPA 8.86/10"
+  }
+ ]
+}

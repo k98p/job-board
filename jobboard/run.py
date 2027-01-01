@@ -64,6 +64,16 @@ def read(src):
         return src, [], BUSY if getattr(e, "code", 0) == 429 else f"{type(e).__name__}: {e}"[:120], False
 
 
+def really_gone(j, k, stamp):
+    """Microsoft only lets us read a few jobs at a time, so unseen doesn't mean closed: open the job itself."""
+    try:
+        sources.microsoft_detail("", {"id": k.rsplit(":", 1)[-1]})
+        j["last_seen"] = stamp
+        return False
+    except Exception as e:
+        return getattr(e, "code", 0) == 404
+
+
 def main():
     now = datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
@@ -172,7 +182,7 @@ def main():
             if key in part and key != "direct:microsoft":
                 continue                      # cut off midway, so missing proves nothing
             if key in part:
-                gone = age_days(j.get("last_seen", j["first_seen"]), now) > UNSEEN_DAYS
+                gone = age_days(j.get("last_seen", j["first_seen"]), now) > UNSEEN_DAYS and not j.get("closed") and really_gone(j, k, stamp)
             else:
                 j["misses"] = j.get("misses", 0) + 1
                 gone = j["misses"] >= MISSES
