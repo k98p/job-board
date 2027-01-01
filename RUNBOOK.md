@@ -2,7 +2,7 @@
 
 A scheduled Claude session does this every hour. The scripts do the work, so don't explore or change the code.
 
-1. In the clone: `git fetch origin main && git reset --hard origin/main`
+1. In the clone: `git stash push -q -- data README.md; git pull -q --rebase origin main` (the stash sets aside leftovers from an interrupted run; nothing is deleted)
 2. `LIST_SECONDS=100 DETAIL_SECONDS=60 python3 -m jobboard.run` (allow 5 minutes)
 3. Commit only `data/` and `README.md` as "Update board" and `git push origin HEAD:main`, before touching the sheet, so a sheet problem never loses new jobs. No pull request.
 4. `python3 -m jobboard.sync` prints one JSON array of requests per line, or nothing if the sheet is up to date.
