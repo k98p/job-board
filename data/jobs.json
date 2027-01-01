@@ -2185,9 +2185,10 @@
 "years_text": null
 },
 "ashby:elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": {
+"closed": "2027-01-01T01:05:01+00:00",
 "company": "ElevenLabs",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Remote (Europe)"
 ],
@@ -2203,9 +2204,10 @@
 "years_text": null
 },
 "ashby:elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90": {
+"closed": "2027-01-01T01:05:01+00:00",
 "company": "ElevenLabs",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 1,
+"misses": 2,
 "places": [
 "Remote (Europe)"
 ],
@@ -7240,7 +7242,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 22,
+"misses": 23,
 "places": [
 "Sydney"
 ],
@@ -7928,7 +7930,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 23,
+"misses": 24,
 "places": [
 "Hyderabad"
 ],
@@ -8739,7 +8741,7 @@
 "closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 14,
+"misses": 15,
 "places": [
 "Bengaluru"
 ],
@@ -9051,7 +9053,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Bengaluru"
 ],
@@ -9881,7 +9883,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 24,
+"misses": 25,
 "places": [
 "Bengaluru"
 ],
@@ -10800,7 +10802,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Bengaluru"
 ],
@@ -12098,7 +12100,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Munich"
 ],
@@ -12909,7 +12911,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Bengaluru"
 ],
@@ -13362,7 +13364,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Bengaluru"
 ],
@@ -13453,7 +13455,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Bengaluru"
 ],
@@ -13617,7 +13619,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 6,
+"misses": 7,
 "places": [
 "Dublin"
 ],
@@ -13853,7 +13855,7 @@
 "closed": "2026-12-31T19:04:57+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Bengaluru"
 ],
@@ -13980,7 +13982,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "London"
 ],
@@ -14341,7 +14343,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Hyderabad"
 ],
@@ -14540,7 +14542,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -14865,7 +14867,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Bengaluru"
 ],
@@ -14956,7 +14958,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -15029,7 +15031,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -15066,7 +15068,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Hyderabad"
 ],
@@ -15085,7 +15087,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Hyderabad"
 ],
@@ -15194,7 +15196,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -15267,7 +15269,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -15412,7 +15414,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -15431,7 +15433,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -15450,7 +15452,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -15469,7 +15471,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -15722,7 +15724,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Hyderabad"
 ],
@@ -15778,7 +15780,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -15834,7 +15836,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -15853,7 +15855,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Bengaluru"
 ],
@@ -16087,6 +16089,25 @@
 "years_min": null,
 "years_text": null
 },
+"direct:microsoft:1970393557050881": {
+"company": "Microsoft",
+"first_seen": "2027-01-01T01:05:01+00:00",
+"last_seen": "2027-01-01T01:05:01+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-11-11T15:58:29+00:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Senior Software Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557050881",
+"visa": "unknown",
+"years": "4+",
+"years_min": 4,
+"years_text": "Science or related technical field AND 4+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#,"
+},
 "direct:microsoft:1970393557050960": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
@@ -16105,6 +16126,25 @@
 "years": "4+",
 "years_min": 4,
 "years_text": "4+ years of experience in technical roles, solid shipping experience"
+},
+"direct:microsoft:1970393557074611": {
+"company": "Microsoft",
+"first_seen": "2027-01-01T01:05:01+00:00",
+"last_seen": "2027-01-01T01:05:01+00:00",
+"misses": 0,
+"places": [
+"Singapore"
+],
+"posted": "2026-11-17T08:49:45+00:00",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Cybersecurity Infrastructure Engineer",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557074611",
+"visa": "no",
+"years": "5+",
+"years_min": 5,
+"years_text": "ent response or related operations, AND 5+ years of industry experience."
 },
 "direct:microsoft:1970393557078654": {
 "company": "Microsoft",
@@ -17420,7 +17460,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 20,
+"misses": 21,
 "places": [
 "Singapore"
 ],
@@ -18449,7 +18489,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 20,
+"misses": 21,
 "places": [
 "London"
 ],
@@ -23772,7 +23812,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 20,
+"misses": 21,
 "places": [
 "Bengaluru"
 ],
@@ -25034,7 +25074,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Bengaluru"
 ],
@@ -28721,7 +28761,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 12,
+"misses": 13,
 "places": [
 "Sydney"
 ],
@@ -28740,7 +28780,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 12,
+"misses": 13,
 "places": [
 "Sydney"
 ],
@@ -29335,7 +29375,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 21,
+"misses": 22,
 "places": [
 "Singapore"
 ],
@@ -30146,7 +30186,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 18,
+"misses": 19,
 "places": [
 "Singapore"
 ],
@@ -30395,6 +30435,82 @@
 "tier": 2,
 "title": "FX Client Platforms - Senior Software Engineer (SVP)",
 "url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/FX-Client-Platforms---Senior-Software-Engineer--SVP-_261013181-1",
+"visa": "unknown",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:crowdstrike.wd5/crowdstrike/crowdstrikecareers:Full-Stack-Engineer-III--Remote-_R30167": {
+"company": "CrowdStrike",
+"first_seen": "2027-01-01T01:05:01+00:00",
+"last_seen": "2027-01-01T01:05:01+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-10",
+"role": "Full stack",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Full Stack Engineer III",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Full-Stack-Engineer-III--Remote-_R30167",
+"visa": "not needed",
+"years": "5+",
+"years_min": 5,
+"years_text": "5+ years of experience in a large-scale production environment"
+},
+"workday:crowdstrike.wd5/crowdstrike/crowdstrikecareers:Software-Engineer-II--Cloud---Dublin--Hybrid-_R30730": {
+"company": "CrowdStrike",
+"first_seen": "2027-01-01T01:05:01+00:00",
+"last_seen": "2027-01-01T01:05:01+00:00",
+"misses": 0,
+"places": [
+"Remote (Europe)"
+],
+"posted": "2026-12-23",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer III, Cloud (Dublin, Hybrid)",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Ireland---Remote/Software-Engineer-II--Cloud---Dublin--Hybrid-_R30730",
+"visa": "unknown",
+"years": "4+",
+"years_min": 4,
+"years_text": "4+ years of relevant work experience building backend software with a SaaS delivery model"
+},
+"workday:crowdstrike.wd5/crowdstrike/crowdstrikecareers:Software-Engineer-II--Data-Platform--Hybrid--London-_R30930": {
+"company": "CrowdStrike",
+"first_seen": "2027-01-01T01:05:01+00:00",
+"last_seen": "2027-01-01T01:05:01+00:00",
+"misses": 0,
+"places": [
+"London"
+],
+"posted": "2026-12-11",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer II, Data Platform (Hybrid, London)",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/United-Kingdom---London/Software-Engineer-II--Data-Platform--Hybrid--London-_R30930",
+"visa": "unknown",
+"years": "3–7",
+"years_min": 3,
+"years_text": "Experience Level: 3 to 7 years of professional software/data engineering experience with a BS (or 2+ years with an MS) focusing"
+},
+"workday:crowdstrike.wd5/crowdstrike/crowdstrikecareers:Sr-Engineer---Risk-Platform--Remote--IRE-_R30346": {
+"company": "CrowdStrike",
+"first_seen": "2027-01-01T01:05:01+00:00",
+"last_seen": "2027-01-01T01:05:01+00:00",
+"misses": 0,
+"places": [
+"Dublin"
+],
+"posted": "2026-12-24",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Sr. Software Engineer - Risk Platform (Hybrid, Dublin)",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Ireland---Dublin/Sr-Engineer---Risk-Platform--Remote--IRE-_R30346",
 "visa": "unknown",
 "years": null,
 "years_min": null,
