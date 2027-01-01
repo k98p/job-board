@@ -64,7 +64,10 @@
    "Terraform",
    "Jenkins",
    "GitHub Actions",
-   "Red Hat OpenShift"
+   "Red Hat OpenShift",
+   "Git",
+   "Maven",
+   "Gradle"
   ],
   "Monitoring": [
    "Grafana",

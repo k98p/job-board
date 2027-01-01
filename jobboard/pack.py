@@ -1,6 +1,7 @@
 """Application packs: a tailored resume PDF and a page of ready answers for one job.
 
 python3 -m jobboard.pack start "<job ID>"   gathers the job, its form questions and the standard answers
+python3 -m jobboard.pack review             writes the master resume and standard answers as a page to check
 python3 -m jobboard.pack build <folder>     checks packs/<folder>/tailored.json, then writes resume.pdf and answers.html
 
 Claude writes tailored.json between the two steps (see RUNBOOK.md). The build refuses any number or
@@ -28,6 +29,9 @@ def standard(label, ans, in_india):
     """(answer, True if only the person can give it) for a common question, or None when it isn't a standard one."""
     l = label.lower()
     where = "india" if in_india else "elsewhere"
+    if re.search(r"relative|family member|personal relationship|conflict of interest|outside (business|activit)|side business|(employed|worked|work) (by|at|for|with)\b.{0,60}(past|before|previously)|"
+                 r"consent|acknowledg|agree|certify|confirm|privacy|gender|ethnic|\brace\b|veteran|disabilit|pronoun|date of birth|criminal|non-?compete", l):
+        return None, True  # personal or legal: never answered for them
     for rx, k in [(r"^first name|given name", "first_name"), (r"^last name|surname|family name", "last_name"), (r"preferred (first )?name", "first_name"),
                   (r"^(full |legal )?name\b", "full_name"), (r"e-?mail", "email"), (r"phone|mobile", "phone"), (r"linkedin", "linkedin"), (r"github|portfolio|website", "github"),
                   (r"sponsor|visa", "sponsorship_" + where), (r"authori[sz]ed|right to work|eligible to work|legally|work permit", "authorised_" + where),
@@ -151,7 +155,7 @@ def pdf(t, master, path):
             f.extend([Paragraph(s, sec), HRFlowable(width="100%", thickness=0.6, color="black", spaceBefore=1, spaceAfter=3)])
 
         def line(a, b):
-            f.append(Table([[Paragraph(a, base), Paragraph(b, right)]], colWidths=[doc.width * .76, doc.width * .24],
+            f.append(Table([[Paragraph(a, base), Paragraph(b, right)]], colWidths=[(doc.width - 12) * .76, (doc.width - 12) * .24],
                            style=TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 1)])))
         heading("Skills")
         f += [Paragraph(f"<b>{e(g)}:</b> {e(', '.join(s))}", base) for g, s in t["skills"].items() if s]
@@ -194,6 +198,27 @@ def page(job, t):
     return "<html><body>" + "\n".join(out) + "</body></html>"
 
 
+def review():
+    """The master resume and standard answers as one page for the person to check and correct."""
+    m, a, e = load("profile/master.json"), load("profile/answers.json"), html.escape
+    out = ["<h1>Master resume and standard answers</h1>", "<p>Every tailored resume and answer uses only what is on this page. Correct anything that is wrong, delete what you don't want used, and fill in the blanks.</p>",
+           "<h2>Your standard answers</h2>", "<table border='1'><tr><td><b>Question</b></td><td><b>Your answer</b></td></tr>"]
+    for k, v in a.items():
+        if not k.startswith("_"):
+            label = {"authorised_india": "Authorised to work in India", "sponsorship_india": "Need sponsorship in India", "authorised_elsewhere": "Authorised to work in other countries",
+                     "sponsorship_elsewhere": "Need sponsorship in other countries", "relocate": "Cities or countries you would move to", "work_from_office": "Days a week you can work from the office",
+                     "previously_worked_there": "Companies you have worked for or contracted with before", "heard_about": "Usual answer to 'How did you hear about us?'"}.get(k, k.replace("_", " ").capitalize())
+            out.append(f"<tr><td>{e(label)}</td><td>{e(v) if v else 'PLEASE FILL IN'}</td></tr>")
+    out += ["</table>", "<h2>Skills</h2>"] + [f"<p><b>{e(g)}:</b> {e(', '.join(x))}</p>" for g, x in m["skills"].items()] + ["<h2>Experience</h2>"]
+    for x in m["experience"]:
+        out += [f"<h3>{e(x['company'])}, {e(x['title'])} ({e(x['dates'])})</h3><ul>"] + [f"<li>{e(b['text'])}</li>" for b in x["bullets"]] + ["</ul>"]
+    out += ["<h2>Achievements</h2><ul>"] + [f"<li>{e(b['text'])}</li>" for b in m["achievements"]] + ["</ul>", "<h2>Education</h2>"]
+    out += [f"<p>{e(x['degree'])}, {e(x['school'])}, {e(x['dates'])}, {e(x['note'])}</p>" for x in m["education"]]
+    PACKS.mkdir(exist_ok=True)
+    (PACKS / "review.html").write_text("<html><body>" + "\n".join(out) + "</body></html>")
+    return f"sha256:{hashlib.sha256((PACKS / 'review.html').read_bytes()).hexdigest()}:{PACKS / 'review.html'}"
+
+
 def unanswered(job, t):
     return [q["question"] for q in job["questions"] or [] if q["required"] and not q.get("answer") and not q.get("only_you")
             and q["question"] not in t.get("answers", {}) and q["question"] not in t.get("only_you", [])]
@@ -216,4 +241,6 @@ def build(folder):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "review":
+        sys.exit(print(review()))
     sys.exit(start(sys.argv[2]) if sys.argv[1] == "start" else build(sys.argv[2]))
