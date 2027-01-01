@@ -1,6 +1,6 @@
 # Job board
 
-Last checked 01 Jan 2027, 11:35 IST. 1668 open jobs from 404 companies, 37 new in the last 24 hours. The jobs are in the Google Sheet.
+Last checked 01 Jan 2027, 12:35 IST. 1670 open jobs from 404 companies, 39 new in the last 24 hours. The jobs are in the Google Sheet.
 
 ## Sources with problems
 
@@ -12,7 +12,7 @@ Last checked 01 Jan 2027, 11:35 IST. 1668 open jobs from 404 companies, 37 new i
 - Intel: too busy to read, will keep trying
 - Kalshi: HTTPError: HTTP Error 404: Not Found
 - LSEG: too busy to read, will keep trying
-- PayPal: too busy to read, will keep trying
+- Morgan Stanley: too busy to read, will keep trying
 - Thomson Reuters: too busy to read, will keep trying
 - Wells Fargo: too busy to read, will keep trying
 
