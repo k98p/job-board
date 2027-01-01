@@ -4816,6 +4816,10 @@
 "experience",
 "2027-01-01"
 ],
+"direct:microsoft:1970393557006368": [
+"experience",
+"2027-01-01"
+],
 "direct:microsoft:1970393557014716": [
 "experience",
 "2027-01-01"
@@ -4828,11 +4832,19 @@
 "experience",
 "2027-01-01"
 ],
+"direct:microsoft:1970393557044875": [
+"experience",
+"2027-01-01"
+],
 "direct:microsoft:1970393557045291": [
 "experience",
 "2027-01-01"
 ],
 "direct:microsoft:1970393557047820": [
+"experience",
+"2027-01-01"
+],
+"direct:microsoft:1970393557054113": [
 "experience",
 "2027-01-01"
 ],
@@ -11994,7 +12006,7 @@
 ],
 "workday:db.wd3/db/DBWebsite:Lead-Fullstack-Engineer--f-m-x----Dealer-to-Client-eTrading_R0447357": [
 "staff or lead with no experience stated",
-"2026-12-31"
+"2027-01-01"
 ],
 "workday:expedia.wd108/expedia/search:Senior-Software-Development-Engineer_R-107083-1": [
 "experience",
