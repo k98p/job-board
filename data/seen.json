@@ -968,6 +968,10 @@
 "US without sponsorship",
 "2027-01-02"
 ],
+"ashby:eliseai:0812dc46-9056-4299-8760-931afb4b2d18": [
+"US without sponsorship",
+"2027-01-02"
+],
 "ashby:eliseai:3e8782a8-f397-413d-8939-ab5e4913d954": [
 "US without sponsorship",
 "2027-01-01"
@@ -984,11 +988,19 @@
 "US without sponsorship",
 "2027-01-02"
 ],
+"ashby:eliseai:8bd19ecf-fd1d-4218-8a28-9f78a8262779": [
+"US without sponsorship",
+"2027-01-02"
+],
 "ashby:eliseai:bd740e67-b145-46f0-b1f0-0a13610365dc": [
 "US without sponsorship",
 "2027-01-02"
 ],
 "ashby:eliseai:d2fa8099-0cd1-47f3-928e-073aece1f7cf": [
+"experience",
+"2027-01-02"
+],
+"ashby:eliseai:d7b600c2-bea7-4d7f-b352-d7f7808939c5": [
 "experience",
 "2027-01-02"
 ],
@@ -11994,7 +12006,7 @@
 ],
 "workday:adobe.wd5/adobe/external_experienced:Full-Stack-Engineer_R174197": [
 "experience",
-"2027-01-01"
+"2027-01-02"
 ],
 "workday:broadcom.wd1/broadcom/External_Career:Staff-Software-Engineer_R028472": [
 "experience",
