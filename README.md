@@ -1,6 +1,6 @@
 # Job board
 
-Last checked 02 Jan 2027, 07:34 IST. 1690 open jobs from 404 companies, 8 new in the last 24 hours. The jobs are in the Google Sheet.
+Last checked 02 Jan 2027, 08:34 IST. 1690 open jobs from 404 companies, 8 new in the last 24 hours. The jobs are in the Google Sheet.
 
 ## Sources with problems
 
@@ -14,6 +14,7 @@ Last checked 02 Jan 2027, 07:34 IST. 1690 open jobs from 404 companies, 8 new in
 - Expedia Group: too busy to read, will keep trying
 - Intel: too busy to read, will keep trying
 - Mastercard: too busy to read, will keep trying
+- Morgan Stanley: too busy to read, will keep trying
 - NVIDIA: too busy to read, will keep trying
 - PayPal: too busy to read, will keep trying
 - Red Hat: too busy to read, will keep trying
