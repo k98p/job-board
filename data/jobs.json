@@ -1795,7 +1795,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "Cyberhaven",
 "first_seen": "2026-12-31T07:52:17+00:00",
-"misses": 28,
+"misses": 29,
 "places": [
 "Bengaluru"
 ],
@@ -2189,7 +2189,7 @@
 "closed": "2027-01-01T01:05:01+00:00",
 "company": "ElevenLabs",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 33,
+"misses": 34,
 "places": [
 "Remote (Europe)"
 ],
@@ -2208,7 +2208,7 @@
 "closed": "2027-01-01T01:05:01+00:00",
 "company": "ElevenLabs",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 33,
+"misses": 34,
 "places": [
 "Remote (Europe)"
 ],
@@ -7243,7 +7243,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Sydney"
 ],
@@ -7931,7 +7931,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 55,
+"misses": 56,
 "places": [
 "Hyderabad"
 ],
@@ -8742,7 +8742,7 @@
 "closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 46,
+"misses": 47,
 "places": [
 "Bengaluru"
 ],
@@ -9054,7 +9054,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Bengaluru"
 ],
@@ -9325,7 +9325,7 @@
 "closed": "2027-01-01T09:05:01+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 25,
+"misses": 26,
 "places": [
 "Melbourne"
 ],
@@ -9885,7 +9885,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 56,
+"misses": 57,
 "places": [
 "Bengaluru"
 ],
@@ -10804,7 +10804,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Bengaluru"
 ],
@@ -12102,7 +12102,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Munich"
 ],
@@ -12913,7 +12913,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 38,
+"misses": 39,
 "places": [
 "Bengaluru"
 ],
@@ -13366,7 +13366,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 38,
+"misses": 39,
 "places": [
 "Bengaluru"
 ],
@@ -13457,7 +13457,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 38,
+"misses": 39,
 "places": [
 "Bengaluru"
 ],
@@ -13621,7 +13621,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 38,
+"misses": 39,
 "places": [
 "Dublin"
 ],
@@ -13857,7 +13857,7 @@
 "closed": "2026-12-31T19:04:57+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 39,
+"misses": 40,
 "places": [
 "Bengaluru"
 ],
@@ -13984,7 +13984,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "London"
 ],
@@ -14345,7 +14345,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Hyderabad"
 ],
@@ -14544,7 +14544,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -14815,7 +14815,7 @@
 "closed": "2027-01-02T06:04:42+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2027-01-01T05:05:01+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Hyderabad"
 ],
@@ -14888,7 +14888,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Bengaluru"
 ],
@@ -14979,7 +14979,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -15052,7 +15052,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -15089,7 +15089,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Hyderabad"
 ],
@@ -15108,7 +15108,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Hyderabad"
 ],
@@ -15217,7 +15217,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -15236,7 +15236,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-31T07:52:17+00:00",
-"misses": 28,
+"misses": 29,
 "places": [
 "Hyderabad"
 ],
@@ -15291,7 +15291,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -15454,7 +15454,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -15473,7 +15473,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -15492,7 +15492,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -15511,7 +15511,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -15710,7 +15710,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 28,
+"misses": 29,
 "places": [
 "Hyderabad"
 ],
@@ -15765,7 +15765,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Hyderabad"
 ],
@@ -15784,7 +15784,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 28,
+"misses": 29,
 "places": [
 "Hyderabad",
 "Bengaluru"
@@ -15840,7 +15840,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -15896,7 +15896,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -15915,7 +15915,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -16083,7 +16083,7 @@
 "direct:microsoft:1970393556978214": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -16102,7 +16102,7 @@
 "direct:microsoft:1970393556994919": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -16121,7 +16121,7 @@
 "direct:microsoft:1970393557041948": {
 "company": "Microsoft",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-02T02:04:55+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad",
@@ -16141,7 +16141,7 @@
 "direct:microsoft:1970393557043583": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -16258,7 +16258,7 @@
 "direct:microsoft:1970393557078654": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T02:04:55+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -16277,7 +16277,7 @@
 "direct:microsoft:1970393557079314": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -16318,7 +16318,7 @@
 "direct:microsoft:1970393557114195": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -16356,7 +16356,7 @@
 "direct:microsoft:1970393557114738": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -16395,7 +16395,7 @@
 "direct:microsoft:1970393557130950": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -16454,7 +16454,7 @@
 "direct:microsoft:1970393557136868": {
 "company": "Microsoft",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -16512,7 +16512,7 @@
 "direct:microsoft:1970393557139576": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "India"
@@ -16531,7 +16531,7 @@
 "direct:microsoft:1970393557139697": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T16:34:39+00:00",
-"last_seen": "2027-01-02T00:04:40+00:00",
+"last_seen": "2027-01-02T08:04:46+00:00",
 "misses": 0,
 "places": [
 "Hyderabad",
@@ -17584,7 +17584,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 52,
+"misses": 53,
 "places": [
 "Singapore"
 ],
@@ -18613,7 +18613,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 52,
+"misses": 53,
 "places": [
 "London"
 ],
@@ -20930,7 +20930,7 @@
 "closed": "2027-01-01T17:04:51+00:00",
 "company": "Flow Traders",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 16,
+"misses": 17,
 "places": [
 "Amsterdam"
 ],
@@ -23937,7 +23937,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 52,
+"misses": 53,
 "places": [
 "Bengaluru"
 ],
@@ -25199,7 +25199,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Bengaluru"
 ],
@@ -28886,7 +28886,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 44,
+"misses": 45,
 "places": [
 "Sydney"
 ],
@@ -28905,7 +28905,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 44,
+"misses": 45,
 "places": [
 "Sydney"
 ],
@@ -29500,7 +29500,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 53,
+"misses": 54,
 "places": [
 "Singapore"
 ],
@@ -30311,7 +30311,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Singapore"
 ],
@@ -31261,7 +31261,7 @@
 "closed": "2027-01-01T04:04:51+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-30T11:56:05+00:00",
-"misses": 5,
+"misses": 6,
 "places": [
 "Bengaluru",
 "Hyderabad"
@@ -31317,7 +31317,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Zurich"
 ],
@@ -31390,7 +31390,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Salesforce",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Hyderabad"
 ],
