@@ -1795,7 +1795,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "Cyberhaven",
 "first_seen": "2026-12-31T07:52:17+00:00",
-"misses": 32,
+"misses": 33,
 "places": [
 "Bengaluru"
 ],
@@ -2189,7 +2189,7 @@
 "closed": "2027-01-01T01:05:01+00:00",
 "company": "ElevenLabs",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 37,
+"misses": 38,
 "places": [
 "Remote (Europe)"
 ],
@@ -2208,7 +2208,7 @@
 "closed": "2027-01-01T01:05:01+00:00",
 "company": "ElevenLabs",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 37,
+"misses": 38,
 "places": [
 "Remote (Europe)"
 ],
@@ -7243,7 +7243,7 @@
 "closed": "2026-12-30T19:36:50+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 58,
+"misses": 59,
 "places": [
 "Sydney"
 ],
@@ -7823,7 +7823,7 @@
 "closed": "2027-01-02T10:04:46+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 3,
+"misses": 4,
 "places": [
 "Dublin"
 ],
@@ -7932,7 +7932,7 @@
 "closed": "2026-12-30T11:56:05+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 59,
+"misses": 60,
 "places": [
 "Hyderabad"
 ],
@@ -8743,7 +8743,7 @@
 "closed": "2026-12-31T10:04:30+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 50,
+"misses": 51,
 "places": [
 "Bengaluru"
 ],
@@ -9055,7 +9055,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Bengaluru"
 ],
@@ -9326,7 +9326,7 @@
 "closed": "2027-01-01T09:05:01+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 29,
+"misses": 30,
 "places": [
 "Melbourne"
 ],
@@ -9886,7 +9886,7 @@
 "closed": "2026-12-30T03:32:49+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 60,
+"misses": 61,
 "places": [
 "Bengaluru"
 ],
@@ -10805,7 +10805,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Amazon",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Bengaluru"
 ],
@@ -12103,7 +12103,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Apple",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Munich"
 ],
@@ -12914,7 +12914,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 42,
+"misses": 43,
 "places": [
 "Bengaluru"
 ],
@@ -13367,7 +13367,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 42,
+"misses": 43,
 "places": [
 "Bengaluru"
 ],
@@ -13458,7 +13458,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 42,
+"misses": 43,
 "places": [
 "Bengaluru"
 ],
@@ -13622,7 +13622,7 @@
 "closed": "2026-12-31T20:04:46+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 42,
+"misses": 43,
 "places": [
 "Dublin"
 ],
@@ -13858,7 +13858,7 @@
 "closed": "2026-12-31T19:04:57+00:00",
 "company": "Google",
 "first_seen": "2026-12-29T07:33:38+00:00",
-"misses": 43,
+"misses": 44,
 "places": [
 "Bengaluru"
 ],
@@ -13985,7 +13985,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "London"
 ],
@@ -14346,7 +14346,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Hyderabad"
 ],
@@ -14545,7 +14545,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -14816,7 +14816,7 @@
 "closed": "2027-01-02T06:04:42+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2027-01-01T05:05:01+00:00",
-"misses": 7,
+"misses": 8,
 "places": [
 "Hyderabad"
 ],
@@ -14889,7 +14889,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Bengaluru"
 ],
@@ -14980,7 +14980,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Bengaluru"
 ],
@@ -15053,7 +15053,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Bengaluru"
 ],
@@ -15090,7 +15090,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Hyderabad"
 ],
@@ -15109,7 +15109,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Hyderabad"
 ],
@@ -15218,7 +15218,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -15237,7 +15237,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-31T07:52:17+00:00",
-"misses": 32,
+"misses": 33,
 "places": [
 "Hyderabad"
 ],
@@ -15292,7 +15292,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Bengaluru"
 ],
@@ -15455,7 +15455,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -15474,7 +15474,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -15493,7 +15493,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -15512,7 +15512,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -15711,7 +15711,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 32,
+"misses": 33,
 "places": [
 "Hyderabad"
 ],
@@ -15766,7 +15766,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Hyderabad"
 ],
@@ -15785,7 +15785,7 @@
 "closed": "2027-01-01T06:05:09+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 32,
+"misses": 33,
 "places": [
 "Hyderabad",
 "Bengaluru"
@@ -15841,7 +15841,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Bengaluru"
 ],
@@ -15897,7 +15897,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Bengaluru"
 ],
@@ -15916,7 +15916,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "JPMorgan Chase",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Bengaluru"
 ],
@@ -16122,7 +16122,7 @@
 "direct:microsoft:1970393557041948": {
 "company": "Microsoft",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-02T08:04:46+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
 "misses": 0,
 "places": [
 "Hyderabad",
@@ -16260,7 +16260,7 @@
 "direct:microsoft:1970393557078654": {
 "company": "Microsoft",
 "first_seen": "2026-12-29T22:43:23+00:00",
-"last_seen": "2027-01-02T08:04:46+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -16456,7 +16456,7 @@
 "direct:microsoft:1970393557136868": {
 "company": "Microsoft",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-02T08:04:46+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
 "misses": 0,
 "places": [
 "Hyderabad"
@@ -17586,7 +17586,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Binance",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 56,
+"misses": 57,
 "places": [
 "Singapore"
 ],
@@ -18615,7 +18615,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Celonis",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 56,
+"misses": 57,
 "places": [
 "London"
 ],
@@ -20932,7 +20932,7 @@
 "closed": "2027-01-01T17:04:51+00:00",
 "company": "Flow Traders",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 20,
+"misses": 21,
 "places": [
 "Amsterdam"
 ],
@@ -23939,7 +23939,7 @@
 "closed": "2026-12-31T07:52:17+00:00",
 "company": "Okta",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 56,
+"misses": 57,
 "places": [
 "Bengaluru"
 ],
@@ -25201,7 +25201,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Razorpay",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Bengaluru"
 ],
@@ -28888,7 +28888,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 48,
+"misses": 49,
 "places": [
 "Sydney"
 ],
@@ -28907,7 +28907,7 @@
 "closed": "2026-12-31T14:04:45+00:00",
 "company": "Arista Networks",
 "first_seen": "2026-12-31T08:01:10+00:00",
-"misses": 48,
+"misses": 49,
 "places": [
 "Sydney"
 ],
@@ -29502,7 +29502,7 @@
 "closed": "2026-12-31T01:04:55+00:00",
 "company": "Grab",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 57,
+"misses": 58,
 "places": [
 "Singapore"
 ],
@@ -30313,7 +30313,7 @@
 "closed": "2026-12-31T07:54:33+00:00",
 "company": "Wise",
 "first_seen": "2026-12-29T07:40:20+00:00",
-"misses": 54,
+"misses": 55,
 "places": [
 "Singapore"
 ],
@@ -30493,7 +30493,7 @@
 "workday:cisco.wd5/cisco/Cisco_Careers:Senior-Software-Engineer---AI-Platform_2031605-1": {
 "company": "Cisco",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-01T20:04:42+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
 "misses": 0,
 "places": [
 "Sydney"
@@ -30512,7 +30512,7 @@
 "workday:cisco.wd5/cisco/Cisco_Careers:Senior-Software-Engineer_2025806": {
 "company": "Cisco",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-01T20:04:42+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
 "misses": 0,
 "places": [
 "Krakow",
@@ -30529,10 +30529,29 @@
 "years_min": 5,
 "years_text": "5+ years of professional experience in software development."
 },
+"workday:cisco.wd5/cisco/Cisco_Careers:Software-Engineer---AI-ML_2033877-1": {
+"company": "Cisco",
+"first_seen": "2027-01-02T12:04:50+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
+"misses": 0,
+"places": [
+"Bengaluru"
+],
+"posted": "2026-12-31",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer – AI/ML",
+"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033877-1",
+"visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
 "workday:cisco.wd5/cisco/Cisco_Careers:Software-Engineer---AI-ML_2033880": {
 "company": "Cisco",
 "first_seen": "2026-12-31T10:04:30+00:00",
-"last_seen": "2027-01-01T20:04:42+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
 "misses": 0,
 "places": [
 "Bengaluru"
@@ -30544,6 +30563,25 @@
 "title": "Software Engineer – AI/ML",
 "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033880",
 "visa": "not needed",
+"years": null,
+"years_min": null,
+"years_text": null
+},
+"workday:cisco.wd5/cisco/Cisco_Careers:Software-Engineer---AI-Platform_2031604-1": {
+"company": "Cisco",
+"first_seen": "2027-01-02T12:04:50+00:00",
+"last_seen": "2027-01-02T12:04:50+00:00",
+"misses": 0,
+"places": [
+"Sydney"
+],
+"posted": "2026-12-11",
+"role": "Software engineer",
+"rules": "266fb5d792f0",
+"tier": 1,
+"title": "Software Engineer - AI Platform",
+"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1",
+"visa": "no",
 "years": null,
 "years_min": null,
 "years_text": null
