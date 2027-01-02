@@ -1,6 +1,6 @@
 # Job board
 
-Last checked 02 Jan 2027, 14:34 IST. 1691 open jobs from 404 companies, 5 new in the last 24 hours. The jobs are in the Google Sheet.
+Last checked 02 Jan 2027, 15:34 IST. 1690 open jobs from 404 companies, 3 new in the last 24 hours. The jobs are in the Google Sheet.
 
 ## Sources with problems
 
@@ -12,7 +12,6 @@ Last checked 02 Jan 2027, 14:34 IST. 1691 open jobs from 404 companies, 5 new in
 - CrowdStrike: too busy to read, will keep trying
 - Deutsche Bank: too busy to read, will keep trying
 - LSEG: too busy to read, will keep trying
-- Morgan Stanley: too busy to read, will keep trying
 - PayPal: too busy to read, will keep trying
 - Target: too busy to read, will keep trying
 - Thomson Reuters: too busy to read, will keep trying
